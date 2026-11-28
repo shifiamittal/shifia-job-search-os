@@ -20,7 +20,10 @@ Built from your Drive doc (C1 fraud story, follow-ups, additional details) and `
 3. **One shared score** instead of a score for one team, so other payment teams could use it; **six** adopted it.
 4. Kept investigating: added behavioral and IP signals when fraudsters started acting like bots (BFS 2.0).
 
-**Result:** about **$18M** fraud losses avoided; caught fraudsters about **10 days earlier**; six payment teams adopted it. (See number flags below before using 35%.)
+**Result (confirmed 2026-11-28):**
+- BFS 1.0: about **$18M** fraud losses avoided; about **60%** of upfront fraud detection; false positives down **35%**; six payment teams adopted it.
+- BFS 2.0 (behavioral model): fraudsters caught about **10 days earlier** than buyer-risk systems; upfront detection up about **15% (relative)**.
+- Keep them labeled. 70% is the Forecasting Agent's acceptance rate; don't swap it with the 60%.
 
 **Link to disputes (one line):** "Same decision as disputes: when to act automatically, how high to set the bar, and what to leave to the next control."
 
@@ -42,8 +45,9 @@ Built from your Drive doc (C1 fraud story, follow-ups, additional details) and `
 **Numbers to keep straight (conflicts in your own notes)**
 | Claim | Safe wording | Why |
 |---|---|---|
-| False positives down **35%** | Don't say it until you confirm the basis | Your library says "basis not recorded yet." Your Drive notes say **sidelined orders fell 35%** and **false positives fell 15%**. My earlier drafts repeated "35% false positives"; I should have flagged it. |
-| Detection lift | "about 15%" (library) | Drive notes say 20%. |
+| False positives down **35%** | "False positives fell 35%" (confirmed by you 2026-11-28) | Your Drive "Additional details" list says sidelines -35% and false positives -15%; treat that list as outdated and fix it. Be ready for "35% of what, versus what baseline?" |
+| Share of upfront fraud detection | "about 60%" (confirmed) | Drive C6 says 70%; ignore it. This is BFS 1.0's share, not a lift. |
+| BFS 2.0 detection lift | "about 15%, relative" (confirmed) | Drive notes also say 10-15% and 20%; use 15%. Library says to confirm measured vs launch estimate. |
 | Precision / recall | "targeted 99% precision at the 0.95 threshold" | Shadow run at 0.95 showed about 95% precision and 16% recall; library says about 25% recall. If asked, give the shadow numbers. |
 | Exposure | "about $200M" | Detailed notes say $220M. |
 | $18M | "avoided about $18M in fraud losses" | "Potential" and "avoided" are safer than "saved." |
@@ -53,7 +57,7 @@ Built from your Drive doc (C1 fraud story, follow-ups, additional details) and `
 >
 > I made three decisions. First, assess businesses at registration and keep assessing, because the signals were there before the first order. Second, block automatically only at a 99% precision target, because a wrong block suspends a real business's credit. I accepted lower recall and kept checkout controls for the rest. Third, build one shared score, so other payment teams could use it. Six did.
 >
-> We avoided about $18 million in fraud losses and caught fraudsters about 10 days earlier. Disputes face the same decision: when to act automatically, and how high to set the bar.
+> We avoided about $18 million in fraud losses, and false positives fell 35%. The score became about 60% of our upfront fraud detection, and a later behavioral model caught fraudsters about 10 days earlier. Disputes face the same decision: when to act automatically, and how high to set the bar.
 
 ---
 ## Cards still to build (in this order)
