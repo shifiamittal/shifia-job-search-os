@@ -60,7 +60,57 @@ Built from your Drive doc (C1 fraud story, follow-ups, additional details) and `
 > We avoided about $18 million in fraud losses, and false positives fell 35%. The score became about 60% of our upfront fraud detection, and a later behavioral model caught fraudsters about 10 days earlier. Disputes face the same decision: when to act automatically, and how high to set the bar.
 
 ---
+## CARD 2: Keystone, consulting to product, pricing and GTM
+**Use for:** C3 backup, C9 pushed boundaries / murky, pricing and monetization, working with Sales/GTM, business ownership, Strengths #1.
+**Hook (10 words):** "Consulting lost money; I moved Keystone to a product and priced it."
+
+**Problem + stakes**
+- Delivery was consulting. The flagship client paid about **$2M a year** but needed about **7 people** (about $400K each, about $2.8M), so consulting lost money before other costs.
+- Each client took **6+ months**, and the client dedicated about 2 people of its own.
+- The same science, technology and UX were rebuilt for every client. Customers wanted to try the product before committing; Keystone couldn't grow without adding services headcount.
+
+**Decisions (chose X over Y because Z)**
+1. **Product over consulting playbooks**, and **forecasting as the first product**, because it was measurable against incumbent tools and where Keystone's science was strongest. Aligned the CEO and CTO with a strategy and roadmap document.
+2. **Managed service in the client's cloud over pure SaaS.** Leadership and investors wanted SaaS for the margins; enterprises had data-residency and environment-control needs. Cost: **one extra month**; it won **two clients** SaaS couldn't serve. Prevented a slide back into consulting by productizing deployment (infrastructure as code, reusable components, upgrade process).
+3. **Annual module pricing over percentage-of-savings or usage-based.** Forecasting about **$1.5M a year**, agents about **$500K** more, implementation priced separately. Savings depend on the client's execution, so percentage-of-savings invites attribution fights; usage counts don't track value. Set with the CEO, Sales and Finance.
+- **With Sales:** Sales found customers; you owned the demo, the proof of concept and scoping (shipment forecasting, not order forecasting), and priced the first deal on forecasting only.
+
+**Result:** deployment **6 to 4 months**; **$7.5M ARR**; **all five clients renewed**, two added agents (+$500K each); delivery went from about 7 people on site to about 1 support person per client.
+
+**Link to disputes (one line):** "Same play for Stripe: prove value on one dispute type, then price against something the merchant can measure."
+
+**Alternatives you considered (say two)**
+- Keep consulting with standardized playbooks: rejected, no demoable product and still dependent on engineers.
+- Pure multi-tenant SaaS: rejected for now, enterprises needed data in their own cloud.
+- Outcome-based pricing: rejected, attribution; usage-based: rejected, doesn't track value.
+- Bundle agents into the base price: rejected, not all customers wanted agents and adoption needed trust.
+
+**Root-cause data point (pick one)**
+- The consulting economics: about $2M revenue against about $2.8M in people cost.
+- Requirements were similar across clients; they differed mainly in data definitions, planning hierarchies, security and cloud environments, so most of it could be standardized.
+
+**What you'd do differently:** invest earlier in a standard onboarding contract (data mappings, ownership, acceptance criteria) and track adoption and support effort from the first customer.
+
+**Likely follow-ups:** why forecasting first (measurable, differentiated, incumbents' accuracy about 50%); how you set the price (customer value, delivery cost, buyer alternatives); what Sales did vs what you did (Sales found customers; you owned the demo, proof of concept and packaging; not outbound or campaigns); which five clients (four contracts add to $7.5M, so know the fifth, and never name clients).
+
+**Numbers to keep straight**
+| Claim | Safe wording | Why |
+|---|---|---|
+| Deployment time | "6 to 4 months" | Your Drive doc says onboarding 6 to 3 months; library canonical is 6 to 4. |
+| ARR | "$7.5 million" | LinkedIn says $10M; older drafts said $5M. |
+| Clients | "five enterprise clients, all renewed" | Contracts listed add to four ($2M + $2M + $2M + $1.5M); know who the fifth is. |
+| Pricing wording | "annual module pricing, not percentage-of-savings" | Library says "value-based annual subscriptions"; Drive says you rejected value-based. Don't say "value-based." |
+| People | "about 7 on site under consulting, about 1 support per client as a product" | The "2 HC" in your Drive is the client's own staff, not Keystone's. |
+| Agent upgrades | "two added agents, +$500K each" | Michelin bought forecasting only; don't imply it caused the upgrades. |
+
+**Spoken version (about 195 words)**
+> At Keystone, we delivered forecasting through consulting. One flagship client paid about $2 million a year, but delivery took about seven people and six months, so consulting lost money, and we were rebuilding the same science and technology for every client. I proposed moving to a product and aligned the CEO and CTO.
+>
+> Three decisions. First, I made forecasting the first product, because it was measurable against the incumbent tools and where our science was strongest. Second, leadership and investors wanted pure SaaS, but enterprises needed their data in their own cloud. I recommended a managed service inside each client's environment and productized deployment with infrastructure as code. It cost a month and won two clients SaaS couldn't. Third, pricing. With the CEO, Sales and Finance, I priced by module on annual subscriptions: forecasting about $1.5 million, agents about $500,000 more. I rejected percentage-of-savings pricing, because savings depend on the client's execution.
+>
+> Deployment went from six months to four, all five clients renewed, two added agents, and we reached $7.5 million in ARR. Stripe disputes is the same play: prove value on one dispute type, then price against something the merchant can measure.
+
+---
 ## Cards still to build (in this order)
-2. Keystone consulting → product, pricing and GTM
 3. Forecasting Agent
 4. PBI 2.0 credit decisioning
