@@ -90,3 +90,82 @@ Your Drive draft has three workflows. What I can confirm from your records:
 - Whether the "$5M overstock" and "$5M to $2M" figures are comfortable to say.
 - One time AI was wrong in your own daily use, for C8.
 - Your own words for how you check AI output.
+
+---
+# UPDATE 2026-12-02: additions from rehearsal (read these first)
+
+## 12. C7 tightened for your pace (about 195 words, about 2:00 at about 100 words a minute)
+> At Keystone, I launched a forecasting platform about 20% more accurate than the client's incumbent tool, but planners still spent about four hours a day reviewing forecasts, finding anomalies, diagnosing causes and deciding what to do. That delayed weekly planning, and the client carried about $5 million of overstock. I made three decisions.
+>
+> First, where to use AI. Spotting anomalies followed repeatable criteria, so I kept it rules-based. Diagnosing the cause needs hypotheses, several datasets and business context, so I used an agent there.
+>
+> Second, how much autonomy. An early version acted on mid-confidence, reversible actions, and 60% were reversed. I reset to three tiers: autonomous for low-risk actions, recommend-and-approve for the rest, and surface-only for the riskiest. An accurate action isn't the same as an acceptable one.
+>
+> Third, how to evaluate: golden datasets, tool checks, an LLM judge for grounding, and expert review, then a soft launch. I required 70% acceptance before productionizing, then monitored quality, latency and cost.
+>
+> Planner effort fell from four hours a day to four hours a week, and 70% of recommendations were accepted at launch.
+
+**Fix from your last run:** you said "more than 80% of recommendations were adopted in production." Never say that. 70% is recommendation acceptance at launch; 80% is action acceptance after tiering (30% to 80%). Also drop "robust."
+
+## 13. Quality-slip answer (about 115 words, about 1:10)
+> After I launched the Forecasting Agent, adoption at one retailer fell from 70% to 50%. I read the rejected recommendations and the agent's traces. The retailer had moved its warehouse, so shipments dropped while orders stayed stable. The agent read that as unmet demand and confidently told planners to raise the forecast. It lacked the location data, and it didn't escalate, even though I'd instructed it to when evidence was thin.
+>
+> I added the location data, tightened the guardrail so it escalates when critical context is missing, and put the case into regression testing. Adoption recovered to about 70%.
+>
+> What I took from it: telling an agent to recognize uncertainty isn't enough. You have to test that it does.
+
+Say "confidently recommended the wrong action," not "hallucinated."
+
+## 14. Guardrails that stop plausible-but-wrong recommendations
+**Documented (what you did):** added the retailer's location data; an "act only with sufficient information" guardrail; the warehouse-move case in regression testing.
+**Additional ideas (say "I'd also add"):**
+1. Required-evidence checks before any recommendation (ship-from changes, promotions, retirements).
+2. A fixed diagnostic order; when shipments and orders diverge, check location or channel changes first.
+3. Require the agent to rule out one alternative explanation.
+4. Evidence and confidence gating in the tool layer; below threshold, drop to surface-only or escalate.
+5. Abstention cases in the evals, where the right answer is "I can't tell."
+6. A library of known failure scenarios run on every change.
+7. Monitoring with alerts: adoption by retailer, rejection reasons, unsupported-claim rate.
+**One-line answer:** "I put the guardrails in the tools, not just the prompt: require the supporting evidence, check for supply-side changes before concluding under-forecast, escalate below an evidence threshold, and test cases where the right answer is 'I can't tell.'"
+**Disputes link:** don't submit evidence you can't tie to a transaction record; hand the case to the merchant when it's missing.
+
+## 15. Cost versus quality (model routing), about 120 words
+> During the Forecasting Agent pilot, the AI workflow cost about as much as the manual work we were trying to eliminate. I had to cut cost without losing quality or user trust.
+>
+> I compared stronger and cheaper models on cost, latency and recommendation quality across different scenarios. Simple cases, like data-quality issues, didn't need the strongest model. Ambiguous cases with several possible causes did.
+>
+> So I routed by complexity: simple investigations to the cheaper model, complex ones to the stronger one.
+>
+> Run cost fell about 30%, with lower latency and no change in quality or adoption, validated in a small pilot.
+>
+> The right AI design isn't the most capable model everywhere. It's enough quality for each decision at the lowest sustainable cost.
+
+**OPEN ITEM, decide before the call:** your library says about 30% (confirmed 2026-10-15); your Drive doc says 40% (cost and latency). Use one number everywhere. Until you confirm, say "about 30%."
+
+## 16. Model tiers cheat sheet (concepts, not prices, for the interview)
+- Small and fast: classification, routing, simple checks; cheapest and quickest; weaker on ambiguous multi-step problems.
+- Mid-size: most production work; balanced.
+- Large or frontier: hard or high-stakes reasoning; best quality, highest cost and latency.
+- Reasoning modes: think before answering; best on multi-step problems; slower, more tokens.
+- Cost drivers: tokens in and out (output costs more), reasoning tokens, context length, number of tool calls.
+- Levers: routing, cascades, prompt caching, batching, shorter context, distillation.
+- Scale example (Anthropic list prices, cached 2026-11-03): the smallest Claude tier costs about 40x less per token than the large tier. Don't quote prices in the interview.
+**Interview line:** "I matched the model tier to the difficulty of the case. Small models cost a fraction of large ones, and on simple cases they were just as good, so I only paid for the large model where it changed the answer."
+
+## 17. C8: day-to-day AI use (about 190 words, about 1:55), from your last run
+> I use AI in three PM workflows: discovery, prototyping, and automating my own operational work.
+>
+> For discovery, I use AI to learn a domain and form hypotheses before I meet customers, and then I validate them with real customers. At Keystone, AI told me forecasting orders reflects demand better than shipments. But a CPG customer had three years of shipment data, and their systems were built around it. So I built shipment forecasting first and kept order forecasting on the roadmap.
+>
+> For prototyping, I built the first Forecasting Agent prototype with AI. Over 70% of its recommendations were adopted in testing, which won leadership's agreement to swap two months of accuracy work for the agent.
+>
+> And I built an agent that reads my email, documents and meeting notes, tracks project status, and drafts stakeholder updates. I review everything before I send it.
+**Fix:** don't say "deployed in one month"; your library says the prototype won two months of roadmap. **Still needed from you:** the tool you used for the prototype, and one time AI was wrong in your own use.
+
+## 18. Follow-ups to have ready (30 to 45 seconds each)
+- Why an agent, not more rules? (detection repeatable, diagnosis needs hypotheses and context)
+- Why not full autonomy? (60% of early mid-confidence reversible actions reversed; tiers by risk and reversibility)
+- How do you evaluate it? (golden datasets, tool checks, LLM judge for grounding, experts, soft launch, 70% gate, production monitoring)
+- Limits of an LLM judge? (checks grounding, not business correctness; keep expert review and sample traces)
+- What would you do differently? (more weight on missing-context and abstention cases in early evals)
+- Your role versus the scientists'? (they built the models and pipelines; you set the problem, the autonomy tiers, the launch gates, and the acceptance threshold) [CONFIRM wording]
