@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOQ: An ML recommendation product with a measured experiment and APIs that other teams reused · Shifia Mittal</title>
+<meta name="description" content="An ML recommendation product with a measured experiment and APIs that other teams reused. ~60% higher seller adherence.">
+<meta name="theme-color" content="#0b1a2e">
+<link rel="canonical" href="https://shifiamittal.com/work/moq/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shifia Mittal">
+<meta property="og:title" content="MOQ: An ML recommendation product with a measured experiment and APIs that other teams reused · Shifia Mittal">
+<meta property="og:description" content="An ML recommendation product with a measured experiment and APIs that other teams reused. ~60% higher seller adherence.">
+<meta property="og:url" content="https://shifiamittal.com/work/moq/">
+
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"MOQ: recommending order thresholds that cut shipping cost without hurting conversion","description":"An ML recommendation product with a measured experiment and APIs that other teams reused.","author":{"@type":"Person","name":"Shifia Mittal","url":"https://shifiamittal.com"},"mainEntityOfPage":"https://shifiamittal.com/work/moq/"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="/" aria-label="Shifia Mittal, home">Shifia Mittal</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="/work/" aria-current="page">Work</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<article>
+<header class="wrap case-head">
+  <p class="crumb"><a href="/work/">← All work</a></p>
+  <p class="eyebrow">Case study 09 · Amazon, supply chain and cost optimization</p>
+  <h1>MOQ: recommending order thresholds that cut shipping cost without hurting conversion</h1>
+  <p class="lede">An ML recommendation product with a measured experiment and APIs that other teams reused.</p>
+  <dl class="meta">
+    <div><dt>Role</dt><dd>Product owner. Strategy, experiment design, APIs.</dd></div>
+    <div><dt>Domain</dt><dd>Marketplace ML, experimentation</dd></div>
+    <div><dt>Scope</dt><dd>Science, engineering, Seller Central and country teams</dd></div>
+  </dl>
+  <ul class="stats stats-case"><li><span class="stat-v">~60%</span><span class="stat-l">higher seller adherence than control</span></li><li><span class="stat-v">20K</span><span class="stat-l">merchants, 120K offers</span></li><li><span class="stat-v">$20M</span><span class="stat-l">in seller shipping-cost savings</span></li><li><span class="stat-v">5×</span><span class="stat-l">seller visits from a home-page card</span></li></ul>
+</header>
+<div class="wrap case-grid">
+  <aside class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ol><li><a href="#the-problem">The problem</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#decisions">Decisions</a></li><li><a href="#results">Results</a></li></ol></aside>
+  <div class="case-body">
+<section class="sec"><h2 id="the-problem"><span class="sec-n">01</span>The problem</h2><p>A minimum order quantity is the number of units a customer must buy in one order. Set it too low and shipping cost per order rises. Set it too high and conversion falls. MOQ recommends an item-level threshold that balances both.</p></section>
+<section class="sec"><h2 id="how-it-works"><span class="sec-n">02</span>How it works</h2><p class="sec-intro">Two models feed one decision.</p>
+<ol class="flow"><li><span class="flow-n">1</span><h3>Predict conversion</h3><p>A classifier estimates how conversion changes with the threshold.</p></li><li><span class="flow-n">2</span><h3>Predict shipping cost</h3><p>A regression estimates shipping cost at each threshold.</p></li><li><span class="flow-n">3</span><h3>Apply the economics</h3><p>A profitability equation picks the best threshold per item and caches it.</p></li><li><span class="flow-n">4</span><h3>Serve</h3><p>APIs return a seller’s items with recommended thresholds, or an item’s accepted threshold for the website.</p></li></ol><p class="after">Both models run as SageMaker batch jobs. A Lambda applies the profitability equation and writes to a DynamoDB cache, and API Gateway with Lambda serves it. I also exposed each model as its own endpoint, which let me show sellers their potential sales impact and reuse the models in a shipping-cost optimization model.</p></section>
+<section class="sec"><h2 id="decisions"><span class="sec-n">03</span>Decisions</h2>
+<ol class="decisions"><li><span class="dec-n">a</span><div><h3>Optimize two competing objectives in one equation.</h3><p>Lower shipping cost and higher conversion pull against each other. A profitability equation over both models, rather than a rule on one, let the product recommend the thresholds that were best for the business and the seller.</p></div></li><li><span class="dec-n">b</span><div><h3>Prove it with a controlled experiment.</h3><p>I ran a 13-week experiment with treatment and control groups before the full rollout.</p><p class="outcome"><span class="lbl">Outcome</span>About 60% higher seller adherence, lower shipping cost, and no measurable decline in conversion.</p></div></li><li><span class="dec-n">c</span><div><h3>Design the APIs for reuse.</h3><p>The recommendation APIs were consumed by Seller Central and by country teams in two Asian countries. A home-page card drove five times as many seller visits.</p></div></li></ol></section>
+<section class="sec"><h2 id="results"><span class="sec-n">04</span>Results</h2>
+<div class="table-wrap"><table class="data compare">
+<thead><tr><th scope="col">Measure</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Note</th></tr></thead>
+<tbody><tr><th scope="row">Seller adherence</th><td data-label="Before">Control</td><td class="after-v" data-label="After">~60% higher</td><td class="muted" data-label="Note">Treatment versus control.</td></tr><tr><th scope="row">Reach</th><td data-label="Before">—</td><td class="after-v" data-label="After">20K merchants, 120K offers</td><td class="muted" data-label="Note"></td></tr><tr><th scope="row">Seller shipping-cost savings</th><td data-label="Before">—</td><td class="after-v" data-label="After">$20M</td><td class="muted" data-label="Note">Part of the $100M+ delivered across SPORT, TRACE and MOQ.</td></tr><tr><th scope="row">Conversion</th><td data-label="Before">—</td><td class="after-v" data-label="After">No measurable decline</td><td class="muted" data-label="Note">Before full rollout.</td></tr></tbody></table></div></section>
+    <div class="sec skills"><h2 class="sr-only">Skills demonstrated</h2><p class="lbl">Skills demonstrated</p><ul class="tags"><li>Experiment design</li><li>Two-sided trade-offs</li><li>API reuse</li><li>ML recommendation products</li></ul></div>
+    <p class="fine">Figures are rounded. Internal details are withheld.</p>
+  </div>
+</div>
+<nav class="wrap casenav" aria-label="More case studies">
+  <a class="prev" href="/work/sport/"><span>Previous · 08</span><b>SPORT</b></a>
+  <a class="next" href="/contact/"><span>Next</span><b>Get in touch</b></a>
+</nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="foot-name">Shifia Mittal</p>
+      <p class="foot-sub">Principal Product Manager, Technical<br>Seattle, Washington</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/work/">Work</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <div>
+      <a href="mailto:shifia.mittal09@gmail.com">shifia.mittal09@gmail.com</a>
+      <a href="https://www.linkedin.com/in/shifiamittal" rel="me noopener">LinkedIn</a>
+      
+    </div>
+  </div>
+  <div class="wrap foot-legal"><p>© 2026 Shifia Mittal. Client names are withheld and internal figures are rounded.</p></div>
+</footer>
+<script src="/main.js" defer></script>
+</body>
+</html>

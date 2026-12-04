@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit products: An ML underwriting product that moved SMB credit approval from 4% to 15% with positive economic profit · Shifia Mittal</title>
+<meta name="description" content="An ML underwriting product that moved SMB credit approval from 4% to 15% with positive economic profit. 4% → 15% SMB credit approval.">
+<meta name="theme-color" content="#0b1a2e">
+<link rel="canonical" href="https://shifiamittal.com/work/credit-products/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shifia Mittal">
+<meta property="og:title" content="Credit products: An ML underwriting product that moved SMB credit approval from 4% to 15% with positive economic profit · Shifia Mittal">
+<meta property="og:description" content="An ML underwriting product that moved SMB credit approval from 4% to 15% with positive economic profit. 4% → 15% SMB credit approval.">
+<meta property="og:url" content="https://shifiamittal.com/work/credit-products/">
+
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Extending credit to small businesses the bureaus couldn’t see","description":"An ML underwriting product that moved SMB credit approval from 4% to 15% with positive economic profit.","author":{"@type":"Person","name":"Shifia Mittal","url":"https://shifiamittal.com"},"mainEntityOfPage":"https://shifiamittal.com/work/credit-products/"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="wordmark" href="/" aria-label="Shifia Mittal, home">Shifia Mittal</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="/work/" aria-current="page">Work</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<article>
+<header class="wrap case-head">
+  <p class="crumb"><a href="/work/">← All work</a></p>
+  <p class="eyebrow">Case study 06 · Amazon Business Financing and Credit</p>
+  <h1>Extending credit to small businesses the bureaus couldn’t see</h1>
+  <p class="lede">An ML underwriting product that moved SMB credit approval from 4% to 15% with positive economic profit.</p>
+  <dl class="meta">
+    <div><dt>Role</dt><dd>Product owner for the ML credit product. Owned a goal tracked by Amazon’s senior leadership team.</dd></div>
+    <div><dt>Domain</dt><dd>Fintech, credit, responsible AI</dd></div>
+    <div><dt>Scope</dt><dd>Credit Science, engineering, risk, legal. Monthly VP-level reviews.</dd></div>
+  </dl>
+  <ul class="stats stats-case"><li><span class="stat-v stat-v-sm">4% → 15%</span><span class="stat-l">SMB credit approval</span></li><li><span class="stat-v">50K+</span><span class="stat-l">customers reached</span></li><li><span class="stat-v">$71M</span><span class="stat-l">incremental spend, with positive economic profit</span></li><li><span class="stat-v">6–8%</span><span class="stat-l">lower potential losses in simulation from a blended portfolio</span></li></ul>
+</header>
+<div class="wrap case-grid">
+  <aside class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ol><li><a href="#the-problem">The problem</a></li><li><a href="#decisions">Decisions</a></li><li><a href="#responsible-ai-choices">Responsible AI choices</a></li><li><a href="#a-second-credit-product">A second credit product</a></li><li><a href="#results">Results</a></li><li><a href="#what-i-took-from-it">What I took from it</a></li></ol></aside>
+  <div class="case-body">
+<section class="sec"><h2 id="the-problem"><span class="sec-n">01</span>The problem</h2><p>Small businesses drove a large share of sales on Amazon Business, but only 4% were approved for credit. Underwriting relied on credit bureau data that was missing for many small businesses, and credit lines had a high minimum. Manual reviews showed many declined businesses were creditworthy. Approved enterprise customers, meanwhile, rarely used their credit, because of a long onboarding process and generic marketing.</p></section>
+<blockquote class="pull"><p>Credit history wasn’t the only evidence of creditworthiness. Purchasing and payment behavior on Amazon was another.</p></blockquote>
+<section class="sec"><h2 id="decisions"><span class="sec-n">02</span>Decisions</h2>
+<ol class="decisions"><li><span class="dec-n">a</span><div><h3>Rebuild underwriting on Amazon behavioral data.</h3><p>I partnered with Credit Science to assess businesses on their purchasing and payment behavior rather than primarily on bureau records. I built it in-house because it was a differentiating capability, and bounded the downside with a small launch and progressive exposure.</p></div></li><li><span class="dec-n">b</span><div><h3>Test the concept before building.</h3><p>Concept testing with 20 to 30 potential customers showed that a checkout-only credit offer got a lukewarm response. Small businesses needed to know their monthly eligibility to plan purchases. The original design hid the limit in advance as a risk control. I redesigned the product to share eligibility at the start of each month, with lower limits, transaction-level controls and a pause on delinquency.</p></div></li><li><span class="dec-n">c</span><div><h3>Let simulation change the portfolio, not just the threshold.</h3><p>Pre-launch simulations with Data Science showed potential losses on the target small businesses. I didn’t lower approvals. I proposed adding lower-risk enterprise customers who had not been approved, and the updated simulation showed 6–8% lower potential losses. Engineering built the extra integrations. I also capped exposure by risk tier, restricted financing in high-loss categories, and optimized for economic profit, not approval counts.</p><p class="outcome"><span class="lbl">Outcome</span>A longer path to launch, and one that avoided scaling a loss-making segment.</p></div></li><li><span class="dec-n">d</span><div><h3>Batch scoring with a live eligibility check.</h3><p>I separated customer-level creditworthiness, assessed periodically in batch from purchase and repayment history, from transaction-level eligibility, checked live through an API at checkout. There was no real-time model inference in checkout, which avoided latency and availability dependencies. Real-time underwriting stayed on the roadmap.</p><p class="outcome"><span class="lbl">Outcome</span>Impact arrived about three months sooner. The lesson: decide which information must be fresh at transaction time.</p></div></li><li><span class="dec-n">e</span><div><h3>Phase the launch.</h3><p>A controlled 5% launch came first, with smaller limits and purchase-level controls. I monitored approvals, acceptance, spend and repayment before expanding. The work ran on annual objectives, quarterly milestones and biweekly sprints, with monthly VP-level business reviews.</p></div></li></ol></section>
+<section class="sec"><h2 id="responsible-ai-choices"><span class="sec-n">03</span>Responsible AI choices</h2><p class="sec-intro">Credit models carry obligations that most products don’t. These were the controls I put in place.</p>
+<dl class="layers"><div><dt>Inputs</dt><dd>The model used business-level data only. Owner personal attributes and ZIP code were excluded as restricted.</dd></div><div><dt>Transparency</dt><dd>Declined applicants received adverse-action reason codes.</dd></div><div><dt>Testing</dt><dd>I tested the model’s impact on small businesses versus enterprise customers, and monitored segment approvals after launch.</dd></div><div><dt>Review</dt><dd>The financial risk models were reviewed in parallel with Amazon’s financial risk teams. PII was handled throughout model building.</dd></div></dl></section>
+<section class="sec"><h2 id="a-second-credit-product"><span class="sec-n">04</span>A second credit product</h2><p>I also scaled a global consumer credit product with three levers: ML-personalized marketing ($15M in incremental revenue), credit bureau integrations (17% more data coverage and a 7% lift in approvals) and an onboarding redesign (50% fewer abandonments).</p></section>
+<section class="sec"><h2 id="results"><span class="sec-n">05</span>Results</h2>
+<div class="table-wrap"><table class="data compare">
+<thead><tr><th scope="col">Measure</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Note</th></tr></thead>
+<tbody><tr><th scope="row">SMB credit approval</th><td data-label="Before">4%</td><td class="after-v" data-label="After">15%</td><td class="muted" data-label="Note"></td></tr><tr><th scope="row">Incremental spend</th><td data-label="Before">—</td><td class="after-v" data-label="After">$71M</td><td class="muted" data-label="Note">50K+ customers, with positive economic profit.</td></tr><tr><th scope="row">Credit losses</th><td data-label="Before">—</td><td class="after-v" data-label="After">None after full launch</td><td class="muted" data-label="Note">The simulated blended portfolio had 6–8% lower potential losses.</td></tr></tbody></table></div></section>
+<section class="sec"><h2 id="what-i-took-from-it"><span class="sec-n">06</span>What I took from it</h2><p>Validate the customer opportunity and the portfolio economics separately. In a risk product, a good customer outcome can hide a bad portfolio.</p></section>
+    <div class="sec skills"><h2 class="sr-only">Skills demonstrated</h2><p class="lbl">Skills demonstrated</p><ul class="tags"><li>ML product in a regulated domain</li><li>Risk and economics trade-offs</li><li>Concept testing</li><li>Responsible AI</li><li>Phased launches</li></ul></div>
+    <p class="fine">Figures are rounded. Internal details are withheld.</p>
+  </div>
+</div>
+<nav class="wrap casenav" aria-label="More case studies">
+  <a class="prev" href="/work/fraud-score/"><span>Previous · 05</span><b>Business Fraud Score</b></a>
+  <a class="next" href="/work/trace/"><span>Next · 07</span><b>TRACE</b></a>
+</nav>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="foot-name">Shifia Mittal</p>
+      <p class="foot-sub">Principal Product Manager, Technical<br>Seattle, Washington</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/work/">Work</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <div>
+      <a href="mailto:shifia.mittal09@gmail.com">shifia.mittal09@gmail.com</a>
+      <a href="https://www.linkedin.com/in/shifiamittal" rel="me noopener">LinkedIn</a>
+      
+    </div>
+  </div>
+  <div class="wrap foot-legal"><p>© 2026 Shifia Mittal. Client names are withheld and internal figures are rounded.</p></div>
+</footer>
+<script src="/main.js" defer></script>
+</body>
+</html>
