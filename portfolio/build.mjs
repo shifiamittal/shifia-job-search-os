@@ -149,7 +149,7 @@ function workIndex() {
 
 function portrait() {
   return headshot
-    ? `<figure class="portrait"><img src="/assets/${headshot}" alt="Portrait of ${esc(site.name)}" width="800" height="1000" fetchpriority="high"></figure>`
+    ? `<figure class="portrait"><img src="/assets/${headshot}" alt="Portrait of ${esc(site.name)}" width="400" height="400" fetchpriority="high"></figure>`
     : `<figure class="portrait portrait-mono" aria-hidden="true"><span>SM</span></figure>`;
 }
 

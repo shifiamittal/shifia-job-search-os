@@ -307,3 +307,6 @@ a:hover { color: var(--blue); }
   .sec, .pull { break-inside: avoid; }
   a { color: #000; text-decoration: none; }
 }
+
+/* real headshot: circular crop (source image is a circle on white) */
+.portrait:not(.portrait-mono) { aspect-ratio: 1 / 1; border-radius: 50%; background: var(--paper-2); max-width: 280px; }
