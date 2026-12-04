@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://shifiamittal.com/sitemap.xml
