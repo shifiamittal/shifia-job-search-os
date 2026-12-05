@@ -1,6 +1,6 @@
 # Application Tracker
 
-Last updated: 2026-10-24
+Last updated: 2026-12-05 (weekly funnel rows added from Gmail + Calendar; per-company entries above are still as of 2026-10-24)
 Scope: current search (2026) only.
 Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applications made on company sites or through referrals aren't captured yet. Add them with `/app-tracker add`.
 
@@ -216,6 +216,46 @@ The tracker shows processes break after the first or second conversation and tha
 | Week ending | Referral asks sent | Referrals received | Applications | Screens | Interviews (later rounds) | Mock interviews | Active target-company processes |
 |---|---|---|---|---|---|---|---|
 | 2026-10-21 | — | — | — | — | — | — | 0 |
+| 2026-10-23 | — | — | 1 (Qualcomm, 10/22) | 0 | 0 | — | 0 |
+| 2026-10-30 | — | — | — | 3 (Stripe Radar recruiter 10/26; Coinbase recruiter 10/27; Plaid recruiter 10/29) | 0 | — | 3 (Stripe, Coinbase, Plaid) |
+| 2026-11-06 | — | — | — | 1 (WEX HR call 11/5, no reply since) | 1 (Stripe Radar, Product Sense, 11/6, passed) | — | 3 (Stripe, Coinbase?, WEX); Plaid rejected 11/4 |
+| 2026-11-13 | — | — | — | 1 (WEX HR video interview 11/11) | 0 (Rippling recruiter call cancelled 11/13; hiring manager passed on resume) | — | 3 (Stripe, Coinbase?, WEX) |
+| 2026-11-20 | — | — | — | 0 | 1 (Stripe Radar hiring-manager screen 11/17; went well, Stripe chose other candidates) | — | 2 (Coinbase?, WEX); Cisco late rejections 11/16-17; Rippling closed 11/20 |
+| 2026-11-27 | — | — | — | 0 | 0 | — | 2 (Coinbase?, WEX); no email or calendar activity found |
+| 2026-12-04 | — | — | — | 1 (Auger intro interview 12/2) | 1 (Stripe Radar Disputes hiring-manager screen 12/3; rejected 12/4) | — | 3 (Auger, GitLab, WEX?) |
+
+Source for rows after 10-21: Gmail and Google Calendar, pulled 2026-12-05, plus your corrections of the same day. "—" = not visible in email or calendar (referral asks, mock interviews, applications made on company sites without a confirmation email). Weeks run Saturday to Friday. Dates are as shown in your calendar (IST). "?" = outcome not in email.
+
+Applications note: only Qualcomm (10/22) falls inside these weeks. The Cisco applications (about 10/11-10/13, per Cisco confirmation emails) are earlier than the 10-21 baseline; their rejections arrived 10/13, 10/16, 11/16 and 11/17.
+
+### Stage-by-stage view (every process since 10-21)
+
+| Company / role | Source | Recruiter screen | Round 1 | Hiring-manager screen | Outcome |
+|---|---|---|---|---|---|
+| Stripe, PM Radar | Recruiter outreach | 10/26, passed | Product Sense 11/6, passed | 11/17, went well | Rejected: Stripe chose stronger candidates |
+| Stripe, PM Radar Disputes | Offered after Radar | — | — | 12/3 | Rejected 12/4 |
+| Plaid, Staff PM AI & Data Foundations | Not in email | 10/29 | — | — | Rejected 11/4 after the recruiter screen |
+| Coinbase, GPM Core Infra | Inbound recruiter | 10/27 | ? (candidate NDA signed; date not checked) | ? | Open, no outcome in email |
+| WEX, Sr AI PM (Agent Platform) | Inbound InMail | 11/5 HR call, then HR video 11/11 | ? | ? | No reply since |
+| Rippling, Lead PM Data Catalog | Inbound InMail | Call cancelled 11/13 | — | — | Rejected by hiring manager on resume (11/13, again 11/20) |
+| Auger, Principal PM | Inbound InMail | Intro interview 12/2 | ? | ? | Open |
+| GitLab, Staff PM | Inbound InMail | ? | Interview 12/10 (round unknown) | ? | Scheduled |
+| Qualcomm, Staff PDM | Cold application 10/22 | — | — | — | No response |
+| Cisco, 4 roles | Cold applications ~10/11-13 | — | — | — | Rejected (10/13, 10/16, 11/16, 11/17) |
+
+Read: 7 of the 10 processes started at the recruiter stage; Stripe is the only one that got past Round 1 (cleared a recruiter screen, Product Sense and a hiring-manager screen) and ended in rejection. The 2 cold-application sets (Qualcomm, Cisco) produced 0 screens. No referrals anywhere.
+
+### Pipeline status changes since 2026-10-21 (from Gmail)
+- **Qualcomm Staff PDM:** applied 2026-10-22. No reply in email.
+- **Plaid, Staff PM, AI & Data Foundations:** recruiter screen 2026-10-29, rejected 2026-11-04. You asked for feedback; no reply found.
+- **Rippling, Lead PM Data Catalog:** recruiter call cancelled 2026-11-13 (hiring manager passed). You re-sent a tailored resume; hiring manager declined again 2026-11-20.
+- **Cisco:** late rejections for Principal PM, AI (2026-11-16) and Staff PM, Enterprise AI (2026-11-17), applied about 10/11-13.
+- **Stripe Radar:** Product Sense 2026-11-06 (passed), hiring-manager screen 2026-11-17 (went well; other candidates chosen). Then Radar Disputes hiring-manager screen 2026-12-03. **Rejected 2026-12-04.**
+- **WEX, Senior AI PM (Agent Platform):** HR call 2026-11-05 and HR video interview 2026-11-11. No outcome in email.
+- **Coinbase GPM:** recruiter call 2026-10-27. Candidate NDA completed (date not checked). No outcome in email.
+- **Auger, Principal PM:** inbound via LinkedIn InMail; introductory interview 2026-12-02. Next step unknown.
+- **GitLab, Staff PM:** inbound via LinkedIn InMail; interview scheduled 2026-12-10.
+- **Shortlisted Search (recruiter Brian Williams):** call moved from 12/2 to 2026-12-05.
 
 ## LinkedIn Weekly Metrics
 
@@ -224,6 +264,15 @@ Self-reported from LinkedIn analytics. One row per week; add a new row each week
 | Week ending | Requests sent | Requests accepted | Accept rate | Total connections | Posts | Post impressions | Profile views (90-day) | Search appearances | Inbound (LinkedIn) | Inbound (other channels) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-10-21 | 30 | 2 | 7% | 2,339 | 1 | 409 | 369 | 48 | 1 | 0 |
+| 2026-10-23 | — | — | — | — | — | — | — | — | 2 | — |
+| 2026-10-30 | — | — | — | — | — | — | — | — | 4 | — |
+| 2026-11-06 | — | — | — | — | — | — | — | — | 8 | — |
+| 2026-11-13 | — | — | — | — | — | — | — | — | 3 | — |
+| 2026-11-20 | — | — | — | — | — | — | — | — | 7 | — |
+| 2026-11-27 | — | — | — | — | — | — | — | — | 0 | — |
+| 2026-12-04 | — | — | — | — | — | — | — | — | 4 | — |
+
+Rows after 10-21: only "Inbound (LinkedIn)" is filled, counted from LinkedIn InMail emails by date (28 total; some are staffing-agency or off-target roles). The 12/4 week also had 1 accepted invitation (Vardhan Bhavsar, 12/4); it is the only acceptance email in the mailbox, and LinkedIn does not email every acceptance. Requests sent, total connections, posts, impressions, profile views and search appearances are not in email. They need your LinkedIn analytics screenshots.
 
 **Read on 2026-10-21 (first week, no trend yet):**
 - **Top of funnel:** 2 of 30 requests accepted (7%). Personalized requests to the right people usually land well above that, so check who the 30 went to and what the notes said before sending the next batch. `/connection-request` drafts targeted, under-300-character notes.
