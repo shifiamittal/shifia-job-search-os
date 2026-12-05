@@ -226,6 +226,11 @@ For each JD requirement scored NONE:
 - Suggest whether a referral message should mention it (reference `/referral-request` skill)
 - If the gap is a years-of-experience shortfall, suggest how the addressing-weaknesses framework handles it
 
+### Step 7a: AI-Slop Pass (round a, before the reviews)
+Re-read every bullet and the summary against `context-library/resume-style-guide.md` ("Business writing" rules and the stock-phrase list) and CLAUDE.md's never-use words. Fix: stock phrases, repeated opening verbs, semicolon chains, tech-stack lists, stacked parentheticals, vague nouns ("solutions", "initiatives"). Keep every number and qualifier unchanged. Report the count of edits.
+
+Four-round polish map (run on every resume build): (a) Step 7a, (b) Step 7 recruiter + hiring-manager reviews, (c) Steps 7b and 8 truthfulness, (d) Step 8b Astra review.
+
 ### Step 7: Full Reviews (on the first draft, not just at the end)
 Run the full scored reviews from `sub-agents/` on the first draft. Quick inline passes miss real problems.
 1. **`sub-agents/recruiter-reviewer.md`**: the 6-second scan and its scores.
@@ -287,6 +292,13 @@ If experience-library.md contains entries marked as classified or with redacted 
 - Allow generalized bullets describing TYPE of work and SCALE without specifics: "Led analytical team of 12 producing decision-support products for senior government leaders."
 - Flag these as [CLASSIFIED -- generalized per security obligations], NOT as [UNVERIFIED].
 - Advise the user to have their security officer review the resume before submitting.
+
+### Step 8b: External Model Review (round d, OpenAI gpt-6-astra)
+Run after Step 8, on the traced draft. The user approved sending the full resume and JD to OpenAI (2026-12-05); the script still strips name, email, phone and links.
+1. Save the resume text and JD to scratchpad files, then run `.claude/skills/resume-tailor/astra-review.sh resume.txt jd.txt`. The key is injected by the network proxy; never ask for it in chat.
+2. Treat the output as suggestions only. Adopt wording and ordering fixes. Reject anything adding a claim, metric, or skill not in `experience-library.md`.
+3. Re-run Step 7b (fact check, style, render) on every edit adopted, and report adopted vs rejected in "Revisions".
+4. If the call fails (no credential, host blocked, error), say so in one line, skip this round, and continue. Do not block the resume.
 
 ### Step 9: Final Output
 Assemble the complete output in the format specified below. The deliverable is the edited **.docx and its PDF** (one page, rendered and checked). The markdown file in `resumes/` holds the analysis (gaps, reviews, traceability) and a text copy generated from the .docx. The .docx is the master.
