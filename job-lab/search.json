@@ -1,9 +1,9 @@
 {
   "titles": ["Principal Product Manager", "Principal Technical Product Manager", "Director of Product Management", "Head of Product"],
   "locations": ["Greater Seattle Area", "Remote"],
-  "posted_within_days": 14,
+  "posted_within_days": 1,
   "companies": [],
   "exclude_keywords": ["clearance", "unpaid"],
-  "max_jobs_per_run": 120,
+  "max_jobs_per_run": 40,
   "max_people_per_company": 25
 }
