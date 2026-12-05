@@ -9,7 +9,7 @@ import sys, re, json, subprocess
 resume, jd = (open(p, encoding="utf-8").read() for p in sys.argv[1:3])
 # Strip identifiers: email, phone, URLs, name line
 resume = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "[email]", resume)
-resume = re.sub(r"\+?\d[\d\s().-]{8,}\d", "[phone]", resume)
+resume = re.sub(r"\+?\(?\d{3}\)?[-.\s]\d{3}[-.\s]\d{4}", "[phone]", resume)  # not date ranges
 resume = re.sub(r"(https?://\S+|(?:www\.)?(?:linkedin|github)\.com/\S+)", "[link]", resume)
 resume = re.sub(r"(?i)shifia\s+mittal", "[candidate]", resume)
 prompt = (
