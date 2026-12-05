@@ -1,0 +1,1 @@
+Google,Microsoft,Snowflake,Uber,IBM,Oracle,SAP,LinkedIn,Intuit,Adobe,ServiceNow,NVIDIA,Workday,Cisco,Splunk,Hugging Face,Cursor,Atlassian,Zoom,Zillow,Confluent,DocuSign,CrowdStrike,Moveworks,Kinaxis,o9 Solutions,Blue Yonder,Coupa
