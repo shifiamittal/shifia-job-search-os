@@ -193,6 +193,9 @@ Jul 2012 – Dec 2012 · Gurugram, India
   2. Decisions and priority changes happened outside the Jira board and were never recorded there, so they were hard to trace.
   3. Long comment threads went unread, which led to re-explaining or losing details.
   4. Tickets were often unclear or insufficient even after time spent writing them; follow-up edits were needed after the meeting, and engineers sometimes skipped the ticket and went their own direction.
+- The Excel backlog covered the entire Keystone company (40 members), with company leaders collaborating on it (confirmed 2026-12-05).
+- Created and maintained a ticket template for everyone to update (confirmed 2026-12-05; no adoption metric).
+- Built a personal AI agent that tracked meeting notes, emails, Slack threads and her own inputs to maintain status updates and a decision log she could present on request. Status updates went to leadership and customers every week, after her review (human in the loop). Direct answer to pain points 1-3. No metrics on record [NEEDS DETAIL: tools used, time saved]. Separate from HAT-AI (confirm).
 - Not claimed: product ownership of a planning or developer tool; any metric on sprint or delivery performance.
 - Relevance: GitLab Staff PM, Agentic Planning (2026-12-05). Direct user-level experience with work items, boards, specs and backlog.
 
