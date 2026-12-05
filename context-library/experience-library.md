@@ -183,6 +183,19 @@ Jul 2012 – Dec 2012 · Gurugram, India
 - Mentored 4–5 people (junior PMs, interns); onboarded new PMs; 50+ hiring interviews across Keystone and Amazon (not a bar raiser).
 - Organized Keystone's product org into 3 lanes (customer data/deployment, forecasting models, planner app) with the CPO; ran weekly cross-team reviews.
 
+### Engineering Planning & Delivery Practice (added 2026-12-05, from user; no metrics on record)
+- Planned work in Jira for engineering and science teams of up to 20 people, at Amazon and at Keystone. At Keystone, led planning for the Data Platform team (see K15, K29).
+- Ran sprint planning every 2 weeks; maintained epics, tasks and backlog; ran daily status updates.
+- Wrote PRDs for product requirements, then converted each PRD into epics and tasks. Added detail to the Jira task description after sprint planning so engineers had enough to build from.
+- Kept backlog grooming in a shared Excel file rather than the Jira board, because company leaders needed to give feedback on the backlog, sometimes sent their own requirements in Excel, and everyone was comfortable with it. Status was tracked there too.
+- Firsthand planning pain points (use as product insight, not as achievements):
+  1. Engineers didn't keep task status current, and much of sprint planning time went to status.
+  2. Decisions and priority changes happened outside the Jira board and were never recorded there, so they were hard to trace.
+  3. Long comment threads went unread, which led to re-explaining or losing details.
+  4. Tickets were often unclear or insufficient even after time spent writing them; follow-up edits were needed after the meeting, and engineers sometimes skipped the ticket and went their own direction.
+- Not claimed: product ownership of a planning or developer tool; any metric on sprint or delivery performance.
+- Relevance: GitLab Staff PM, Agentic Planning (2026-12-05). Direct user-level experience with work items, boards, specs and backlog.
+
 ### Customer Discovery / UX
 - Planner interviews, workflow observations, feedback loops driving enterprise adoption (Keystone).
 - Seller research and behavioral data used to redesign inventory product; adoption +~10% (Amazon).
