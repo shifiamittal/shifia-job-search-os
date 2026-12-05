@@ -1,8 +1,8 @@
 # Interview History
 
-Last updated: 2026-10-15
-Total interviews: 4 (3 companies), plus a recruiter screen for Count (Albert Squiers, not recorded)
-Outcomes: 2 rejected (LawnStarter at HM review, Count after Round 2), 1 stalled (Ascerta)
+Last updated: 2026-12-05
+Total interviews: 12 graded calls (4 original + 8 since 2026-10-26), across Ascerta, LawnStarter, Count, Stripe (x4), Coinbase, ITpipes, Plaid, BrightHire. Not graded: WEX (no transcript), CEI America, Auger, Shortlisted Search.
+Outcomes: 5 rejected (LawnStarter, Count, Plaid, Stripe Radar, Stripe Disputes), 2 closed by company or dropped (Coinbase, ITpipes), 2 stalled or pending (Ascerta, BrightHire).
 
 Auto-maintained by `/interview-debrief`. After each real interview, run the debrief and this file updates automatically with questions, scores, signals, and patterns. Full debriefs with rewrites are in `interview-debriefs/`.
 
@@ -35,7 +35,191 @@ Auto-maintained by `/interview-debrief`. After each real interview, run the debr
 
 ---
 
+## Patterns update (2026-12-05, 12 graded calls)
+
+Full debriefs are in `interview-debriefs/` (index: `2026-12-05-all-screens-summary.md`).
+
+### Scores since 2026-10-26
+| Date | Company, stage | Score | Result |
+|---|---|---|---|
+| 10/26 | Stripe, recruiter screen | 7 | Advanced |
+| 10/27 | Coinbase, recruiter screen | 6.5 | Role filled by another candidate 11/13 |
+| 10/28 | ITpipes, recruiter intake | 4.5 | Dropped |
+| 10/29 | Plaid, recruiter screen | 6 | Rejected 11/4 after resume review by the Head of Data |
+| 11/6 | Stripe Radar, Product Sense | 7.5 | Passed |
+| 11/17 | Stripe Radar, hiring-manager screen | 5.5 | Stripe chose other candidates |
+| 11/27 | BrightHire, recruiter screen | 7 | No response yet |
+| 12/3 | Stripe Disputes, hiring-manager screen | 5.5 | Rejected 12/4 |
+
+### New strengths
+- **Structured case (Product Sense):** 7.5. User-first framing, prioritization with a named runner-up.
+- **Fraud and credit stories (A21, credit 4% → 15%):** 8/10 when told with the decision and the number.
+- **Researched company answer:** BrightHire 8.5/10.
+
+### New weaknesses (all confirmed in 2+ calls)
+- **Company-knowledge questions:** 3.5 (Stripe recruiter), 3 (Plaid), 3 (Stripe HM) vs 8.5 (BrightHire, prepared). Prepare a 3-fact brief for every call.
+- **Hiring-manager and business-owner questions:** screens average 5.5. P&L, pricing and vendor negotiation (Disputes) scored 4.7-5.5.
+- **Not choosing:** never answered "which of the three roles speaks to you" (Stripe HM); chose instantly at Coinbase and it went well.
+- **Length:** main answers 139-371 s vs a 120 s target. Disputes interviewer: "I'm way over the time."
+- **Metric drift:** $5M ARR (should be $7.5M); 6 → 3 months (6 → 4); ">80% adopted" (70%); 86/85 precision-recall (99/25); "30,000 sellers" (unverified).
+- **Compensation:** accepted a $195K base (ITpipes, 2/10); let "reasonable" stand without a number (BrightHire, 4/10).
+- **Employment status:** did not correct "Keystone right now" (ITpipes).
+- **Personal disclosure:** told Stripe's interviewer you were in India (11/6).
+
+### Outcome insight
+Plaid and Rippling rejected after your resume reached the hiring manager, not at the screen. Stripe progressed through three rounds and ended in rejection after two hiring-manager screens.
+
+### Recommended practice (next two weeks)
+1. 3-fact company brief + decide-which-role line before every call.
+2. `/mock-interview behavioral`: GM-style prompts (pricing, P&L, vendor), 120-second timer.
+3. Numbers card drill (7.5M ARR, 6 → 4, 70%, 99/25).
+4. Comp script at the first recruiter call (qa-master, $550-650K).
+
+---
+
 ## Interview Log
+
+### 2026-12-03 - Stripe - Product Manager, Radar Disputes - Hiring-manager screen
+- **Interviewer:** Sean (Disputes product lead)
+- **Format:** Behavioral, business-owner questions; role is GM-style (pricing, networks, AI automation)
+- **Questions asked:**
+  1. Intro - 7.5/10 - behavioral
+  2. Next role, more/less of - 5.5/10 - behavioral
+  3. Have you owned a P&L? - 5/10 - behavioral
+  4. Pricing decisions and result - 4.7/10 - execution
+  5. Fair price without outcomes / willingness to pay - 6, 6.5/10 - execution
+  6. Vendor and partner negotiations - 5.5/10 - behavioral
+  7. Model launch readiness - 5.5/10 - execution
+  8. Customer value vs business goals - 5.7/10 - behavioral
+  9. Candidate questions - 6.5/10
+- **Overall assessment:** weak-to-adequate (5.5/10)
+- **Outcome:** **Rejected 2026-12-04.**
+- **Signals:** Probed pricing x3 and vendors x3; accepted the ML answer quickly; said "I'm way over the time."
+- **Key improvement:** Lead GM-type roles with the Keystone pivot (pricing, add-on, ARR); under 120 s; use canonical 99/25 fraud numbers.
+- **Next round prediction:** None (rejected).
+- **Full debrief:** `interview-debriefs/2026-12-03-*.md`
+
+### 2026-11-27 - BrightHire (Zoom) - Principal Product Manager - Recruiter screen
+- **Interviewer:** Andres Cabezas
+- **Format:** Recruiter screen: research, background, logistics, comp
+- **Questions asked:**
+  1. What do you know about BrightHire? - 8.5/10 - culture fit
+  2. Tell me about yourself - 8/10 - behavioral
+  3. Why this opportunity - 7.5/10 - behavioral
+  4. Responsibilities you want - 5/10 - behavioral
+  5. Amazon, first role and last role - 6.5, 7/10 - behavioral
+  6. Keystone zero-to-one - 6.5/10 - behavioral
+  7. Sales and GTM collaboration - 5.5/10 - behavioral
+  8. Compensation expectation - 4/10 - comp
+- **Overall assessment:** adequate-to-strong (7/10)
+- **Outcome:** No response yet (promised 12/1).
+- **Signals:** "You really did the homework"; concrete next steps with CEO or head of engineering.
+- **Key improvement:** Give a number for comp; keep Keystone numbers canonical (6 → 4).
+- **Next round prediction:** First call with Ben (CEO) or Will (head of engineering), then the new head of product.
+- **Full debrief:** `interview-debriefs/2026-11-27-*.md`
+
+### 2026-11-17 - Stripe - Product Manager, Radar - Hiring-manager screen
+- **Interviewer:** Kadry (Radar product lead)
+- **Format:** Behavioral, two stories plus role discussion
+- **Questions asked:**
+  1. Intro - 7/10 - behavioral
+  2. How much do you know about Radar? - 3/10 - culture fit
+  3. Which of the three roles speaks to you? - 2/10 (never answered)
+  4. Simplified a complex system (TRACE) - 6/10 - behavioral
+  5. Alternatives and root cause (follow-up) - 4.5/10
+  6. Role vs data science (follow-up) - 6.5/10
+  7. Problem nobody wanted (MLOps, SR 11-7) - 6/10 - behavioral
+  8. Candidate questions - 6.5/10
+- **Overall assessment:** adequate (5.5/10)
+- **Outcome:** Stripe went with stronger candidates for Radar, then offered Radar Disputes.
+- **Signals:** Three interruptions on Q4; positive on the problem, concerned about the missing point of view.
+- **Key improvement:** Know the product; pick a role in the first 5 minutes; rebuild TRACE in decisions.
+- **Next round prediction:** Virtual loop if advanced.
+- **Full debrief:** `interview-debriefs/2026-11-17-*.md`
+
+### 2026-11-06 - Stripe - Product Manager, Radar - Round 1 (Product Sense)
+- **Interviewer:** Brendan (PM, Payments)
+- **Format:** Favorite-product discussion plus a case (Maps for hikers)
+- **Questions asked:**
+  1. Who is Maps built for? - 7.5/10 - product sense
+  2. What's different about Maps? - 6.5/10
+  3. Like and dislike - 6.5/10
+  4. How would you improve it? - 6.5-7/10
+  5. Hiker case: goal, segments, pain points, prioritization - 7.5-8/10
+  6. Hiker case: solutions - 6.5/10
+  7. Hiker case: metrics - 6.5/10
+- **Overall assessment:** strong (7.5/10)
+- **Outcome:** Passed. Feedback: strong users-first, structured; needs more novel solutions.
+- **Signals:** Few probes; praised structure.
+- **Key improvement:** Include one non-obvious solution; time-box the steps.
+- **Next round prediction:** Hiring-manager screen on three competencies: Stay Curious, Craft and Beauty, AI Fluency.
+- **Full debrief:** `interview-debriefs/2026-11-06-*.md`
+
+### 2026-10-29 - Plaid - Staff PM, AI & Data Foundations - Recruiter screen
+- **Interviewer:** Fernando Parada
+- **Format:** Recruiter screen: TMAY, platform story, logistics, comp
+- **Questions asked:**
+  1. Familiarity with Plaid - 3/10 - culture fit
+  2. Tell me about yourself - 7.5/10 - behavioral
+  3. Platform or product you built recently - 7.5/10 - execution
+  4. Why consider a move now - 5/10 - behavioral
+  5. What wouldn't have gone as well with another PM - 6.5/10 - behavioral
+  6. Candidate questions - 6/10
+- **Overall assessment:** adequate (6/10)
+- **Outcome:** Rejected 2026-11-04 after the Head of Data reviewed your resume.
+- **Signals:** Clear process; no concern stated.
+- **Key improvement:** Learn the company before the call; platform-flavored resume.
+- **Next round prediction:** Hiring-manager interview if the Head of Data approved.
+- **Full debrief:** `interview-debriefs/2026-10-29-*.md`
+
+### 2026-10-28 - ITpipes (via Prime Team Partners) - Senior Product Manager - Recruiter intake
+- **Interviewer:** Michael Gruenwald
+- **Format:** Staffing-firm intake: fit, commute, comp
+- **Questions asked:**
+  1. Apply if the other offer falls through? - 6.5/10
+  2. Why exploring / is Keystone being bought? - 3.5/10 - behavioral
+  3. Commute - 7/10
+  4. Comp capped at $195K base - 2/10 - comp
+  5. Candidate question: skills they want - 7/10
+- **Overall assessment:** weak (4.5/10)
+- **Outcome:** Dropped; the role was likely going to another candidate.
+- **Signals:** He opened with "we might have missed the boat."
+- **Key improvement:** Never accept a number below your floor; use the restructuring line.
+- **Next round prediction:** Interview with the head of product if the other candidate declined.
+- **Full debrief:** `interview-debriefs/2026-10-28-*.md`
+
+### 2026-10-27 - Coinbase - Group PM, Infrastructure - Recruiter screen
+- **Interviewer:** Aga Weston-Ball
+- **Format:** Recruiter screen (transcript partial: first 3 minutes lost, ends mid-answer)
+- **Questions asked:**
+  1. Which role speaks to you (core vs developer infra)? - 7.5/10 - role fit
+  2. Data scientists vs engineers as users - 7/10
+  3. How did you measure the CI/CD automation? - 4/10 - execution
+- **Overall assessment:** adequate-to-strong (6.5/10)
+- **Outcome:** Role filled by another candidate (11/13). Not a performance rejection.
+- **Signals:** Probed numbers twice; sent NDA and ID verification.
+- **Key improvement:** Have the deployment-time number on tap (-40%, 100+ models).
+- **Next round prediction:** Hiring-manager interview with the VP.
+- **Full debrief:** `interview-debriefs/2026-10-27-*.md`
+
+### 2026-10-26 - Stripe - Product Manager, Radar (2 roles) - Recruiter screen
+- **Interviewer:** Colleen Barnes
+- **Format:** Recruiter screen: background, technical complexity, process, level
+- **Questions asked:**
+  1. Last two years and fit - 7.5/10 - behavioral (TMAY)
+  2. Technical complexity decisions - 6.5/10 - technical
+  3. Looking for in next role - 5.5/10 - behavioral
+  4. Familiar with Radar? - 3.5/10 - culture fit
+  5. How did you save $18M? - 8/10 - execution
+  6. Actively interviewing? - 6.5/10
+  7. Work authorization - 8/10
+  8. Candidate questions (level, L3/L4) - 7.5/10
+- **Overall assessment:** strong (7/10)
+- **Outcome:** Advanced to Product Sense.
+- **Signals:** Positive: "definitely a fit," on the L3/L4 cusp.
+- **Key improvement:** Know Radar; fix 6 → 4 months.
+- **Next round prediction:** Product Sense.
+- **Full debrief:** `interview-debriefs/2026-10-26-*.md`
 
 ### 2026-10-12 - Count - Head of Product - Round 2
 - **Interviewer:** Chris Smith, co-founder (acting CTO; ex-Amazon, ex-Meta)
