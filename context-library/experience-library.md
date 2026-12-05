@@ -196,6 +196,19 @@ Jul 2012 – Dec 2012 · Gurugram, India
 - The Excel backlog covered the entire Keystone company (40 members), with company leaders collaborating on it (confirmed 2026-12-05).
 - Created and maintained a ticket template for everyone to update (confirmed 2026-12-05; no adoption metric).
 - Built a personal AI agent that tracked meeting notes, emails, Slack threads and her own inputs to maintain status updates and a decision log she could present on request. Status updates went to leadership and customers every week, after her review (human in the loop). Direct answer to pain points 1-3. No metrics on record [NEEDS DETAIL: tools used, time saved]. Separate from HAT-AI (confirm).
+- **Added 2026-12-05 (user answers for the GitLab resume):**
+  - **Personal status/decision-log agent:** ran every day for the last ~3 months; saves "almost 1 day of efficiency" for the user [CONFIRM unit: per week?]. Weekly updates (after her review) went to Keystone's CEO, CTO, President, CPO, her engineering team, and science leaders (earlier note: also customers).
+  - **Ticket template:** used by 20 engineers and scientists at Keystone; unclear tickets down 30% [CONFIRM how measured, for interviews].
+  - **Planning scope:** she planned (Jira sprints, backlog, PRDs → epics → tasks) for Keystone's entire enterprise AI platform team of **20 engineers and scientists**. Existing wording elsewhere is "30+ engineers and scientists" (product direction). Use 20 for sprint planning and 30+ for product direction, and say which when asked [CONFIRM these are two scopes].
+  - **Developer-facing adoption (stated by user):** fraud detection platform (BFS) used by 6 teams, ~15 engineers across them; MLOps platform (MDLC) used by 30 data scientists, and scientists deployed models self-service, removing the need for engineers in model deployment; Data Platform APIs used by 4 engineers at Keystone; SPORT and MOQ APIs used by 3 engineers [A15 says 3 partner teams; CONFIRM engineers vs teams].
+  - **Leadership-challenge story for planning roles (recommended 2026-12-05):** K12 on the resume (company decision against leadership and investors, cost stated up front, 2 more clients); K25 and K17 for interviews.
+  - **Deep Enterprise numbers derived from K32 (arithmetic from stored figures, no new facts; user to confirm before use):**
+    - Consulting unit economics: ~7 people × ~$400K = ~$2.8M cost vs $2M/yr revenue per flagship engagement.
+    - Delivery staffing: ~7 people per client under consulting → ~1 support FTE per client as a product (excluding shared platform and maintenance) = about 85% fewer delivery people per client.
+    - ARR split (K32 breakdown $2M + $2M + $2M + $1.5M = $7.5M): forecasting ~$1.5M/yr × 4 contracts = $6.0M (80%); agent module +$500K × 3 clients (2 upgrades + 1 bought both) = $1.5M (20%). [CONFIRM the third agent client is inside the $7.5M.]
+    - Two upgrades alone: 2 × $500K = $1.0M ACV added = ~13% of $7.5M ARR.
+    - Not safe to state: margin or gross margin (support-cost basis is only ~1 FTE and excludes platform costs); NRR (renewal timing not on record).
+    - Agent run cost −30% (K14): no baseline cost in dollars on record; use the percentage only.
 - Not claimed: product ownership of a planning or developer tool; any metric on sprint or delivery performance.
 - Relevance: GitLab Staff PM, Agentic Planning (2026-12-05). Direct user-level experience with work items, boards, specs and backlog.
 
