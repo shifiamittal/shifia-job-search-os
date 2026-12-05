@@ -1,15 +1,172 @@
 {
-"Anthropic":{"gh":"anthropic"},"OpenAI":{"ashby":"openai"},"Databricks":{"gh":"databricks"},"Glean":{"gh":"gleanwork"},
-"Sierra":{"ashby":"sierra"},"Scale AI":{"gh":"scaleai"},"Cohere":{"ashby":"cohere"},"Perplexity":{"ashby":"perplexity"},
-"Writer":{"ashby":"writer"},"Harvey":{"ashby":"harvey"},"Palantir":{"lever":"palantir"},"C3.ai":{"gh":"c3ai"},
-"Weights & Biases (CoreWeave)":{"gh":"coreweave"},"Anyscale":{"ashby":"anyscale"},"Hugging Face":{"workable":"huggingface"},
-"Cursor (Anysphere)":{"ashby":"anysphere"},"Replit":{"ashby":"replit"},"Datadog":{"gh":"datadog"},"Flexport":{"gh":"flexport"},
-"Stripe":{"gh":"stripe"},"Ramp":{"ashby":"ramp"},"Brex":{"gh":"brex"},"Block":{"gh":"block"},"Instacart":{"gh":"instacart"},
-"Atlassian":{"lever":"atlassian"},"HubSpot":{"gh":"hubspotjobs"},"Zoom":{"gh":"zoom"},"Twilio":{"gh":"twilio"},
-"Smartsheet":{"gh":"smartsheet"},"Zillow":{"gh":"zillow"},"Elastic":{"gh":"elastic"},"MongoDB":{"gh":"mongodb"},
-"Confluent":{"gh":"confluent"},"Okta":{"gh":"okta"},"DocuSign":{"gh":"docusign"},"Affirm":{"gh":"affirm"},
-"Coinbase":{"gh":"coinbase"},"Plaid":{"lever":"plaid"},"CrowdStrike":{"gh":"crowdstrike"},"Moveworks (ServiceNow)":{"gh":"moveworks"},
-"Anaplan":{"gh":"anaplan"},"Kinaxis":{},"o9 Solutions":{"gh":"o9solutions"},"Blue Yonder":{},"Coupa":{},"Uber":{},"DoorDash":{"gh":"doordashusa"},
-"Expedia Group":{},"Intuit":{},"Adobe":{},"Salesforce":{},"ServiceNow":{},"Snowflake":{},"NVIDIA":{},"Workday":{},"SAP":{},
-"Oracle":{},"Cisco / Splunk":{},"IBM":{},"LinkedIn":{},"Google (Cloud / Gemini Enterprise)":{},"Microsoft":{}
+ "Anthropic": {
+  "gh": "anthropic"
+ },
+ "OpenAI": {
+  "ashby": "openai"
+ },
+ "Databricks": {
+  "gh": "databricks"
+ },
+ "Glean": {
+  "gh": "gleanwork"
+ },
+ "Sierra": {
+  "ashby": "sierra"
+ },
+ "Scale AI": {
+  "gh": "scaleai"
+ },
+ "Cohere": {
+  "ashby": "cohere"
+ },
+ "Perplexity": {
+  "ashby": "perplexity"
+ },
+ "Writer": {
+  "ashby": "writer"
+ },
+ "Harvey": {
+  "ashby": "harvey"
+ },
+ "Palantir": {
+  "lever": "palantir"
+ },
+ "C3.ai": {
+  "gh": "c3iot"
+ },
+ "Weights & Biases (CoreWeave)": {
+  "gh": "coreweave"
+ },
+ "Anyscale": {
+  "ashby": "anyscale"
+ },
+ "Hugging Face": {
+  "workable": "huggingface"
+ },
+ "Cursor (Anysphere)": {},
+ "Replit": {
+  "ashby": "replit"
+ },
+ "Datadog": {
+  "gh": "datadog"
+ },
+ "Flexport": {
+  "gh": "flexport"
+ },
+ "Stripe": {
+  "gh": "stripe"
+ },
+ "Ramp": {
+  "ashby": "ramp"
+ },
+ "Brex": {
+  "gh": "brex"
+ },
+ "Block": {
+  "gh": "block"
+ },
+ "Instacart": {
+  "gh": "instacart"
+ },
+ "Atlassian": {},
+ "HubSpot": {
+  "gh": "hubspotjobs"
+ },
+ "Zoom": {},
+ "Twilio": {
+  "gh": "twilio"
+ },
+ "Smartsheet": {
+  "gh": "smartsheet"
+ },
+ "Zillow": {},
+ "Elastic": {
+  "gh": "elastic"
+ },
+ "MongoDB": {
+  "gh": "mongodb"
+ },
+ "Confluent": {},
+ "Okta": {
+  "gh": "okta"
+ },
+ "DocuSign": {},
+ "Affirm": {
+  "gh": "affirm"
+ },
+ "Coinbase": {
+  "gh": "coinbase"
+ },
+ "Plaid": {
+  "ashby": "plaid"
+ },
+ "CrowdStrike": {},
+ "Moveworks (ServiceNow)": {},
+ "Anaplan": {
+  "gh": "anaplan"
+ },
+ "Kinaxis": {},
+ "o9 Solutions": {},
+ "Blue Yonder": {},
+ "Coupa": {},
+ "Uber": {},
+ "DoorDash": {
+  "gh": "doordashusa"
+ },
+ "Expedia Group": {
+  "wd": {
+   "host": "expedia.wd108.myworkdayjobs.com",
+   "site": "expedia/search"
+  }
+ },
+ "Intuit": {
+  "wd": {
+   "host": "intuit.wd1.myworkdayjobs.com",
+   "site": "intuit/Intuit"
+  }
+ },
+ "Adobe": {
+  "wd": {
+   "host": "adobe.wd5.myworkdayjobs.com",
+   "site": "adobe/external_experienced"
+  }
+ },
+ "Salesforce": {
+  "wd": {
+   "host": "salesforce.wd12.myworkdayjobs.com",
+   "site": "salesforce/External_Career_Site"
+  }
+ },
+ "ServiceNow": {
+  "wd": {
+   "host": "servicenow.wd1.myworkdayjobs.com",
+   "site": "servicenow/Global"
+  }
+ },
+ "Snowflake": {},
+ "NVIDIA": {
+  "wd": {
+   "host": "nvidia.wd5.myworkdayjobs.com",
+   "site": "nvidia/NVIDIAExternalCareerSite"
+  }
+ },
+ "Workday": {
+  "wd": {
+   "host": "workday.wd5.myworkdayjobs.com",
+   "site": "workday/Workday"
+  }
+ },
+ "SAP": {},
+ "Oracle": {},
+ "Cisco / Splunk": {
+  "wd": {
+   "host": "cisco.wd5.myworkdayjobs.com",
+   "site": "cisco/Cisco_Careers"
+  }
+ },
+ "IBM": {},
+ "LinkedIn": {},
+ "Google (Cloud / Gemini Enterprise)": {},
+ "Microsoft": {}
 }
