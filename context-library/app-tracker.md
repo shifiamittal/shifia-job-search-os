@@ -268,7 +268,7 @@ Set 2026-10-21 from a single week of baseline data. "—" = not reported. The we
 | Mock interviews | — | 1 | 10 | 0 |
 | Active processes at target companies | 0 | — | 3+ | 0 confirmed at target companies (GitLab and WEX are live; Stripe closed 12/4) |
 
-## Weekly Funnel (LinkedIn + pipeline)
+## Weekly Funnel (LinkedIn + job search progress)
 
 | Metric | Wk ending 10/21 | Wk ending 10/23 | Wk ending 10/30 | Wk ending 11/6 | Wk ending 11/13 | Wk ending 11/20 | Wk ending 11/27 | Wk ending 12/4 |
 |---|---|---|---|---|---|---|---|---|
@@ -284,27 +284,20 @@ Set 2026-10-21 from a single week of baseline data. "—" = not reported. The we
 | Search appearances | 48 | — | — | — | — | — | — | 79 (Nov 24-30, 0%) |
 | Inbound recruiter messages (LinkedIn InMail) | 1 | 2 | 4 | 8 | 3 | 6 | 0 | 4 |
 | Inbound (other channels) | 0 | — | — | — | — | — | — | — |
-| **Pipeline** |  |  |  |  |  |  |  |  |
+| **Job search progress** |  |  |  |  |  |  |  |  |
 | Referral asks sent | — | — | 0 | 0 | 0 | 0 | 0 | 0 |
 | Referrals received | — | — | 0 | 0 | 0 | 0 | 0 | 0 |
-| Applications | — | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recruiter/HM screens | — | 0 | 3 | 1 | 1 | 0 | 0 | 0 |
-| Later-round interviews | — | 0 | 0 | 1 | 0 | 1 | 0 | 1 |
+| Applications | — | 1 (Qualcomm 10/22) | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recruiter/HM screens | — | 0 | 3 (Stripe 10/26, Coinbase 10/27, Plaid 10/29) | 1 (WEX HR call 11/5) | 1 (WEX HR video 11/11) | 0 | 0 | 0 (Auger 12/2 not taken) |
+| Later-round interviews | — | 0 | 0 | 1 (Stripe Product Sense 11/6, passed) | 0 | 1 (Stripe Radar HM screen 11/17, went well) | 0 | 1 (Stripe Radar Disputes HM screen 12/3) |
 | Mock interviews | — | — | 0 | 0 | 0 | 0 | 0 | 0 |
-| Rejections received (dated) | — | 0 | 0 | 1 | 1 | 2 | 0 | 1 |
-| Active processes | 0 | 0 | 3 | 3 | 3 | 3 | 3 | 2 |
+| Rejections received (dated) | — | 0 | 0 | 1 (Plaid 11/4) | 1 (Rippling 11/13) | 2 (Cisco 11/16, 11/17) | 0 | 1 (Stripe 12/4) |
+| Active processes | 0 | 0 | 3 (Stripe, Coinbase, Plaid) | 3 (Stripe, Coinbase, WEX) | 3 (Stripe, Coinbase, WEX) | 3 (Stripe, Coinbase, WEX) | 3 (Stripe, Coinbase, WEX) | 2 (GitLab, WEX) |
+| Job search status | Baseline. Rose International inbound under evaluation. | Applied to Qualcomm. No screens yet. | Three recruiter screens in one week. Referral asks still 0. | Plaid rejected at recruiter screen. Stripe Product Sense passed. WEX HR call held, no reply. | Rippling call cancelled (hiring manager passed on resume). WEX HR video interview held. | Stripe HM screen went well but Stripe chose stronger candidates and offered another role. Cisco late rejections. Rippling declined again 11/20. | No email or calendar activity found. | Stripe Disputes HM screen then rejection (Stripe closed). Coinbase closed the role (date unknown). Auger closed. GitLab recruiter screen booked for next week. |
 
-Source for columns after 10-21: Gmail and Google Calendar (pulled 2026-12-05) plus your corrections. Weeks run Saturday to Friday, dates as shown in your calendar (IST). "—" = not reported. From 10/30 on, referral asks, applications and mocks are 0 on your word (none since the Stripe prep began).
+Source for columns after 10-21: Gmail and Google Calendar (pulled 2026-12-05) plus your corrections. Weeks run Saturday to Friday, dates as shown in your calendar (IST). "—" = not reported. From 10/30 on, referral asks, applications and mocks are 0 on your word (none since the Stripe prep began). LinkedIn shows only the latest 7 days, so its blank cells cannot be backfilled.
 
-Notes by week:
-- **10/23:** Applied to Qualcomm 10/22.
-- **10/30:** Screens: Stripe recruiter 10/26, Coinbase 10/27, Plaid 10/29. Active: Stripe, Coinbase, Plaid.
-- **11/6:** Screen: WEX HR call 11/5. Later round: Stripe Product Sense 11/6, passed. Rejection: Plaid 11/4.
-- **11/13:** Screen: WEX HR video interview 11/11. Rejection: Rippling (hiring manager passed on your resume 11/13); its recruiter call was cancelled.
-- **11/20:** Later round: Stripe Radar hiring-manager screen 11/17 (went well; Stripe chose stronger candidates and offered another role). Rejections: Cisco x2 (11/16, 11/17), applied about 10/11-13.
-- **11/27:** No email or calendar activity found.
-- **12/4:** Later round: Stripe Radar Disputes hiring-manager screen 12/3. Rejection: Stripe 12/4. Auger recruiter screen not taken (closed). Active at week end: GitLab, WEX. Coinbase closed the role at an unknown date; it is counted active through 11/27. The Stripe Radar rejection date is also unknown (between 11/17 and 12/3) and is folded into the 12/4 Stripe rejection.
-- **Cisco applications (about 10/11-13)** and the three Cisco rejections before 11/16 fall before the 10/21 baseline and are not in the columns above.
+Notes: Coinbase is counted active through 11/27 because its closing date is unknown. The Stripe Radar rejection date is unknown (between 11/17 and 12/3) and is folded into the 12/4 Stripe rejection. The Cisco applications (about 10/11-13) and three Cisco rejections before 11/16 predate the 10/21 baseline and are not in the columns above.
 
 ### Stage-by-stage view (every process since 10-21)
 
@@ -337,7 +330,7 @@ Read: 7 of the 10 processes started at the recruiter stage. Stripe is the only o
 
 ## LinkedIn Notes
 
-The LinkedIn rows live in the Weekly Funnel table above. LinkedIn only shows the latest 7 days, so earlier weeks cannot be backfilled; paste the 7-day view each Friday. Inbound InMails are counted from LinkedIn InMail emails by date (27 unique since 10/22; the 11/20 week was 7 in my first count and is 6 after removing one thread counted twice).
+The LinkedIn rows and the job search progress rows share one table (Weekly Funnel above). LinkedIn only shows the latest 7 days, so earlier weeks cannot be backfilled; paste the 7-day view each Friday. Inbound InMails are counted from LinkedIn InMail emails by date (27 unique since 10/22; the 11/20 week was 7 in my first count and is 6 after removing one thread counted twice).
 
 **LinkedIn snapshot pasted 2026-12-05 (LinkedIn shows only the latest 7 days, so earlier weeks cannot be backfilled):**
 
