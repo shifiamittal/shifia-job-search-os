@@ -94,7 +94,7 @@ Sub-agents are specialized reviewer personas, not independent AI models. They fo
 
 ## Auto-Behaviors
 
-1. **After /resume-tailor:** Automatically run `/review-as-recruiter` and `/review-as-ats`. Auto-correct issues and note changes.
+1. **After /resume-tailor:** Automatically run `/review-as-recruiter` and `/review-as-ats`. Auto-correct issues and note changes. Also run the four-round polish (see `resume-tailor` Steps 7a, 7, 8, 8b): AI-slop pass, recruiter + hiring-manager screen, truthfulness audit, then OpenAI Astra feedback (skip with one line if unavailable).
 2. **After /interview-debrief:** Auto-update `context-library/interview-history.md`.
 3. **After any application action:** Prompt to update `/app-tracker`.
 4. **LinkedIn CSV import:** If user provides CSV, auto-populate `connection-tracker.md` cross-referenced against `target-companies.md`.
