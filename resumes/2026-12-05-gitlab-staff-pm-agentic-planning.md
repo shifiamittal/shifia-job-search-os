@@ -52,11 +52,13 @@ Title kept as **Principal Product Manager-Technical**. Contact links are live (L
 - **External critique (OpenAI Astra, anonymized):** flagged overcompressed summary, ambiguous "almost a day", "autonomous action acceptance", the 40-person vs 450+ employee mismatch, and dense bullets. Fixed except the 40-person wording (see open items).
 - **Risk a recruiter will probe:** you have planned *with* Jira but never owned a planning product, and the title is Principal against a Staff role at a $168K-$285.6K base. The summary does not claim planning-product ownership.
 
-## Open items (please confirm)
-1. **"Almost 1 day of efficiency":** per day, week or month? Left off the resume until confirmed.
-2. **"Excel backlog covering all 40 people" vs "450+ employees" in the Keystone line:** is 40 the AI team? Reword if so.
-3. **20 vs 30+ engineers and scientists:** treated as two scopes (sprint planning vs product direction). The base resume's "30+" is not used here.
-4. **Data Platform APIs (4 engineers) vs "5 client dashboards" vs SPORT/MOQ (3 engineers vs 3 partner teams):** the resume uses the library wording (partner teams); tell me which is right.
-5. **How "-30% unclear tickets" was measured** (needed for interviews).
-6. **Derived pricing numbers** (in `experience-library.md`, flagged): confirm before using any on a resume.
-7. **Known base-resume items:** 35% false-positive basis; "2 additional clients" credited once here (client-cloud bullet), removed from go-to-market.
+## Resolved 2026-12-05 (user answers)
+- Personal agent saves about a day a week: now on the resume.
+- Keystone had ~40 people, not 450+: "450+ employees" removed from the context line; backlog "covering all 40 people" stays.
+- Data Platform: 4 engineers built 5 client dashboards: on the resume. SPORT 3 partner teams: confirmed.
+- Ticket metric: share of tickets that drew requirement follow-up questions (her observation); resume wording changed to "cut tickets needing requirement follow-ups by 30%". Say in interviews that it is an observed count, not a tool metric.
+
+## Still open
+1. Derived pricing numbers (in `experience-library.md`): confirm before any use on a resume.
+2. The "20+ year" age of Keystone in the context line: confirm it still applies to the firm you describe.
+3. 35% false-positive basis (base resume item).
