@@ -217,12 +217,12 @@ The tracker shows processes break after the first or second conversation and tha
 |---|---|---|---|---|---|---|---|
 | 2026-10-21 | — | — | — | — | — | — | 0 |
 | 2026-10-23 | — | — | 1 (Qualcomm, 10/22) | 0 | 0 | — | 0 |
-| 2026-10-30 | — | — | — | 3 (Stripe Radar recruiter 10/26; Coinbase recruiter 10/27; Plaid recruiter 10/29) | 0 | — | 3 (Stripe, Coinbase, Plaid) |
-| 2026-11-06 | — | — | — | 1 (WEX HR call 11/5, no reply since) | 1 (Stripe Radar, Product Sense, 11/6, passed) | — | 3 (Stripe, Coinbase, WEX); Plaid rejected 11/4 |
-| 2026-11-13 | — | — | — | 1 (WEX HR video interview 11/11) | 0 (Rippling recruiter call cancelled 11/13; hiring manager passed on resume) | — | 3 (Stripe, Coinbase, WEX) |
-| 2026-11-20 | — | — | — | 0 | 1 (Stripe Radar hiring-manager screen 11/17; went well, Stripe chose other candidates) | — | 2 (Coinbase, WEX); Cisco late rejections 11/16-17; Rippling closed 11/20 |
-| 2026-11-27 | — | — | — | 0 | 0 | — | 2 (Coinbase, WEX); no email or calendar activity found |
-| 2026-12-04 | — | — | — | 0 (Auger recruiter screen 12/2 not taken; closed at application stage) | 1 (Stripe Radar Disputes hiring-manager screen 12/3; rejected 12/4) | — | 2 (GitLab, WEX?); Coinbase closed the role (date unknown, after the NDA) |
+| 2026-10-30 | 0 | 0 | 0 | 3 (Stripe Radar recruiter 10/26; Coinbase recruiter 10/27; Plaid recruiter 10/29) | 0 | 0 | 3 (Stripe, Coinbase, Plaid) |
+| 2026-11-06 | 0 | 0 | 0 | 1 (WEX HR call 11/5, no reply since) | 1 (Stripe Radar, Product Sense, 11/6, passed) | 0 | 3 (Stripe, Coinbase, WEX); Plaid rejected 11/4 |
+| 2026-11-13 | 0 | 0 | 0 | 1 (WEX HR video interview 11/11) | 0 (Rippling recruiter call cancelled 11/13; hiring manager passed on resume) | 0 | 3 (Stripe, Coinbase, WEX) |
+| 2026-11-20 | 0 | 0 | 0 | 0 | 1 (Stripe Radar hiring-manager screen 11/17; went well, Stripe chose other candidates) | 0 | 2 (Coinbase, WEX); Cisco late rejections 11/16-17; Rippling closed 11/20 |
+| 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 | 2 (Coinbase, WEX); no email or calendar activity found |
+| 2026-12-04 | 0 | 0 | 0 | 0 (Auger recruiter screen 12/2 not taken; closed at application stage) | 1 (Stripe Radar Disputes hiring-manager screen 12/3; rejected 12/4) | 0 | 2 (GitLab, WEX?); Coinbase closed the role (date unknown, after the NDA) |
 
 Source for rows after 10-21: Gmail and Google Calendar, pulled 2026-12-05, plus your corrections of the same day. "—" = not visible in email or calendar (referral asks, mock interviews, applications made on company sites without a confirmation email). Weeks run Saturday to Friday. Dates are as shown in your calendar (IST). "?" = outcome not in email.
 
