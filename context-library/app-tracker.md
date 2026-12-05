@@ -268,10 +268,23 @@ Set 2026-10-21 from a single week of baseline data. "—" = not reported. The we
 | Mock interviews | — | 1 | 10 | 0 |
 | Active processes at target companies | 0 | — | 3+ | 0 confirmed at target companies (GitLab and WEX are live; Stripe closed 12/4) |
 
-## Weekly Pipeline Activity
+## Weekly Funnel (LinkedIn + pipeline)
 
 | Metric | Wk ending 10/21 | Wk ending 10/23 | Wk ending 10/30 | Wk ending 11/6 | Wk ending 11/13 | Wk ending 11/20 | Wk ending 11/27 | Wk ending 12/4 |
 |---|---|---|---|---|---|---|---|---|
+| **LinkedIn** |  |  |  |  |  |  |  |  |
+| Connection requests sent | 30 | — | — | — | — | — | — | — |
+| Requests accepted | 2 | — | — | — | — | — | — | 1 (Vardhan; only acceptance email found) |
+| Accept rate | 7% | — | — | — | — | — | — | — |
+| Total connections | 2,339 | — | — | — | — | — | — | — |
+| Total followers | — | — | — | — | — | — | — | 2,392 (+1%) |
+| Posts | 1 | — | — | — | — | — | — | — |
+| Post impressions | 409 | — | — | — | — | — | — | 46 (last 7 days, 12%) |
+| Profile views | 369 (90-day) | — | — | — | — | — | — | 24 (last 7 days, 33%) |
+| Search appearances | 48 | — | — | — | — | — | — | 79 (Nov 24-30, 0%) |
+| Inbound recruiter messages (LinkedIn InMail) | 1 | 2 | 4 | 8 | 3 | 6 | 0 | 4 |
+| Inbound (other channels) | 0 | — | — | — | — | — | — | — |
+| **Pipeline** |  |  |  |  |  |  |  |  |
 | Referral asks sent | — | — | 0 | 0 | 0 | 0 | 0 | 0 |
 | Referrals received | — | — | 0 | 0 | 0 | 0 | 0 | 0 |
 | Applications | — | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -322,31 +335,28 @@ Read: 7 of the 10 processes started at the recruiter stage. Stripe is the only o
 - **GitLab, Staff PM:** inbound via LinkedIn InMail; recruiter screen scheduled for the week of 2026-12-07 (calendar shows 12/10).
 - **Shortlisted Search (recruiter Brian Williams):** call moved from 12/2 to 2026-12-05.
 
-## LinkedIn Weekly Metrics
+## LinkedIn Notes
 
-Self-reported from LinkedIn analytics, which only shows the latest 7 days, so earlier weeks cannot be backfilled. One column per week; add a new column each Friday.
+The LinkedIn rows live in the Weekly Funnel table above. LinkedIn only shows the latest 7 days, so earlier weeks cannot be backfilled; paste the 7-day view each Friday. Inbound InMails are counted from LinkedIn InMail emails by date (27 unique since 10/22; the 11/20 week was 7 in my first count and is 6 after removing one thread counted twice).
 
-| Metric | Wk ending 10/21 | Wk ending 10/23 | Wk ending 10/30 | Wk ending 11/6 | Wk ending 11/13 | Wk ending 11/20 | Wk ending 11/27 | Wk ending 12/4 |
-|---|---|---|---|---|---|---|---|---|
-| Connection requests sent | 30 | — | — | — | — | — | — | — |
-| Requests accepted | 2 | — | — | — | — | — | — | 1 (Vardhan; only acceptance email found) |
-| Accept rate | 7% | — | — | — | — | — | — | — |
-| Total connections | 2,339 | — | — | — | — | — | — | — (followers 2,392) |
-| Posts | 1 | — | — | — | — | — | — | — |
-| Post impressions | 409 | — | — | — | — | — | — | 46 (last 7 days) |
-| Profile views | 369 (90-day) | — | — | — | — | — | — | 24 (last 7 days) |
-| Search appearances | 48 | — | — | — | — | — | — | 79 (Nov 24-30) |
-| Inbound (LinkedIn InMail) | 1 | 2 | 4 | 8 | 3 | 6 | 0 | 4 |
-| Inbound (other channels) | 0 | — | — | — | — | — | — | — |
+**LinkedIn snapshot pasted 2026-12-05 (LinkedIn shows only the latest 7 days, so earlier weeks cannot be backfilled):**
 
-Inbound InMails are counted from LinkedIn InMail emails by date (27 unique since 10/22; some are staffing-agency or off-target roles). Everything else after 10/21 needs your LinkedIn screenshots. The 12/4 column uses the 7-day snapshot pasted on 12/5. LinkedIn also showed changes of +1% followers, +33% profile viewers, 0% search appearances and 12% post impressions (direction not shown). Followers (2,392) and connections (2,339) are different counts.
+| Metric | Value | Change shown by LinkedIn |
+|---|---|---|
+| Total followers | 2,392 | 1% |
+| Profile viewers (last 7 days) | 24 | 33% |
+| Search appearances (Nov 24-30, vs Nov 17-23) | 79 | 0% |
+| Post impressions (last 7 days) | 46 | 12% |
+
+Followers (2,392) and connections (2,339 in the baseline) are different counts, so they are not compared. Direction of the percentage changes was not shown. Versus the 10-week goals: search appearances 79 vs 150+/wk target (baseline 48; the 10/22 profile snapshot showed 105); avg post impressions 46 vs 1,000+ target (baseline 409). From here, paste the LinkedIn 7-day view each Friday and it gets logged that week.
+
+**Read on 2026-10-21 (first week, no trend yet):**
+- **Top of funnel:** 2 of 30 requests accepted (7%). Personalized requests to the right people usually land well above that, so check who the 30 went to and what the notes said before sending the next batch. `/connection-request` drafts targeted, under-300-character notes.
+- **Middle of funnel:** 369 profile views over 90 days is about 28 a week, and 48 search appearances this week. Both are low for someone targeting Principal roles, which fits with only 1 inbound message. `/linkedin-audit` works on headline and keywords so recruiters find you in search.
+- **Bottom of funnel:** 1 inbound on LinkedIn (Rose International contract role, logged above under Inbound / Evaluating), 0 through other channels.
+
 
 **Read on 2026-12-05:**
-- **Top of funnel:** nothing reported on requests since 10/21, and posts are not visible. 46 post impressions in 7 days is far below the 409 baseline and the 1,000+ goal.
-- **Middle of funnel:** 79 search appearances (goal 150+/wk) and 24 profile viewers a week. Search is the one metric above baseline (48); the 10/22 snapshot had shown 105. `/linkedin-audit` works on headline and keywords.
-- **Bottom of funnel:** 27 inbound InMails in 6 weeks is the strongest part of the funnel; both live processes (GitLab, WEX) started there. Quality is mixed: several are staffing-agency contracts.
-
-**Read on 2026-10-21 (baseline, first week):**
-- 2 of 30 requests accepted (7%). `/connection-request` drafts targeted, under-300-character notes.
-- 369 profile views over 90 days is about 28 a week, and 48 search appearances.
-- 1 inbound on LinkedIn (Rose International), 0 through other channels.
+- **Top of funnel:** requests sent and accepted are not reported since 10/21, and posts are not visible. 46 post impressions in 7 days is far below the 409 baseline and the 1,000+ goal.
+- **Middle of funnel:** 79 search appearances (goal 150+/wk; baseline 48; the 10/22 snapshot showed 105) and 24 profile viewers in 7 days. `/linkedin-audit` works on headline and keywords.
+- **Bottom of funnel:** 27 inbound InMails in 6 weeks is the strongest part of the funnel; both live processes (GitLab, WEX) started there. Several are staffing-agency contracts.
