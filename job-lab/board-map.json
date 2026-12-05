@@ -1,0 +1,15 @@
+{
+"Anthropic":{"gh":"anthropic"},"OpenAI":{"ashby":"openai"},"Databricks":{"gh":"databricks"},"Glean":{"gh":"gleanwork"},
+"Sierra":{"ashby":"sierra"},"Scale AI":{"gh":"scaleai"},"Cohere":{"ashby":"cohere"},"Perplexity":{"ashby":"perplexity"},
+"Writer":{"ashby":"writer"},"Harvey":{"ashby":"harvey"},"Palantir":{"lever":"palantir"},"C3.ai":{"gh":"c3ai"},
+"Weights & Biases (CoreWeave)":{"gh":"coreweave"},"Anyscale":{"ashby":"anyscale"},"Hugging Face":{"workable":"huggingface"},
+"Cursor (Anysphere)":{"ashby":"anysphere"},"Replit":{"ashby":"replit"},"Datadog":{"gh":"datadog"},"Flexport":{"gh":"flexport"},
+"Stripe":{"gh":"stripe"},"Ramp":{"ashby":"ramp"},"Brex":{"gh":"brex"},"Block":{"gh":"block"},"Instacart":{"gh":"instacart"},
+"Atlassian":{"lever":"atlassian"},"HubSpot":{"gh":"hubspotjobs"},"Zoom":{"gh":"zoom"},"Twilio":{"gh":"twilio"},
+"Smartsheet":{"gh":"smartsheet"},"Zillow":{"gh":"zillow"},"Elastic":{"gh":"elastic"},"MongoDB":{"gh":"mongodb"},
+"Confluent":{"gh":"confluent"},"Okta":{"gh":"okta"},"DocuSign":{"gh":"docusign"},"Affirm":{"gh":"affirm"},
+"Coinbase":{"gh":"coinbase"},"Plaid":{"lever":"plaid"},"CrowdStrike":{"gh":"crowdstrike"},"Moveworks (ServiceNow)":{"gh":"moveworks"},
+"Anaplan":{"gh":"anaplan"},"Kinaxis":{},"o9 Solutions":{"gh":"o9solutions"},"Blue Yonder":{},"Coupa":{},"Uber":{},"DoorDash":{"gh":"doordashusa"},
+"Expedia Group":{},"Intuit":{},"Adobe":{},"Salesforce":{},"ServiceNow":{},"Snowflake":{},"NVIDIA":{},"Workday":{},"SAP":{},
+"Oracle":{},"Cisco / Splunk":{},"IBM":{},"LinkedIn":{},"Google (Cloud / Gemini Enterprise)":{},"Microsoft":{}
+}
