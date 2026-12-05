@@ -1,15 +1,15 @@
 # Application Tracker
 
-Last updated: 2026-12-05 (weekly funnel rows added from Gmail + Calendar; per-company entries above are still as of 2026-10-24)
+Last updated: 2026-12-05 (every section refreshed from Gmail, Google Calendar and your updates)
 Scope: current search (2026) only.
-Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applications made on company sites or through referrals aren't captured yet. Add them with `/app-tracker add`.
+Sources: LinkedIn Easy Apply export (2026-10-14), Otter transcripts, Gmail and Google Calendar (2026-12-05), and your own corrections. Applications made on company sites or through referrals are not captured unless you tell me. Add them with `/app-tracker add`.
 
 ---
 
 ## Inbound / Evaluating
 
 ### Undisclosed client (via Rose International) - Principal Product Manager - Technical (contract)
-- **Status:** recruiter-outreach (evaluating; replied 2026-10-21 asking to learn more)
+- **Status:** recruiter-outreach (evaluating; no activity found since 2026-10-21)
 - **Source:** Inbound LinkedIn message from Anmol Tripathi, Resource Delivery Manager at Rose International (staffing agency), 2026-10-21
 - **Client:** Not named. The recruiter's "Principal Product Manager - Technical at Keystone AI" is your own past title pulled from your profile, not the client.
 - **Referral:** No
@@ -20,16 +20,35 @@ Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applicat
 - **Requirements (from recruiter):** 5–7 yrs industry experience, 2+ yrs PM; launched consumer products; cross-functional delivery with engineers, data scientists and researchers; program-level planning and exec reporting; stakeholder influence; strong writing and speaking. Preferred: ML, ranking or recommendation systems, Trust & Safety or integrity.
 - **Fit notes:** Seniority bar (5–7 yrs) is well below your 11+. ML depth and cross-functional science work match. Consumer launches, ranking/recsys and T&S are not core to your enterprise/platform AI target.
 - **Last action:** 2026-10-21 Replied asking how to discuss further; recruiter sent rate and requirements.
-- **Next action:** Decide go/no-go. If continuing, ask the recruiter to name the client and confirm whether the rate is negotiable before spending time on a screen.
+- **Next action:** Decide go/no-go and close it if you are not pursuing it. The rate is about half your comp floor; ask for the client name before spending time on a screen.
 - **History:**
   - 2026-10-21 Inbound from Anmol Tripathi (Rose International); you replied; recruiter shared rate, contract terms and requirements
 
-## Applying (resume ready, not yet submitted)
+### GitLab - Staff Product Manager
+- **Status:** recruiter-screen scheduled (week of 2026-12-07; confirmation email says Dec 10, 2026, 1:30 AM as displayed in your calendar)
+- **Source:** Inbound LinkedIn InMail ("Staff Product Manager role at GitLab!"), week ending 2026-12-04; interview scheduled through ModernLoop
+- **Referral:** No
+- **Next action:** Run `/company-research gitlab` and `/interview-prep gitlab staff product manager`. Look for a GitLab connection or referral before the screen (see Needs Attention).
+- **History:**
+  - Week ending 2026-12-04 Inbound InMail; recruiter screen booked
+
+### WEX - Senior AI Product Manager (Agent Platform)
+- **Status:** awaiting reply (HR call 2026-11-05 held; HR video interview 2026-11-11; no reply since)
+- **Source:** Inbound LinkedIn InMail ("Exciting Product Manager - AI opportunity at WEX for you"), week ending 2026-10-30
+- **Referral:** No
+- **Last action:** You sent a follow-up email to the WEX recruiting contact after scheduling; no response found in Gmail.
+- **Next action:** One more follow-up. If no reply in 7 days, mark ghosted.
+- **History:**
+  - Week ending 2026-10-30 Inbound InMail
+  - 2026-11-05 HR call (you confirmed it happened)
+  - 2026-11-11 HR video interview scheduled
+
+## Applied, awaiting response
 
 ### Qualcomm - Staff Product Data Manager (PDM), AI Platforms & Systems Solutions
-- **Status:** applying (resume ready 2026-10-22; not yet submitted)
+- **Status:** applied 2026-10-22 (Workday confirmation); no response in 6 weeks
 - **Job ID:** 3094805 · https://careers.qualcomm.com/careers/job/446720412804
-- **Date applied:** [not yet]
+- **Date applied:** 2026-10-22
 - **Referral:** No
 - **Resume version:** `resumes/Shifia_Mittal_Resume_Qualcomm.docx` / `.pdf` (analysis: `resumes/2026-10-22-qualcomm-staff-pdm-ai-platforms.md`)
 - **Cover letter:** No
@@ -40,62 +59,29 @@ Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applicat
 - **Location:** San Diego, CA, onsite 5 days/week. Conflicts with "Seattle, not open to relocation" in career-plan.md. Ask the recruiter whether Seattle or remote is possible.
 - **Comp:** $181.8K–$272.6K base + bonus + RSUs. Likely below the $380–400K TC floor. Confirm the full package at the screen.
 - **Fit:** est. 48/100 (job-fit-scorer, 2026-10-22). Gaps: Windows/NPU, WinML/DirectX, standards bodies. Level: Staff (below Principal).
-- **Last action:** 2026-10-22 Resume tailored (style guide, one page).
-- **Next action:** Look for a Qualcomm connection or referral (AI Platforms / Windows on Snapdragon) before submitting; submit by 2026-10-24; then follow up by 2026-10-31.
+- **Last action:** 2026-10-22 Application submitted via Workday.
+- **Next action:** Decide whether to chase (look for an AI Platforms connection first) or mark it closed. Est. fit 48/100, so it is not a quality application under the 70+ goal.
 - **History:**
   - 2026-10-22 Evaluated JD; resume tailored
+  - 2026-10-22 Application submitted (Workday confirmation email)
 
-## Recruiter Screen
+## Needs Attention
+- **GitLab recruiter screen (week of 2026-12-07):** run `/company-research gitlab` and `/interview-prep gitlab staff product manager`. Ask any GitLab connection for a referral first.
+- **Referrals: 0 asks sent since the search began (target 2/week).** The 2 live processes (GitLab, WEX) came from inbound InMails, not referrals. Run `/build-referral-graph` when Connections.csv is ready, and start with GitLab and WEX.
+- **Stripe debriefs:** run `/interview-debrief` on the 2026-11-17 and 2026-12-03 screens, and request feedback. Plaid feedback was requested 2026-11-04 with no reply.
+- **WEX:** no reply since the 2026-11-11 interview; send one follow-up, then mark ghosted if nothing in 7 days.
+- **Shortlisted Search (recruiter Brian Williams):** call on 2026-12-05; log the outcome.
+- **Qualcomm and Rose International:** decide whether to chase or close each; neither has moved in 6 weeks.
+- **Restart the weekly basics:** 0 applications, 0 referral asks and 0 mocks since the Stripe prep began (10/26). Target is 2-3 quality applications, 2 referral asks and 1 mock per week.
 
-### Coinbase - Group Product Manager, Core Infrastructure & Reliability
-- **Status:** recruiter-screen (scheduled Tue 2026-10-27, 11:00–11:30pm IST = 10:30–11:00am Seattle; booked via Aga's scheduling page)
-- **Job ID:** P76485 · https://www.coinbase.com/careers/positions/7997785 · Remote - USA (quarterly in-person "surges")
-- **Date applied:** not applied; recruiter outreach
-- **Source:** Inbound email from Aga Weston-Ball, Principal Technical Recruiter (agnieszka.westonball@coinbase.com), 2026-10-16; follow-up 2026-10-22 offering a direct intro to Bryan Gough (Sr. Director, Infra). Role partners with Bryan Gough and Alex Rodriguez.
-- **Referral:** No (recruiter-sourced)
-- **Resume version:** `resumes/Shifia_Mittal_Resume_Coinbase.docx` / `.pdf` (built 2026-10-24, platform framing; analysis: `resumes/2026-10-24-coinbase-gpm-core-infra.md`). Not sent yet (booking form said "resume shared: No")
-- **Cover letter:** No
-- **Connection at company:** None in connection-tracker.md
-- **Work product sent:** No
-- **Visa/sponsorship:** Not required
-- **Company tier:** Unranked (not in target-companies.md)
-- **Comp:** Shared by recruiter 2026-10-26: **level equivalent to Amazon L7; $744,280/year total, liquid (equity vests within 1 year).** Above the $600K target. Posted base $243,865–$286,900. Open: base/bonus/equity split; refreshers after year one.
-- **Fit:** est. 65/100 (job-fit-scorer, 2026-10-24; ~67 after counting MDLC as platform work). Strong: platform/developer experience, regulated environments, AI agents with human oversight. Gaps: 5+ yrs cloud infra, Kubernetes/networking depth, SLO/failover ownership. Scope sits on the career plan's "non-AI scope" line; the AI angle (agents for infra operations) must be real.
-- **Last action:** 2026-10-24 Resume tailored; reply to Aga drafted (confirm call, ask for JD/level/comp, attach resume).
-- **Next action:** Send reply + resume to Aga by 2026-10-25. Prep: 60-second pitch, honest infra-gap answer, comp handling, questions ("What made my profile stand out?", level, PM reports, how much of the scope is AI). Mock screen 2026-10-26. Decide on the Bryan Gough intro after the screen.
-- **History:**
-  - 2026-10-16 Inbound recruiter email (Aga Weston-Ball)
-  - 2026-10-22 Recruiter follow-up; recruiter screen booked for 2026-10-27
-  - 2026-10-24 JD reviewed; fit scored; resume tailored
-  - 2026-10-26 Aga shared JD, level (L7-equivalent) and comp ($744,280/yr liquid); reply confirming Tuesday + resume drafted
+---
 
-### Stripe - Product Manager, Radar – Fraud and Abuse Prevention
-- **Status:** recruiter-screen (scheduled Mon 2026-10-26; same call as the Radar role below)
-- **Job ID:** 8306158 · https://stripe.com/careers/apply/product-manager-radar-fraud-and-abuse-prevention/8306158
-- **Date applied:** not applied; recruiter outreach
-- **Source:** Recruiter outreach (recruiter name [CONFIRM])
-- **Referral:** No (Piyush Rohella not yet asked)
-- **Resume version:** `resumes/Shifia_Mittal_Resume_Stripe_Radar_Fraud_7.docx` / `.pdf` (v7, your edit of 2026-10-25: fraud bullets rebuilt from the BFS documents; retired 15%/5% claims removed). Not sent yet
-- **Cover letter:** No
-- **Connection at company:** Piyush Rohella (1st degree; PM at Stripe; former teammate in Amazon B2B Payments & Lending)
-- **Work product sent:** No
-- **Visa/sponsorship:** Not required
-- **Background check stage:** unknown
-- **Company tier:** Rank 37 in target-companies.md (fintech + ML fit; Seattle office)
-- **Location:** Chicago, New York, Seattle or South San Francisco; at least 50% in office
-- **Comp:** Posted US base $178.6K–$268K, spanning several levels. levels.fyi (US, updated 7/20/2026): L3 $372K, L4 $541K, L5 $605K TC. L3 would be below the $380–400K floor. **Comp-range-confirmed:** No. Ask for level and full package at the screen.
-- **Prior application:** Stripe ~2024, rejected after the initial screening (Product Sense + behavioral). Feedback in interview-history.md.
-- **Fit:** est. 73/100 (job-fit-scorer, 2026-10-24). Strong on fraud/risk/ML (A14 fraud threshold, precision 0.99 / recall 0.25) and on API products (A15, A16, K29). Partial on fraud-analyst tooling and SWE/DS background. Better growth trajectory than the Radar integrations role (ML core, AI-agent bot detection).
-- **Prep:** `interview-prep/2026-10-24-stripe-radar-recruiter-screen.md` (v3, refreshed 2026-10-24; covers both roles)
-- **Last action:** 2026-10-24 Fit scored; recruiter-screen prep built.
-- **Next action:** Message Piyush before the screen; ask the recruiter which level each role is scoped at; send a thank-you within 24 hours; run `/interview-debrief` after the call.
-- **History:**
-  - 2026-10-23 Recruiter outreach; screen scheduled for 2026-10-26
-  - 2026-10-24 Fit scored (73); prep built
-  - 2026-10-24 Tailored resume built (coverage 23/23: 16 strong, 7 partial)
+## Closed
+
+### Rejected (Stripe, Plaid, Rippling, Cisco, LawnStarter, Count, Anaplan)
 
 ### Stripe - Product Manager, Radar
-- **Status:** recruiter-screen (scheduled Mon 2026-10-26; same call as the Fraud and Abuse role above)
+- **Status:** rejected (recruiter screen 2026-10-26, Product Sense 2026-11-06 passed, hiring-manager screen 2026-11-17 went well; Stripe chose other candidates; then rejected 2026-12-04 after the Radar Disputes hiring-manager screen)
 - **Job ID:** 8301646 · https://stripe.com/careers/apply/product-manager-radar/8301646
 - **Date applied:** not applied; recruiter outreach
 - **Source:** Recruiter outreach (recruiter name [CONFIRM])
@@ -112,37 +98,36 @@ Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applicat
 - **Prior application:** Stripe ~2024, rejected after the initial screening (Product Sense + behavioral). Feedback in interview-history.md.
 - **Fit:** est. 72/100 (job-fit-scorer, 2026-10-24). Strongest skill match of the two roles: pricing (K32, +~$500K ACV upgrades), external developer APIs and partners (A15, K29, K30), fraud/risk (A14). Weaker growth trajectory (less AI scope).
 - **Prep:** `interview-prep/2026-10-24-stripe-radar-recruiter-screen.md` (v3, current; covers both roles). Earlier JD2-only version: `briefings/2026-10-23-prep-stripe.md` (doc version: https://claude.ai/artifact/JTUzDDVktteo6nD9VWfkd4), written before the 2026-10-24 library update.
-- **Last action:** 2026-10-24 Rescored after library update; prep refreshed.
-- **Next action:** Message Piyush for Radar-team intel and a referral before the screen; send a thank-you within 24 hours of the screen; run `/interview-debrief` after it.
+- **Last action:** 2026-12-04 Rejection email from Colleen Barnes after the Radar Disputes hiring-manager screen (2026-12-03).
+- **Next action:** Run /interview-debrief on the 2026-11-17 and 2026-12-03 screens while they are fresh. Stripe sends a Qualtrics feedback survey; you can also ask the recruiter for feedback. Thank-you notes if not yet sent.
 - **History:**
   - 2026-10-23 Recruiter outreach; screen scheduled for 2026-10-26; prep package built
   - 2026-10-24 Rescored (72) after library update; prep refreshed
+  - 2026-10-26 Recruiter screen (Colleen Barnes)
+  - 2026-11-06 Round 1, Product Sense (Zoom). Passed.
+  - 2026-11-17 Hiring-manager screen (Radar). Went well; Stripe went with stronger candidates.
+  - [date unknown] Stripe offered the Radar Disputes role
+  - 2026-12-03 Hiring-manager screen (Radar Disputes)
+  - 2026-12-04 Rejected
 
-### Ascerta - Principal Product Manager - AI Startup
-- **Status:** recruiter-screen (complete; awaiting team review)
-- **Date applied:** [CONFIRM]
-- **Referral:** No
-- **Connection at company:** None
-- **Company tier:** Unranked
-- **Comp-range-confirmed:** No (range not listed)
-- **Last action:** Screen with Darren Hogben (recruiter) 2026-09-28. Recruiter later said the team hadn't reviewed the interview recording yet.
-- **Next action:** One final follow-up to Darren this week. If no reply in 7 days, mark ghosted.
+### Plaid - Staff Product Manager, AI & Data Foundations
+- **Status:** rejected 2026-11-04 after the recruiter screen
+- **Stage rejected:** Recruiter screen (2026-10-29, Fernando Parada)
+- **Notes:** Rejection said other candidates' experience aligned more closely. You asked for feedback on 2026-11-04; no reply found.
 - **History:**
-  - 2026-09-28 Recruiter screen (Darren Hogben)
-  - [date] Recruiter: team yet to review recording
+  - 2026-10-29 Recruiter screen
+  - 2026-11-04 Rejected; feedback requested
 
-## Needs Attention
-- **Stripe Radar (2 roles):** recruiter screen Mon 2026-10-26. Ask Piyush Rohella for intel and a referral first; add the recruiter's name.
-- **Stripe Radar Fraud & Abuse: fraud-investigation story (A19).** Dig up the details before the hiring-manager round: which attack, which levers you found with BFS, what changed (feature, rule or control), any impact number, one-off vs. pattern. Then ask Claude to add it to experience-library.md (A19), the resume's fraud bullet, and the prep doc's hiring-manager answers. Until then, use the bridge answer in `resumes/2026-10-24-stripe-radar-fraud-abuse-pm.md` (Gaps, row 1).
-- **Ascerta:** stalled; send one final follow-up.
-- **Rose International contract:** decide go/no-go; rate is ~half your comp floor. Ask for the client name before a screen.
-- **Count:** send the post-rejection notes (interview-debriefs/2026-10-15-count-followup-notes.md).
+### Rippling - Lead Product Manager, Data Catalog
+- **Status:** rejected (hiring manager passed on your resume 2026-11-13; declined again 2026-11-20)
+- **Source:** Inbound LinkedIn InMail
+- **Stage rejected:** Before the recruiter call (call for 2026-11-14 IST cancelled 2026-11-13)
+- **Notes:** You re-sent a resume tailored to the role (semantic layer, governance, adoption); hiring manager still declined.
 
----
-
-## Closed
-
-### Rejected (3)
+### Cisco - 4 roles (Engineering PM x2, Principal PM AI, Staff PM Enterprise AI)
+- **Status:** rejected (4 rejection emails: 2026-10-13, 2026-10-16, 2026-11-16, 2026-11-17)
+- **Date applied:** about 2026-10-11 to 2026-10-13 (Cisco confirmation emails), cold applications
+- **Stage rejected:** Applied (no screen)
 
 ### LawnStarter - Principal PM, Service Experience
 - **Status:** rejected
@@ -175,58 +160,138 @@ Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applicat
   - 2026-04-27 Applied
   - [date unknown] Rejected
 
+### Closed without a rejection
+
+### Coinbase - Group Product Manager, Core Infrastructure & Reliability
+- **Status:** closed (recruiter screen 2026-10-27 passed; Coinbase closed the role before any interviews)
+- **Job ID:** P76485 · https://www.coinbase.com/careers/positions/7997785 · Remote - USA (quarterly in-person "surges")
+- **Date applied:** not applied; recruiter outreach
+- **Source:** Inbound email from Aga Weston-Ball, Principal Technical Recruiter (agnieszka.westonball@coinbase.com), 2026-10-16; follow-up 2026-10-22 offering a direct intro to Bryan Gough (Sr. Director, Infra). Role partners with Bryan Gough and Alex Rodriguez.
+- **Referral:** No (recruiter-sourced)
+- **Resume version:** `resumes/Shifia_Mittal_Resume_Coinbase.docx` / `.pdf` (built 2026-10-24, platform framing; analysis: `resumes/2026-10-24-coinbase-gpm-core-infra.md`). Not sent yet (booking form said "resume shared: No")
+- **Cover letter:** No
+- **Connection at company:** None in connection-tracker.md
+- **Work product sent:** No
+- **Visa/sponsorship:** Not required
+- **Company tier:** Unranked (not in target-companies.md)
+- **Comp:** Shared by recruiter 2026-10-26: **level equivalent to Amazon L7; $744,280/year total, liquid (equity vests within 1 year).** Above the $600K target. Posted base $243,865–$286,900. Open: base/bonus/equity split; refreshers after year one.
+- **Fit:** est. 65/100 (job-fit-scorer, 2026-10-24; ~67 after counting MDLC as platform work). Strong: platform/developer experience, regulated environments, AI agents with human oversight. Gaps: 5+ yrs cloud infra, Kubernetes/networking depth, SLO/failover ownership. Scope sits on the career plan's "non-AI scope" line; the AI angle (agents for infra operations) must be real.
+- **Last action:** 2026-10-27 Recruiter screen, passed. Candidate NDA completed afterwards. Coinbase then closed the role.
+- **Next action:** None. Keep the recruiter warm for future roles (Coinbase comp was $744K liquid, L7-equivalent, so it is the one confirmed above-floor signal this search).
+- **History:**
+  - 2026-10-16 Inbound recruiter email (Aga Weston-Ball)
+  - 2026-10-22 Recruiter follow-up; recruiter screen booked for 2026-10-27
+  - 2026-10-24 JD reviewed; fit scored; resume tailored
+  - 2026-10-26 Aga shared JD, level (L7-equivalent) and comp ($744,280/yr liquid); reply confirming Tuesday + resume drafted
+  - 2026-10-27 Recruiter screen held, passed
+  - [date unknown] Role closed by Coinbase; no interviews
+
+### Stripe - Product Manager, Radar – Fraud and Abuse Prevention
+- **Status:** closed (Stripe process ended 2026-12-04; see Stripe Radar entry)
+- **Job ID:** 8306158 · https://stripe.com/careers/apply/product-manager-radar-fraud-and-abuse-prevention/8306158
+- **Date applied:** not applied; recruiter outreach
+- **Source:** Recruiter outreach (recruiter name [CONFIRM])
+- **Referral:** No (Piyush Rohella not yet asked)
+- **Resume version:** `resumes/Shifia_Mittal_Resume_Stripe_Radar_Fraud_7.docx` / `.pdf` (v7, your edit of 2026-10-25: fraud bullets rebuilt from the BFS documents; retired 15%/5% claims removed). Not sent yet
+- **Cover letter:** No
+- **Connection at company:** Piyush Rohella (1st degree; PM at Stripe; former teammate in Amazon B2B Payments & Lending)
+- **Work product sent:** No
+- **Visa/sponsorship:** Not required
+- **Background check stage:** unknown
+- **Company tier:** Rank 37 in target-companies.md (fintech + ML fit; Seattle office)
+- **Location:** Chicago, New York, Seattle or South San Francisco; at least 50% in office
+- **Comp:** Posted US base $178.6K–$268K, spanning several levels. levels.fyi (US, updated 7/20/2026): L3 $372K, L4 $541K, L5 $605K TC. L3 would be below the $380–400K floor. **Comp-range-confirmed:** No. Ask for level and full package at the screen.
+- **Prior application:** Stripe ~2024, rejected after the initial screening (Product Sense + behavioral). Feedback in interview-history.md.
+- **Fit:** est. 73/100 (job-fit-scorer, 2026-10-24). Strong on fraud/risk/ML (A14 fraud threshold, precision 0.99 / recall 0.25) and on API products (A15, A16, K29). Partial on fraud-analyst tooling and SWE/DS background. Better growth trajectory than the Radar integrations role (ML core, AI-agent bot detection).
+- **Prep:** `interview-prep/2026-10-24-stripe-radar-recruiter-screen.md` (v3, refreshed 2026-10-24; covers both roles)
+- **Last action:** 2026-10-26 Recruiter screen (same call as the Radar role). The process continued as Radar, then Radar Disputes.
+- **Next action:** None for this role. The fraud-investigation story (A19) is still worth capturing in experience-library.md for future fraud/risk roles.
+- **History:**
+  - 2026-10-23 Recruiter outreach; screen scheduled for 2026-10-26
+  - 2026-10-24 Fit scored (73); prep built
+  - 2026-10-24 Tailored resume built (coverage 23/23: 16 strong, 7 partial)
+
+### Ascerta - Principal Product Manager - AI Startup
+- **Status:** closed (presumed ghosted: no update since the 2026-09-28 recruiter screen) [CONFIRM]
+- **Date applied:** [CONFIRM]
+- **Referral:** No
+- **Connection at company:** None
+- **Company tier:** Unranked
+- **Comp-range-confirmed:** No (range not listed)
+- **Last action:** Screen with Darren Hogben (recruiter) 2026-09-28. Recruiter later said the team hadn't reviewed the interview recording yet.
+- **Next action:** None unless you hear back.
+- **History:**
+  - 2026-09-28 Recruiter screen (Darren Hogben)
+  - [date] Recruiter: team yet to review recording
+
+### Auger - Principal Product Manager
+- **Status:** closed at application stage (you could not take the 2026-12-02 recruiter screen)
+- **Source:** Inbound LinkedIn InMail
+- **Next action:** None, unless you want to ask the recruiter to reopen it.
+
 ---
 
-## Pipeline Health (2026-10-15)
-- **Active:** 1 (Ascerta, stalled) · **Offers:** 0 · **Rejected:** 3 (Count, LawnStarter, Anaplan)
-- **Funnel, 2026:** 1 cold application → 0 screens. 3 recruiter/inbound processes → 3 screens → 1 second round (Count) → 0 offers.
-- **Where it breaks:** after the first or second conversation (LawnStarter at HM review, Count after the co-founder round). That points to interview performance, not resume or sourcing. See the patterns in `interview-history.md`: long answers, generic leadership and planning answers.
-- **Referral rate:** 0%. No process at a target company (Anthropic, OpenAI, Google, Microsoft, Salesforce). Next: `/build-referral-graph` once Connections.csv arrives.
-- **Top of funnel:** effectively empty. At Principal/Director level, 1–3 quality applications a week is healthy, and right now there are none.
+## Pipeline Health (2026-12-05)
+- **Active:** 2 (GitLab recruiter screen next week; WEX awaiting a reply after a 2026-11-11 interview) · plus Qualcomm awaiting a response and Rose International evaluating · **Offers:** 0 · **Final rounds:** 0
+- **Funnel, 2026:**
+  - **Cold applications:** 6 (Anaplan 1, Cisco 4, Qualcomm 1) → 0 screens (Anaplan and Cisco rejected; Qualcomm no response).
+  - **Recruiter and inbound processes:** 10 (Count, LawnStarter, Ascerta, Stripe, Plaid, Coinbase, WEX, Rippling, Auger, GitLab) → 7 recruiter screens held (Rippling cancelled, Auger not taken, GitLab pending) → 3 reached interviews (Count 2 rounds, LawnStarter HM review, Stripe Product Sense + 2 HM screens) → 0 offers.
+- **Where it breaks:** every process that reached a hiring-manager stage ended in rejection: LawnStarter, Count (co-founder round), Stripe Radar and Stripe Radar Disputes (4 of 4). Stripe is the closest: you cleared the recruiter screen and Product Sense, and the HM screen "went well", but Stripe went with stronger candidates. That is a competition signal more than a delivery problem. The earlier pattern (long answers, generic leadership and planning answers in `interview-history.md`) still applies; run the debriefs on the two Stripe HM screens to see whether it showed up there.
+- **Referral rate:** 0%. 0 referral asks sent, 0 received. Zero live processes came from a referral or a cold application; both live ones are inbound InMails.
+- **Top of funnel:** 1 application since 2026-10-21 (Qualcomm, 10/22), against a 2-3 per week target. 27 LinkedIn InMails came in over the same 6 weeks, which is plenty of inbound; the limit is outbound work (applications, referrals, mocks), which stopped during Stripe prep.
+- **Compensation signal:** Coinbase's L7-equivalent offer range ($744K liquid) was above the $600K target, but the role closed. Rose International ($177-193K) is about half the floor.
 
 ---
 
 ## 10-Week Goals (2026-10-21 → 2026-12-31)
 
-Set 2026-10-21 from a single week of baseline data. "—" = not reported yet; the first Friday check-in fills it in. Revisit at week 5 (2026-11-20).
+Set 2026-10-21 from a single week of baseline data. "—" = not reported. The week-5 revisit (2026-11-20) did not happen; revisit now (week 7 of 10).
 
 **What success looks like on 2026-12-31:** 3+ active processes at target companies, at least 2 of them through a referral, and at least 1 in a final round. Stretch: an offer at or above the $380–400K floor.
 
-The tracker shows processes break after the first or second conversation and that referrals are at 0%. So most of these goals are about referrals and getting more processes started, with interview practice alongside. LinkedIn reach comes after that.
+**Where you stand on 2026-12-05:** 1 live recruiter screen (GitLab) and 1 awaiting reply (WEX), 0 through referrals, 0 in a final round. Reaching the 12/31 goal needs a referral-led push in the next 3 weeks.
 
-| Metric | Baseline (wk of 10/21) | Weekly target | 10-week target |
-|---|---|---|---|
-| Connection requests sent (to target-company people) | 30 | 30 | 300 |
-| Acceptance rate | 7% | 25%+ by wk 4, 30%+ by wk 10 | 30%+ |
-| Total connections | 2,339 | +8–10 | ~2,420 |
-| Posts | 1 | 1–2 | 12+ |
-| Avg impressions per post | 409 | — | 1,000+ |
-| Profile views (rolling 90 days) | 369 | — | 600+ |
-| Search appearances (weekly) | 48 | — | 150+/wk |
-| Inbound recruiter messages (all channels) | 1 | — | 3+/wk, 1+/month at or above floor |
-| Referral asks sent | — | 2 | 20 |
-| Referrals received | — | — | 6+ cumulative |
-| Quality applications (fit 70+) | — | 2–3 | 20–25 |
-| Recruiter/HM screens | — | — | 6+ cumulative |
-| Mock interviews | — | 1 | 10 |
-| Active processes at target companies | 0 | — | 3+ |
+| Metric | Baseline (wk of 10/21) | Weekly target | 10-week target | Progress (2026-12-05) |
+|---|---|---|---|---|
+| Connection requests sent (to target-company people) | 30 | 30 | 300 | Not reported since 10/21 |
+| Acceptance rate | 7% | 25%+ by wk 4, 30%+ by wk 10 | 30%+ | Not reported (1 acceptance email on 12/4) |
+| Total connections | 2,339 | +8–10 | ~2,420 | Not reported (followers 2,392 is a different count) |
+| Posts | 1 | 1–2 | 12+ | Not reported |
+| Avg impressions per post | 409 | — | 1,000+ | 46 post impressions in the last 7 days |
+| Profile views (rolling 90 days) | 369 | — | 600+ | Not reported (24 in the last 7 days) |
+| Search appearances (weekly) | 48 | — | 150+/wk | 79 (Nov 24–30) |
+| Inbound recruiter messages (all channels) | 1 | — | 3+/wk, 1+/month at or above floor | 27 LinkedIn InMails in 6 weeks (about 4.5/wk). Above floor: Coinbase ($744K), now closed |
+| Referral asks sent | — | 2 | 20 | 0 |
+| Referrals received | — | — | 6+ cumulative | 0 |
+| Quality applications (fit 70+) | — | 2–3 | 20–25 | 0 (Qualcomm est. fit 48) |
+| Recruiter/HM screens | — | — | 6+ cumulative | 6 since 10/21 (4 recruiter: Stripe, Coinbase, Plaid, WEX; 2 HM: Stripe Radar, Stripe Disputes) |
+| Mock interviews | — | 1 | 10 | 0 |
+| Active processes at target companies | 0 | — | 3+ | 0 confirmed at target companies (GitLab and WEX are live; Stripe closed 12/4) |
 
 ## Weekly Pipeline Activity
 
-| Week ending | Referral asks sent | Referrals received | Applications | Screens | Interviews (later rounds) | Mock interviews | Active target-company processes |
-|---|---|---|---|---|---|---|---|
-| 2026-10-21 | — | — | — | — | — | — | 0 |
-| 2026-10-23 | — | — | 1 (Qualcomm, 10/22) | 0 | 0 | — | 0 |
-| 2026-10-30 | 0 | 0 | 0 | 3 (Stripe Radar recruiter 10/26; Coinbase recruiter 10/27; Plaid recruiter 10/29) | 0 | 0 | 3 (Stripe, Coinbase, Plaid) |
-| 2026-11-06 | 0 | 0 | 0 | 1 (WEX HR call 11/5, no reply since) | 1 (Stripe Radar, Product Sense, 11/6, passed) | 0 | 3 (Stripe, Coinbase, WEX); Plaid rejected 11/4 |
-| 2026-11-13 | 0 | 0 | 0 | 1 (WEX HR video interview 11/11) | 0 (Rippling recruiter call cancelled 11/13; hiring manager passed on resume) | 0 | 3 (Stripe, Coinbase, WEX) |
-| 2026-11-20 | 0 | 0 | 0 | 0 | 1 (Stripe Radar hiring-manager screen 11/17; went well, Stripe chose other candidates) | 0 | 2 (Coinbase, WEX); Cisco late rejections 11/16-17; Rippling closed 11/20 |
-| 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 | 2 (Coinbase, WEX); no email or calendar activity found |
-| 2026-12-04 | 0 | 0 | 0 | 0 (Auger recruiter screen 12/2 not taken; closed at application stage) | 1 (Stripe Radar Disputes hiring-manager screen 12/3; rejected 12/4) | 0 | 2 (GitLab, WEX?); Coinbase closed the role (date unknown, after the NDA) |
+| Metric | Wk ending 10/21 | Wk ending 10/23 | Wk ending 10/30 | Wk ending 11/6 | Wk ending 11/13 | Wk ending 11/20 | Wk ending 11/27 | Wk ending 12/4 |
+|---|---|---|---|---|---|---|---|---|
+| Referral asks sent | — | — | 0 | 0 | 0 | 0 | 0 | 0 |
+| Referrals received | — | — | 0 | 0 | 0 | 0 | 0 | 0 |
+| Applications | — | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recruiter/HM screens | — | 0 | 3 | 1 | 1 | 0 | 0 | 0 |
+| Later-round interviews | — | 0 | 0 | 1 | 0 | 1 | 0 | 1 |
+| Mock interviews | — | — | 0 | 0 | 0 | 0 | 0 | 0 |
+| Rejections received (dated) | — | 0 | 0 | 1 | 1 | 2 | 0 | 1 |
+| Active processes | 0 | 0 | 3 | 3 | 3 | 3 | 3 | 2 |
 
-Source for rows after 10-21: Gmail and Google Calendar, pulled 2026-12-05, plus your corrections of the same day. "—" = not visible in email or calendar (referral asks, mock interviews, applications made on company sites without a confirmation email). Weeks run Saturday to Friday. Dates are as shown in your calendar (IST). "?" = outcome not in email.
+Source for columns after 10-21: Gmail and Google Calendar (pulled 2026-12-05) plus your corrections. Weeks run Saturday to Friday, dates as shown in your calendar (IST). "—" = not reported. From 10/30 on, referral asks, applications and mocks are 0 on your word (none since the Stripe prep began).
 
-Applications note: only Qualcomm (10/22) falls inside these weeks. The Cisco applications (about 10/11-10/13, per Cisco confirmation emails) are earlier than the 10-21 baseline; their rejections arrived 10/13, 10/16, 11/16 and 11/17.
+Notes by week:
+- **10/23:** Applied to Qualcomm 10/22.
+- **10/30:** Screens: Stripe recruiter 10/26, Coinbase 10/27, Plaid 10/29. Active: Stripe, Coinbase, Plaid.
+- **11/6:** Screen: WEX HR call 11/5. Later round: Stripe Product Sense 11/6, passed. Rejection: Plaid 11/4.
+- **11/13:** Screen: WEX HR video interview 11/11. Rejection: Rippling (hiring manager passed on your resume 11/13); its recruiter call was cancelled.
+- **11/20:** Later round: Stripe Radar hiring-manager screen 11/17 (went well; Stripe chose stronger candidates and offered another role). Rejections: Cisco x2 (11/16, 11/17), applied about 10/11-13.
+- **11/27:** No email or calendar activity found.
+- **12/4:** Later round: Stripe Radar Disputes hiring-manager screen 12/3. Rejection: Stripe 12/4. Auger recruiter screen not taken (closed). Active at week end: GitLab, WEX. Coinbase closed the role at an unknown date; it is counted active through 11/27. The Stripe Radar rejection date is also unknown (between 11/17 and 12/3) and is folded into the 12/4 Stripe rejection.
+- **Cisco applications (about 10/11-13)** and the three Cisco rejections before 11/16 fall before the 10/21 baseline and are not in the columns above.
 
 ### Stage-by-stage view (every process since 10-21)
 
@@ -239,11 +304,11 @@ Applications note: only Qualcomm (10/22) falls inside these weeks. The Cisco app
 | WEX, Sr AI PM (Agent Platform) | Inbound InMail | 11/5 HR call, then HR video 11/11 | ? | ? | No reply since |
 | Rippling, Lead PM Data Catalog | Inbound InMail | Call cancelled 11/13 | — | — | Rejected by hiring manager on resume (11/13, again 11/20) |
 | Auger, Principal PM | Inbound InMail | 12/2, not taken | — | — | Closed at application stage |
-| GitLab, Staff PM | Inbound InMail | Scheduled next week (12/10) | — | — | Open |
+| GitLab, Staff PM | Inbound InMail | Scheduled week of 12/7 | — | — | Open |
 | Qualcomm, Staff PDM | Cold application 10/22 | — | — | — | No response |
 | Cisco, 4 roles | Cold applications ~10/11-13 | — | — | — | Rejected (10/13, 10/16, 11/16, 11/17) |
 
-Read: 7 of the 10 processes started at the recruiter stage; Stripe is the only one that got past Round 1 (cleared a recruiter screen, Product Sense and a hiring-manager screen) and ended in rejection. The 2 cold-application sets (Qualcomm, Cisco) produced 0 screens. No referrals anywhere.
+Read: 7 of the 10 processes started at the recruiter stage. Stripe is the only one that got past Round 1, and it ended in rejection. The 2 cold-application sets (Qualcomm, Cisco) produced 0 screens. No referrals anywhere.
 
 ### Pipeline status changes since 2026-10-21 (from Gmail)
 - **Qualcomm Staff PDM:** applied 2026-10-22. No reply in email.
@@ -259,34 +324,29 @@ Read: 7 of the 10 processes started at the recruiter stage; Stripe is the only o
 
 ## LinkedIn Weekly Metrics
 
-Self-reported from LinkedIn analytics. One row per week; add a new row each week.
+Self-reported from LinkedIn analytics, which only shows the latest 7 days, so earlier weeks cannot be backfilled. One column per week; add a new column each Friday.
 
-| Week ending | Requests sent | Requests accepted | Accept rate | Total connections | Posts | Post impressions | Profile views (90-day) | Search appearances | Inbound (LinkedIn) | Inbound (other channels) |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | 30 | 2 | 7% | 2,339 | 1 | 409 | 369 | 48 | 1 | 0 |
-| 2026-10-23 | — | — | — | — | — | — | — | — | 2 | — |
-| 2026-10-30 | — | — | — | — | — | — | — | — | 4 | — |
-| 2026-11-06 | — | — | — | — | — | — | — | — | 8 | — |
-| 2026-11-13 | — | — | — | — | — | — | — | — | 3 | — |
-| 2026-11-20 | — | — | — | — | — | — | — | — | 7 | — |
-| 2026-11-27 | — | — | — | — | — | — | — | — | 0 | — |
-| 2026-12-04 | — | — | — | — | — | 46 (last 7 days) | 24 (last 7 days; not the 90-day figure) | 79 (Nov 24-30) | 4 | — |
+| Metric | Wk ending 10/21 | Wk ending 10/23 | Wk ending 10/30 | Wk ending 11/6 | Wk ending 11/13 | Wk ending 11/20 | Wk ending 11/27 | Wk ending 12/4 |
+|---|---|---|---|---|---|---|---|---|
+| Connection requests sent | 30 | — | — | — | — | — | — | — |
+| Requests accepted | 2 | — | — | — | — | — | — | 1 (Vardhan; only acceptance email found) |
+| Accept rate | 7% | — | — | — | — | — | — | — |
+| Total connections | 2,339 | — | — | — | — | — | — | — (followers 2,392) |
+| Posts | 1 | — | — | — | — | — | — | — |
+| Post impressions | 409 | — | — | — | — | — | — | 46 (last 7 days) |
+| Profile views | 369 (90-day) | — | — | — | — | — | — | 24 (last 7 days) |
+| Search appearances | 48 | — | — | — | — | — | — | 79 (Nov 24-30) |
+| Inbound (LinkedIn InMail) | 1 | 2 | 4 | 8 | 3 | 6 | 0 | 4 |
+| Inbound (other channels) | 0 | — | — | — | — | — | — | — |
 
-Rows after 10-21: only "Inbound (LinkedIn)" is filled, counted from LinkedIn InMail emails by date (28 total; some are staffing-agency or off-target roles). The 12/4 week also had 1 accepted invitation (Vardhan Bhavsar, 12/4); it is the only acceptance email in the mailbox, and LinkedIn does not email every acceptance. Requests sent, total connections, posts, impressions, profile views and search appearances are not in email. They need your LinkedIn analytics screenshots.
+Inbound InMails are counted from LinkedIn InMail emails by date (27 unique since 10/22; some are staffing-agency or off-target roles). Everything else after 10/21 needs your LinkedIn screenshots. The 12/4 column uses the 7-day snapshot pasted on 12/5. LinkedIn also showed changes of +1% followers, +33% profile viewers, 0% search appearances and 12% post impressions (direction not shown). Followers (2,392) and connections (2,339) are different counts.
 
-**LinkedIn snapshot pasted 2026-12-05 (LinkedIn shows only the latest 7 days, so earlier weeks cannot be backfilled):**
+**Read on 2026-12-05:**
+- **Top of funnel:** nothing reported on requests since 10/21, and posts are not visible. 46 post impressions in 7 days is far below the 409 baseline and the 1,000+ goal.
+- **Middle of funnel:** 79 search appearances (goal 150+/wk) and 24 profile viewers a week. Search is the one metric above baseline (48); the 10/22 snapshot had shown 105. `/linkedin-audit` works on headline and keywords.
+- **Bottom of funnel:** 27 inbound InMails in 6 weeks is the strongest part of the funnel; both live processes (GitLab, WEX) started there. Quality is mixed: several are staffing-agency contracts.
 
-| Metric | Value | Change shown by LinkedIn |
-|---|---|---|
-| Total followers | 2,392 | 1% |
-| Profile viewers (last 7 days) | 24 | 33% |
-| Search appearances (Nov 24-30, vs Nov 17-23) | 79 | 0% |
-| Post impressions (last 7 days) | 46 | 12% |
-
-Followers (2,392) and connections (2,339 in the baseline) are different counts, so they are not compared. Direction of the percentage changes was not shown. Versus the 10-week goals: search appearances 79 vs 150+/wk target (baseline 48; the 10/22 profile snapshot showed 105); avg post impressions 46 vs 1,000+ target (baseline 409). From here, paste the LinkedIn 7-day view each Friday and it gets logged that week.
-
-**Read on 2026-10-21 (first week, no trend yet):**
-- **Top of funnel:** 2 of 30 requests accepted (7%). Personalized requests to the right people usually land well above that, so check who the 30 went to and what the notes said before sending the next batch. `/connection-request` drafts targeted, under-300-character notes.
-- **Middle of funnel:** 369 profile views over 90 days is about 28 a week, and 48 search appearances this week. Both are low for someone targeting Principal roles, which fits with only 1 inbound message. `/linkedin-audit` works on headline and keywords so recruiters find you in search.
-- **Bottom of funnel:** 1 inbound on LinkedIn (Rose International contract role, logged above under Inbound / Evaluating), 0 through other channels.
-
+**Read on 2026-10-21 (baseline, first week):**
+- 2 of 30 requests accepted (7%). `/connection-request` drafts targeted, under-300-character notes.
+- 369 profile views over 90 days is about 28 a week, and 48 search appearances.
+- 1 inbound on LinkedIn (Rose International), 0 through other channels.
