@@ -4,14 +4,16 @@ Last updated: 2026-10-22
 Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `/resume-tailor` applies every rule here to the first draft. Change a rule here, not in a single resume.
 
 ## Master file and layout
-- **Master layout and bullet bank (user decision, 2026-12-06):** `resumes/Shifia_Mittal_Base_Resume.docx` (layout) and `context-library/base-resume.md` (the bullet bank and its canonical numbers). Every new resume starts from the base resume: copy the .docx, then pick and trim bullets from the bank to fit one page. Do NOT start from R37 or any earlier tailored resume (they carry stale facts, e.g. "$5M ARR" and "$100M PE-backed"). Don't rebuild the layout from markdown. When new facts enter `experience-library.md`, add them to `base-resume.md` too.
+- **Master layout and bullet bank (user decision, 2026-12-06):** `resumes/Shifia_Mittal_Base_Resume.docx` (layout) and `context-library/base-resume.md` (the bullet bank and its canonical numbers). Every new resume starts from the base resume: copy the .docx, then pick and trim bullets from the bank to fit one page. Do NOT start from R37 or any earlier tailored resume (they carry stale facts, e.g. "$5M ARR" and "$100M PE-backed"). Don't rebuild the layout from markdown.
+- **How to tailor from the base (user correction, 2026-12-06):** The base docx is a long bullet bank, not a one-page resume. Tailoring means SELECTING bullets verbatim, in the base's order (Keystone leads with the 0→1 strategy bullet), and trimming to one page. Edit a base bullet only when it can't fit 2 lines or the JD needs one keyword; list every edit as base text vs. new text. Write a new bullet only for a fact that has no base bullet, and keep it as short as the base bullets. Never rewrite the bank into longer bullets. Summary: start from the base summary and change as little as possible.
+- **Amazon sub-roles:** show titles without years (only the Amazon span has years). Order sub-roles by relevance to the JD, not chronology (user, 2026-12-06). When new facts enter `experience-library.md`, add them to `base-resume.md` too.
 - One page, US Letter, Calibri 10pt body. Margins: 0.4" top and bottom, 0.55" left and right.
 - Dates are right-aligned with a single right tab stop at the right margin, never with tab padding.
 - Render to PDF and check the page after every edit round.
 - **Justify** the summary and every bullet (user's choice, 2026-10-24, Stripe resume). Word and LibreOffice leave the last line of each paragraph ragged, so short last lines still matter.
 
 ## Header
-- `SHIFIA MITTAL`, centered. Add the portfolio link after GitHub (user decision, 2026-12-06; URL needed).
+- `SHIFIA MITTAL`, centered. Add the portfolio link after GitHub: text `shifiamittal.com`, link `https://shifiamittal.com` (user decision, 2026-12-06).
 - Contact line: `email | 206-356-6348 | Seattle, WA, USA | linkedin.com/in/shifiamittal | github.com/shifiamittal`
 - Show full URLs as the link text, not "LinkedIn" or "GitHub". Links must be live: LinkedIn → `https://www.linkedin.com/in/shifiamittal`, GitHub → `https://github.com/shifiamittal`, email → `mailto:` with no stray characters.
 
