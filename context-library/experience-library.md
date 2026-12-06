@@ -1089,3 +1089,6 @@ Sources: user-provided docs, read in full 2026-10-25: "Business Fraud Score PRFA
 - **A8 CI/CD:** automated CI/CD removed about a week of engineering work per model and saved ~2 engineering HC over 2 years (previously only in the Coinbase resume).
 - **Keystone go-to-market (K22, K34, K1):** CPG reference customer, repeatable sales narrative (forecast performance, adoption, then less planner investigation time via the agent), better demos, enterprise security capabilities, deployment automation; credited with 2 additional clients. [CONFIRM: same "2 additional clients" is credited to the client-cloud deployment decision in K12]
 - **Global consumer credit product (confirmed 2026-11-23, user):** the **$15M incremental revenue** from ML-personalized marketing belongs to the global consumer credit product (with +17% bureau data coverage, +7% approval, -50% onboarding abandonment).
+
+
+**Confirmed 2026-12-06:** the scientists-extend-models-independently result applies to the flagship client (a CPG) and then to every other client. The client engineering session was mostly led by the client's MLOps engineering leader (not specified on the resume).

@@ -26,6 +26,19 @@ Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applicat
 
 ## Applying (resume ready, not yet submitted)
 
+### Atlassian - Principal Forward Deployed Product Manager
+- **Status:** applying (resume ready 2026-12-06; not yet submitted)
+- **Job ID:** REQ-2026-3497, Seattle / San Francisco
+- **Date applied:** [not yet]
+- **Referral:** No
+- **Resume version:** `resumes/Shifia_Mittal_Resume_Atlassian.docx` / `.pdf` (analysis: `resumes/2026-12-06-atlassian-principal-fdpm.md`)
+- **Cover letter:** No
+- **Connection at company:** None in connection-tracker.md
+- **Work product sent:** No
+- **Company tier:** Target rank 46 (Rovo agents)
+- **Fit notes:** ~85% keyword coverage (11 of 13). Gaps: Confluence not on resume, Rovo never used, no consumption scorecard or formal train-the-trainer.
+- **Next action:** Review resume, submit, then log date applied. Optional: cover letter, Rovo agent-readiness work product.
+
 ### Qualcomm - Staff Product Data Manager (PDM), AI Platforms & Systems Solutions
 - **Status:** applying (resume ready 2026-10-22; not yet submitted)
 - **Job ID:** 3094805 · https://careers.qualcomm.com/careers/job/446720412804

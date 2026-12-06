@@ -26,7 +26,7 @@ The JD lists 13 requirements (above average), so 85% is strong. Requirement clas
 | Monthly executive reviews (client CSCO and CTO; Keystone CEO, CPO, president) | K31 additions |
 | 0→1 strategy, $25M savings, 5 clients, $7.5M ARR | K1, K32 |
 | Tiered autonomy, release evaluation, acceptance 30% to 80% | K29 |
-| ML Ops tooling independent of Keystone and client engineering | K22 additions [CONFIRM which client(s)] |
+| ML Ops tooling independent of Keystone and client engineering | K22 additions (confirmed: flagship CPG client, then all clients) |
 | Multi-tenant data platform, deployment 3 months to 3 weeks, support 50% to 10% | K15 |
 | Amazon bullets ($71M, ~$18M, MDLC, onboarding, privacy, TRACE $40M, pricing) | A1, A8, A21/22, base resume |
 
