@@ -24,19 +24,19 @@ shifia.mittal09@gmail.com | 206-356-6348 | Seattle, WA, USA | linkedin.com/in/sh
 ## SUMMARY (pick one; each is 2 lines)
 
 **A. Enterprise AI and agents**
-Principal product manager with 11+ years shipping AI/ML products at scale: an agentic AI platform in Keystone's AI startup ($7.5M ARR) and ML products at Amazon ($71M revenue, 50K+ customers), working with the CEO, CTO and 30+ engineers and data scientists.
+Principal product manager with 11+ years shipping AI/ML products at scale: an agentic AI platform in Keystone's AI startup ($7.5M ARR) and ML products at Amazon ($71M revenue), now focused on bringing agentic AI into enterprise workflows.
 
 **B. AI/ML platforms and developer products**
 Principal product manager with 11+ years shipping AI/ML platforms at scale: a multi-tenant data platform and agent platform at Keystone ($7.5M ARR), and a self-service ML platform at Amazon (100+ production models, 30+ scientists) with APIs used by partner teams.
 
 **C. Fintech, credit and fraud risk**
-Principal product manager with 11+ years shipping AI/ML products at scale, including credit and fraud risk at Amazon Business ($71M revenue, 50K+ customers, ~$18M fraud losses avoided) and an agentic AI platform at Keystone's AI startup ($7.5M ARR).
+Principal product manager with 11+ years shipping AI/ML products at scale, including credit and fraud risk at Amazon Business ($71M revenue, ~$18M fraud losses avoided) and an agentic AI platform at Keystone's AI startup ($7.5M ARR).
 
 ---
 
 ## EXPERIENCE `2015 - Present (11 years)`
 
-### Keystone.ai | *AI division of Keystone, a 20+ year tech and economics advisory firm (450+ employees, PE-backed)*
+### Keystone.ai | *AI division of Keystone, a 20+ year tech and economics advisory firm*
 **Principal Product Manager-Technical** `2024 - Present`
 
 **Project 1. Deep Enterprise platform, go-to-market and team**

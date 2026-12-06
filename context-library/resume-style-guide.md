@@ -11,18 +11,18 @@ Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `
 - **Justify** the summary and every bullet (user's choice, 2026-10-24, Stripe resume). Word and LibreOffice leave the last line of each paragraph ragged, so short last lines still matter.
 
 ## Header
-- `SHIFIA MITTAL`, centered.
+- `SHIFIA MITTAL`, centered. Add the portfolio link after GitHub (user decision, 2026-12-06; URL needed).
 - Contact line: `email | 206-356-6348 | Seattle, WA, USA | linkedin.com/in/shifiamittal | github.com/shifiamittal`
 - Show full URLs as the link text, not "LinkedIn" or "GitHub". Links must be live: LinkedIn → `https://www.linkedin.com/in/shifiamittal`, GitHub → `https://github.com/shifiamittal`, email → `mailto:` with no stray characters.
 
 ## Sections
-- **SUMMARY:** exactly 2 rendered lines. Lead with level + years + "shipping AI/ML products at scale", then Keystone (startup) and Amazon (scale) with 2–3 numbers, then influence.
+- **SUMMARY:** exactly 2 rendered lines. No customer counts and no "with the CEO, CTO and 30+ engineers" clause (user decision, 2026-12-06). For customer-facing or forward-deployed roles, say what the work looked like at Keystone (embedded with Fortune 500 clients) and add a short forward-looking phrase. Lead with level + years + "shipping AI/ML products at scale", then Keystone (startup) and Amazon (scale) with 2–3 numbers, then influence.
 - **EXPERIENCE** with total span on the right: `2015 - Present (11 years)`.
 - **EDUCATION** with years.
 - **No Skills section.** Every skill appears as proof inside a bullet.
 
 ## Employers and titles
-- **Keystone.ai** | *AI division of Keystone, a 20+ year tech and economics advisory firm (450+ employees, PE-backed)*. Changed 2026-10-24: "$100M PE-backed" had no source; 450+ is from Revelio Labs (472 employees, Dec 2025). Context line on one line. Don't mention the 2026 spin-out.
+- **Keystone.ai** | *AI division of Keystone, a 20+ year tech and economics advisory firm*. Changed 2026-12-06 (user): dropped "(450+ employees, PE-backed)" as too much information. Context line on one line. Don't mention the 2026 spin-out.
   - Title: *Principal Product Manager-Technical*, `2024 - Present`
 - **Amazon** `2016 - 2024 (8 years)`, with role-level titles and years:
   - *Sr. Product Manager-Technical, Amazon Business Financing & Credit* 2022 - 2024
@@ -37,7 +37,7 @@ Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `
 - **SAD order:** Surface (what product or scope) → Action (what she did) → Data (result). Allowed deviations: a trailing mentoring clause, or a qualitative result when no metric is on record. Note any deviation.
 - **One message per bullet.** Don't mix two products or two unrelated wins. Keep each result on the bullet for the product that produced it (e.g., overstock $5M → $2M belongs to the agent; WAPE belongs to the platform; shadow mode belongs to the agent).
 - No bullet headers or bold labels at the start of bullets.
-- Prefer 2 lines, 3 at most. No last line of 1–3 words; trim words until it pulls up.
+- **Max 2 lines per bullet** (user decision, 2026-12-06). Trim words or split into two bullets; never 3 lines. No last line of 1–3 words; trim words until it pulls up.
 - **Bold the metric with its result** (the D in SAD), so a hiring manager scanning bold text sees what moved and by how much: "**planner effort 4 hrs/day to 4 hrs/week**", "**agent run cost ~30%**", "**$71M incremental revenue**", not just "**~30%**". Don't bold inputs such as team size, launch percentage, or thresholds. (Updated 2026-10-22, Qualcomm resume.)
 - Plain language over Amazon jargon ("privacy and legal teams", not "privacy bar raisers").
 - **Business writing, not AI filler and not lay language** (user feedback, 2026-10-24, Stripe resume). The base resume (`base-resume.md`) is the tone reference: start from its bullets and edit only what the new role needs. Round 3 of the Stripe resume over-corrected into casual phrasing ("got the CEO behind", "acts alone"); don't do that. Within business tone:
