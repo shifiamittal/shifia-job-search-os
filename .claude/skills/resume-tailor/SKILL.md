@@ -30,7 +30,8 @@ All instructions below use PM as the default. When the detected function is NOT 
 - **Auto-loaded:** `context-library/experience-library.md` (source of truth for all experience bullets)
 - **Auto-loaded:** `context-library/career-plan.md` (addressing-weaknesses strategy, level preferences)
 - **Auto-loaded:** `context-library/resume-style-guide.md` (the user's own format and wording rules). **Where it conflicts with the defaults in this skill (summary length, Skills section, bullet labels, date format, bolding, titles), the style guide wins.** Apply it to the first draft. Do not wait for the user to correct the format.
-- **Master layout:** the .docx named in the style guide. Copy it and edit the copy for each new role. Do not rebuild the layout from markdown.
+- **Master layout:** the .docx named in the style guide, which is `resumes/Shifia_Mittal_Base_Resume.docx`. Copy it and edit the copy for each new role. Do not rebuild the layout from markdown. **Never start from R37 or any earlier tailored resume**: they carry stale facts.
+- **Bullet bank:** `context-library/base-resume.md` (summaries A/B/C, bullets with canonical numbers, tags and source IDs). Pick 2-4 bullets per role from the bank, then rewrite only what the JD needs. Facts in the bank win over older resumes. If `experience-library.md` has newer facts than the bank, update the bank in the same session.
 
 If `experience-library.md` is empty or contains only template placeholders, STOP and tell the user: "Your experience library is empty. Run `Help me build my experience library` first. A tailored resume without real experience data produces generic output."
 

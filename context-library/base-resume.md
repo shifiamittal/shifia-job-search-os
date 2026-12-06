@@ -54,6 +54,14 @@ Principal product manager with 11+ years shipping AI/ML products at scale, inclu
 - Led REI-Agent, a multi-agent analysis assistant that lets users investigate cost drivers in natural language, with automated data retrieval, variance analysis, governed enterprise metrics and auditable calculations. <!-- AI,TECHNICAL | Work History -->
 - Mentored 3 dotted-line PMs, coaching one through a plan to weigh client requests against platform priorities so engineering met product goals with no delays. Also mentored 4-5 junior PMs and interns and ran 50+ hiring interviews across Keystone and Amazon. <!-- LEADERSHIP | K20 -->
 
+**Added 2026-12-06 (Atlassian resume; facts stated by user, see experience-library K31/K22/K10 additions)**
+
+- Redesigned the forecast review workflow for a Fortune 500 client’s ~5 planners covering ~3,000 SKUs with a multi-agent system (LLMs, RAG, LangGraph, MCP) that flags forecast problems, finds the cause and recommends a retrain or override. Planners moved from reviewing by hand to approving recommendations: **review time 4 hrs/day to 4 hrs/week, overstock $5M to $2M**. <!-- AI,CUSTOMER | K31 -->
+- Led change management for the rollout: trained ~15 planners, scientists, data engineers and engineers in role-specific sessions, produced a playbook for each group, and tracked acceptance and override rates as planner KPIs. **Overrides fell from 50% to 20% and forecast adoption rose from 50% to 70%**; the client reassigned a scientist to own the model after handover. <!-- LEADERSHIP,CUSTOMER | K31, K10 -->
+- Ran monthly executive reviews with the client’s chief supply chain officer and CTO and Keystone’s CEO, chief product officer and president, plus bi-weekly reviews with planners and scientists, surfacing results, blockers and new client problems. <!-- LEADERSHIP,STAKEHOLDER | K31 -->
+- Designed the ML Ops tooling that let the client’s data scientists extend deployed models and add features independently of Keystone and client engineering, replacing dependence on a packaged vendor tool. <!-- TECHNICAL | K22 [CONFIRM which client(s)] -->
+- Jira and Confluence: used Jira for sprint planning at Keystone and Amazon; Confluence at Keystone. Rovo never used. Do not claim more.
+
 **Project 2. Forecast Agent (multi-agent system)**
 
 - Launched a multi-agent system (LLMs, RAG, LangGraph, MCP) that identifies erroneous forecasts, finds the root cause, and recommends a retrain or override; **70% recommendation acceptance, planner effort 4 hrs/day to 4 hrs/week, overstock $5M to $2M**. <!-- AI,EXECUTION | K2 -->

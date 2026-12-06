@@ -4,7 +4,7 @@ Last updated: 2026-10-22
 Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `/resume-tailor` applies every rule here to the first draft. Change a rule here, not in a single resume.
 
 ## Master file and layout
-- **Master layout:** `resumes/Shifia_Mittal_Resume_R37.docx`. Copy it for each new role and edit the copy. Don't rebuild the layout from markdown.
+- **Master layout and bullet bank (user decision, 2026-12-06):** `resumes/Shifia_Mittal_Base_Resume.docx` (layout) and `context-library/base-resume.md` (the bullet bank and its canonical numbers). Every new resume starts from the base resume: copy the .docx, then pick and trim bullets from the bank to fit one page. Do NOT start from R37 or any earlier tailored resume (they carry stale facts, e.g. "$5M ARR" and "$100M PE-backed"). Don't rebuild the layout from markdown. When new facts enter `experience-library.md`, add them to `base-resume.md` too.
 - One page, US Letter, Calibri 10pt body. Margins: 0.4" top and bottom, 0.55" left and right.
 - Dates are right-aligned with a single right tab stop at the right margin, never with tab padding.
 - Render to PDF and check the page after every edit round.
@@ -40,7 +40,7 @@ Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `
 - Prefer 2 lines, 3 at most. No last line of 1–3 words; trim words until it pulls up.
 - **Bold the metric with its result** (the D in SAD), so a hiring manager scanning bold text sees what moved and by how much: "**planner effort 4 hrs/day to 4 hrs/week**", "**agent run cost ~30%**", "**$71M incremental revenue**", not just "**~30%**". Don't bold inputs such as team size, launch percentage, or thresholds. (Updated 2026-10-22, Qualcomm resume.)
 - Plain language over Amazon jargon ("privacy and legal teams", not "privacy bar raisers").
-- **Business writing, not AI filler and not lay language** (user feedback, 2026-10-24, Stripe resume). R37 is the tone reference: start from its bullets and edit only what the new role needs. Round 3 of the Stripe resume over-corrected into casual phrasing ("got the CEO behind", "acts alone"); don't do that. Within business tone:
+- **Business writing, not AI filler and not lay language** (user feedback, 2026-10-24, Stripe resume). The base resume (`base-resume.md`) is the tone reference: start from its bullets and edit only what the new role needs. Round 3 of the Stripe resume over-corrected into casual phrasing ("got the CEO behind", "acts alone"); don't do that. Within business tone:
   - Plain verbs and nouns: "flags forecast problems, finds the cause", not "triages exceptions and diagnoses root causes"; "check how the data fit together", not "validate grain, keys, and join cardinality".
   - At most one parenthetical list per bullet, and only when the items carry weight (e.g., the API catalog's contents). No tech-stack lists unless the JD asks for that stack.
   - Vary the opening verb. Don't start most bullets with "Led", "Owned" or "Launched".
