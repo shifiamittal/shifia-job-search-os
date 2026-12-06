@@ -1,6 +1,6 @@
 # Experience Library
 
-Last updated: 2026-11-09
+Last updated: 2026-12-06 (added client change-management and team-structure details to K31; see "stated by user 2026-12-06")
 Sources: LinkedIn profile PDF export (Profile (5).pdf), LinkedIn profile page text, and `Resume variants/Shifia_Mittal_Resume.docx`.
 
 This is the single source of truth. Every skill draws from this file. Anything marked **[CONFIRM]** has a conflict or gap between sources. Resolve it before using it in an application.
@@ -550,6 +550,31 @@ Five different metrics. Every story names the one it moved. No data access since
 
 ### K31: Client Extensibility on Deep Enterprise (Keystone.ai)
 - Reusable data and model interfaces so client technical teams could extend forecasting without Keystone: the flagship client's data scientists added model features themselves; consumption APIs fed downstream planning workflows; standardized deployment playbooks and cross-functional onboarding. Moved Keystone from bespoke implementations toward a reusable platform. No metrics on record.
+
+#### K31 / K22 / K10 additions: client change management and team-structure change (stated by user 2026-12-06, dictated for the Atlassian Principal Forward Deployed PM application; logged verbatim in substance, not yet used on a resume)
+Client is presumably the flagship Fortune 500 CPG client (K22); never name it externally. **[CONFIRM which client(s) this describes before saying "Fortune 500 clients" in the plural.]**
+- **Before (demand planning):** about 5 planners covering about 1,000 forecasting SKUs (the client calls them DFUs). Each planner spent about 4 hrs/day reviewing the weekly forecast: spot forecasts that looked wrong, analyze datasets for evidence that explains the change, sometimes reconcile with other teams (promotions, commercial planning, sales), change the forecast by hand, which then flowed into supply planning. **User decision 2026-12-06: quote "about 3,000 SKUs" (consistent with K2's "thousands"); her dictated figure of about 1,000 DFUs is superseded.**
+- **After:** planners spent about 4 hrs per week reviewing the agent's output. Specific people were assigned to review the agent's recommendations and make the overrides. Planners accepted or rejected recommendations in an agent dashboard.
+- **Team-structure change:** the freed-up time led to restructuring at the client. The client reassigned a scientist to own the forecast model after Keystone handed it over.
+- **Scientist self-service:** the client's data scientists extended the deployed models (added new features) using the ML Ops capability, **without support from Keystone engineering or the client's own engineering team** (user-corrected 2026-12-06; K31's earlier wording "without Keystone" is the narrower claim).
+- **Governance (standing):** bi-weekly results reviews with the demand planning team (planners, scientists, management oversight). **Monthly executive sessions** with the client's **chief supply chain officer and chief technology officer** and Keystone's CEO, chief product officer and president; Shifia led those meetings. Used to surface results, challenges, new initiatives and new client concerns. (Extends the "monthly sync with the chief supply chain officer" note in K21; the client CTO is new, 2026-12-06.)
+- **KPIs:** acceptance rate and override rate of agent recommendations were tracked as KPIs for planners (count accepted vs. overridden), with execution traces for deep dives (see K4 evals).
+- **Training and change management (about 15 people trained in total across demand planning, scientists, data engineering and the client's engineering team):**
+  - Demand planners: how to use the UI to review the weekly forecast at different grains, drill down, use the explainability feature, and use the agent dashboard to accept or reject recommended overrides.
+  - Scientists: how to use the ML Ops capability to change deployed models and add features.
+  - Client engineering counterparts: separate session led by Keystone engineering. **[CONFIRM: who ran it; the dictation said "the engineering led".]**
+  - Client data engineers: walkthrough of the medallion architecture, ingested datasets and transformation pipelines.
+- **Champions:** a partner in the demand planning team who walked Shifia through their challenges, and an active data scientist who was her day-to-day collaborator.
+- **Change-management playbooks:** a forecast-output dashboard, an agent-output dashboard, and change-management documentation (documents and slide decks) for engineering, science and demand planning.
+- **Handover:** the client took ownership and led the project after handover; Keystone kept post-deployment support for questions. **[CONFIRM date, if asked.]**
+- **Reuse across clients:** once platformized, the dashboards, ML Ops, data pipelines, ML pipelines and forecasting workflows were reused across clients (the consulting-to-product shift in K1).
+- **Not claimed:** formal "train-the-trainer" programs (users trained directly; no record of training others to train).
+
+#### Tools stated by user 2026-12-06
+- **Jira:** extensive use at Keystone and at Amazon for engineering sprint planning. **Confluence:** used at Keystone. User-level use, not product-building. **Rovo:** never used.
+
+#### Resume end-date decision (user, 2026-12-06)
+- Resume end date for Keystone: "2024 - Present" (per resume-style-guide; user's choice). Employment verification will show March 2026; do not claim current employment in interviews.
 
 ### K32: Deep Enterprise Pricing, Packaging and Unit Economics (Keystone.ai)
 - **Situation:** the flagship engagement brought in $2M a year but needed ~7 full-time people at ~$400K fully loaded ($2.8M), so consulting lost money before other costs.
