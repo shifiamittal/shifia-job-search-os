@@ -128,7 +128,7 @@ When context is empty:
 
 ## Sharing Files for Review
 
-The user reviews files in the side panel, and `.md` files often download instead of opening. When sharing anything for review, send a self-contained `.html` (images embedded) with `SendUserFile` and `display: render`, or put it in chat. Never send a bare `.md`, `.docx` or `.pdf` as the only review copy; send them only as extra attachments.
+The user reviews files in the side panel. `.md` files download and `.html` renders as raw markup. When sharing anything for review, send a plain `.txt` copy with `SendUserFile` (`display: render`) or paste it in chat. Never send a bare `.md`, `.html`, `.docx` or `.pdf` as the only review copy.
 
 ## Writing Style
 
