@@ -5,12 +5,12 @@
 <title>LinkedIn Cover</title>
 <style>
   :root {
-    --bg: #0b1424;
-    --bg2: #12233d;
+    --bg: #2c3440;
+    --bg2: #3b4552;
     --ink: #f4f6fa;
-    --muted: #9fb0c8;
-    --accent: #4fd1c5;
-    --tile: rgba(255,255,255,0.05);
+    --muted: #b4bdc8;
+    --accent: #9cc9bf;
+    --tile: rgba(255,255,255,0.06);
     --line: rgba(255,255,255,0.12);
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -19,7 +19,7 @@
   .banner {
     position: relative; width: 1584px; height: 396px;
     background:
-      radial-gradient(900px 400px at 1250px -60px, rgba(79,209,197,0.16), transparent 60%),
+      radial-gradient(900px 400px at 1250px -60px, rgba(156,201,191,0.10), transparent 60%),
       linear-gradient(110deg, var(--bg) 0%, var(--bg2) 100%);
   }
   /* faint node graph behind the profile-photo zone */
@@ -28,14 +28,14 @@
   .eyebrow { font-size: 15px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
   h1 { font-family: "Inter Display", "Inter", sans-serif; font-weight: 700; font-size: 36px; line-height: 1.1; margin-top: 10px; white-space: nowrap; letter-spacing: -0.01em; }
   .sub { font-size: 20px; color: var(--muted); margin-top: 10px; }
-  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 30px; }
-  .stat { background: var(--tile); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
-  .num { font-family: "Inter Display", "Inter", sans-serif; font-weight: 700; font-size: 34px; color: var(--ink); line-height: 1; }
+  .stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 30px; }
+  .stat { background: var(--tile); border: 1px solid var(--line); border-radius: 12px; padding: 14px 14px; }
+  .num { font-family: "Inter Display", "Inter", sans-serif; font-weight: 700; font-size: 30px; color: var(--ink); line-height: 1; }
   .num span { color: var(--accent); }
-  .lbl { font-size: 15px; color: #c3cfdf; margin-top: 8px; line-height: 1.25; white-space: nowrap; }
+  .lbl { font-size: 13.5px; color: #cfd6de; margin-top: 8px; line-height: 1.25; white-space: nowrap; }
   .orgs { position: absolute; left: 450px; right: 110px; bottom: 24px; display: flex; align-items: center; justify-content: space-between; }
   .orgs .k { font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
-  .org { font-size: 17px; font-weight: 600; color: #d7deea; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+  .org { font-size: 17px; font-weight: 600; color: #dde2e8; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
   .org img { height: 22px; width: auto; display: block; }
   .sep { width: 1px; height: 18px; background: var(--line); }
 </style>
@@ -43,12 +43,12 @@
 <body>
 <div class="banner">
   <svg class="graph" width="440" height="396" viewBox="0 0 440 396" aria-hidden="true">
-    <g stroke="rgba(79,209,197,0.22)" stroke-width="1.2" fill="none">
+    <g stroke="rgba(156,201,191,0.22)" stroke-width="1.2" fill="none">
       <path d="M60 70 L170 120 L290 70 L380 150 L260 210 L170 120"/>
       <path d="M60 70 L90 190 L260 210 L330 300"/>
       <path d="M90 190 L170 120"/>
     </g>
-    <g fill="rgba(79,209,197,0.55)">
+    <g fill="rgba(156,201,191,0.5)">
       <circle cx="60" cy="70" r="4"/><circle cx="170" cy="120" r="5"/><circle cx="290" cy="70" r="4"/>
       <circle cx="380" cy="150" r="4"/><circle cx="260" cy="210" r="5"/><circle cx="90" cy="190" r="4"/>
       <circle cx="330" cy="300" r="4"/>
@@ -61,10 +61,11 @@
     <div class="sub">0→1 → Production → Scale · Fortune 500</div>
 
     <div class="stats">
-      <div class="stat"><div class="num"><span>$</span>5M ARR</div><div class="lbl">0→1 agentic AI platform</div></div>
-      <div class="stat"><div class="num">100<span>+</span></div><div class="lbl">models on my MLOps platform</div></div>
+      <div class="stat"><div class="num"><span>$</span>7.5M ARR</div><div class="lbl">0→1 agentic AI platform</div></div>
+      <div class="stat"><div class="num"><span>$</span>100M+</div><div class="lbl">ML-driven cost savings</div></div>
       <div class="stat"><div class="num"><span>$</span>71M</div><div class="lbl">ML financing revenue</div></div>
-      <div class="stat"><div class="num"><span>$</span>100M+</div><div class="lbl">saved by ML recommendations</div></div>
+      <div class="stat"><div class="num"><span>~$</span>18M</div><div class="lbl">fraud losses avoided</div></div>
+      <div class="stat"><div class="num">100<span>+</span></div><div class="lbl">models on my ML platform</div></div>
     </div>
   </div>
 
