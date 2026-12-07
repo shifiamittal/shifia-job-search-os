@@ -75,3 +75,7 @@ LinkedIn counted the Financial Services entry at 2,015 characters (about 70 more
 - Financial Services: dropped "on a program tied to an Amazon S-team lending goal" and "from credit to sign-up verification."
 - Keystone: dropped "and productized the pipelines and AI capabilities clients reuse"; merged the guardrails bullet into the evaluation bullet; shortened the change-management bullet.
 - ML Ops: dropped the "senior technical manager" governance bullet.
+
+## About round 7 (2026-12-07)
+- The personal-project paragraph now describes the Job Search OS as the personal AI project (from S1 and the C8 answer in the experience library): discovers roles, scores fit, drafts application and interview prep; deterministic discovery after the agent missed roles; 100% recall at Adobe, NVIDIA and CrowdStrike. It replaces any status-update or HAT-AI line still live on the profile.
+- To make room: dropped the forecast-adoption bullet, the privacy bullet, the VP of FBA clause, "generative AI" from the keyword line, and "regression tests." Length 2,484 by plain count.
