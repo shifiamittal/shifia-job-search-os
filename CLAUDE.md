@@ -126,6 +126,10 @@ When context is empty:
 - **Both empty:** STOP for ALL skills except `/quick-start`. Redirect to setup or suggest `/quick-start` for immediate value.
 - **Partially filled:** WARN but proceed. Note which sections are missing and how it affects output quality.
 
+## Sharing Files for Review
+
+The user reviews files in the side panel, and `.md` files often download instead of opening. When sharing anything for review, send a self-contained `.html` (images embedded) with `SendUserFile` and `display: render`, or put it in chat. Never send a bare `.md`, `.docx` or `.pdf` as the only review copy; send them only as extra attachments.
+
 ## Writing Style
 
 Professional, concise, specific. Use metrics where possible. No filler. No corporate jargon. Sound like a smart colleague, not a template. Never use: delve, landscape, synergy, leverage, robust, streamline, cutting-edge.
