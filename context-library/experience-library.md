@@ -139,6 +139,7 @@ Jul 2012 – Dec 2012 · Gurugram, India
 ## Side Projects & Independent Work
 
 - **AI job-search system (2026).** Built an AI-powered system to discover jobs, evaluate career fit, and shortlist roles. The first version used an LLM to generate search queries and decide when to stop. It missed jobs she knew existed, because the agent couldn't tell whether its search was complete. Redesigned it as **deterministic discovery** (source-specific integrations, explicit pagination, retries, coverage checks) plus **agentic evaluation** (requirements understanding, experience mapping, gap identification, recommendations). Results: 100% recall against known-job benchmark sets at Adobe (41/41), NVIDIA (35/35), and CrowdStrike (10/10). Coverage was visible: 3 integrations completed fully, 16 returned partial results, 7 failed. Now exploring browser-agent discovery. Source: LinkedIn post (~Oct 2026), 2,054 impressions, 14 reactions, 5 comments.
+- **Project-status agent (personal, confirmed 2026-12-07).** Designed an AI agent that consolidates project progress across emails, documents and meeting notes, then drafts stakeholder updates and follow-up emails, which she reviews before sending. Purpose: free time for product decisions. No metrics, tools or dates on record [NEEDS DETAIL]. Used in the LinkedIn About (round 8) as the personal AI project.
 - **Patent search retrieval (in progress).** Exploring how lexical and semantic retrieval, citation expansion, and reranking can improve recall against an analyst-led process. Personal project; no metrics yet. Source: LinkedIn About.
 - **ACARA (IIT Roorkee, 2013).** Business plan to improve farmers' economics: education on crop choice, storage access, direct market linkage to remove supply-chain middlemen.
 - **Tools used (LinkedIn connected apps):** Gamma, IntelliJ IDEA, HubSpot, Replit Agent.
@@ -1021,6 +1022,13 @@ My approach is to use AI to accelerate exploration, validate important conclusio
 - **Overlap rule:** the Codex prototype of the Forecast Agent belongs to C8; keep it out of C7.
 - **Cut list (to about 180 words):** (1) "which accelerated my platform work by months"; (2) "with rules for exception detection and AI for investigation and recommendations"; (3) "It drafts, but I make the final decisions, and it never invents experience."
 - **Left out on purpose:** HAT-AI and REI-Agent (kept in the library as recorded; no detail yet), and a memory layer (an idea, not built).
+
+**C8 "How do you use AI?" — user's final version (stated 2026-12-07; supersedes the 2026-11-13 version above for external use):**
+"I use AI across three core PM workflows: accelerating discovery, rapid prototyping, and automating operational work. My principle is to use AI to accelerate exploration but validate important conclusions before making decisions.
+First, accelerating discovery. At Keystone, AI helped me understand hierarchical forecasting and why forecasting orders better represent customer demand over forecasting shipments. But the client required shipment forecasting, given their system and data constraints, so I prioritized building shipment forecasts in the short-term and a long-term roadmap for order forecasting.
+Second, rapid prototyping. I used AI to build an initial prototype for the Forecast Agent. I demonstrated it to the customers, collected their feedback, and 70% of recommendations were accepted. It helped me secure engineering alignment and accelerate engineering development.
+To automate my own work. I designed an AI agent that consolidates project progress across emails, documents and meeting notes. It drafts stakeholder updates, writes follow-up emails which I review before sending, freeing up my time for important product decisions."
+- Evidence: K24 (shipment vs. order history), K11 (Codex prototype, 70% acceptance), project-status agent (Side Projects).
 
 ### Notes and sources (not stories)
 Batch source notes and unverified leads that were mixed in with the stories. Entries are unchanged; only their position moved (2026-11-09).

@@ -1,4 +1,4 @@
-# LinkedIn Headline and About (round 7, 2026-12-07)
+# LinkedIn Headline and About (round 8, 2026-12-07)
 
 Same structure as round 5. Updated with library facts added since 2026-10-22 ($7.5M ARR, 30+ team, modular pricing, fraud strategy). Change list: `linkedin/profile-update-2026-12.md`.
 
@@ -6,7 +6,7 @@ Same structure as round 5. Updated with library facts added since 2026-10-22 ($7
 
 Principal Product Manager – Technical @ Keystone.ai | Enterprise AI Platforms, AI Agents & Workflow Automation | MLOps & Model Governance | Ex-Amazon (8 yrs)
 
-## About (2,484 chars; LinkedIn counts about 70 more, so keep under ~2,530)
+## About (2,462 chars; LinkedIn counts about 70 more, so keep under ~2,530)
 
 I build enterprise AI platforms, the agentic workflows that run on them, and the ML and data platforms underneath. 11 years in product, 8 at Amazon.
 
@@ -18,6 +18,7 @@ At Keystone.ai:
 • Built agent evaluation and observability (LLM-as-judge, launch gates, production traces) and guardrails through risk-tiered autonomy. Agents launched at 70% acceptance.
 • Owned context engineering through a semantic layer and data catalog; model routing cut agent cost ~30%.
 • Set modular pricing; two clients upgraded to the agent module at +$500K each.
+• Raised forecast adoption from 50% to 70% through planner interviews and hands-on support.
 
 At Amazon:
 • Owned MDLC, Amazon Lending's model development lifecycle platform: self-service MLOps on SageMaker with model governance, monitoring and lineage for 30+ data scientists and 100+ models. Deployment time fell 40%.
@@ -25,7 +26,7 @@ At Amazon:
 • Launched an ML-based financing product for business customers: 50K+ customers, $71M in incremental revenue.
 • Built ML recommendation and causal attribution products that saved $100M+.
 
-I still build. My personal Job Search OS discovers roles, scores fit against my experience and drafts application and interview prep; it drafts, I decide. When its discovery agent missed roles I knew existed, I made discovery deterministic and kept AI for evaluation, reaching 100% recall on benchmark sets at Adobe, NVIDIA and CrowdStrike. I've also run 50+ hiring interviews across Keystone and Amazon.
+I also use AI to automate my own work. I designed a personal AI agent that consolidates project progress across emails, documents and meeting notes, then drafts stakeholder updates and follow-up emails that I review before sending. I've run 50+ hiring interviews across Keystone and Amazon.
 
 Open to Principal or Staff Product Manager roles in enterprise AI, AI platforms, workflow automation, and AI/ML or data platforms at big tech, public and late-stage companies, and Head of Product roles where I own the product end to end.
 
