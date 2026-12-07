@@ -1,23 +1,22 @@
 # LinkedIn Experience Descriptions (v7, 2026-12-07)
 
-Same structure as v6: one story per role, short headed paragraphs in order, results, then a Focus keyword line. Up to 2,000 characters each. Updated with the facts added to `context-library/experience-library.md` and `base-resume.md` since 2026-10-22. What changed and why: `linkedin/profile-update-2026-12.md`. Avoid typing ">" or "&" in LinkedIn descriptions; they break on paste.
+Same structure as v6: one story per role, short headed paragraphs in order, results, then a Focus keyword line. Kept to about 1,900 characters each, because LinkedIn's counter runs about 70 characters higher than a plain count. Updated with the facts added to `context-library/experience-library.md` and `base-resume.md` since 2026-10-22. What changed and why: `linkedin/profile-update-2026-12.md`. Avoid typing ">" or "&" in LinkedIn descriptions; they break on paste.
 
 ---
 
-## Keystone.ai · Principal Product Manager – Technical, Agentic AI Platform (1,997 chars)
+## Keystone.ai · Principal Product Manager – Technical, Agentic AI Platform (1,877 chars)
 Jun 2024 – Present · Seattle, WA
 
 Keystone.ai sold demand forecasting as consulting: every client needed its own team and 6+ months. I own product strategy, roadmap, pricing and go-to-market for Deep Enterprise, the enterprise AI platform that replaced that model, and set direction for 30+ engineers and data scientists with the CEO and CTO.
 
 From consulting to a platform
-I made the case for one product instead of custom builds, chose forecasting as the first AI use case, and productized the pipelines and AI capabilities clients reuse. Deployment fell from 6 months to 4 and forecast accuracy (WAPE) improved 21%. I set modular subscription pricing: two clients upgraded to the agent module at +$500K a year each, and delivery fell from ~7 people per client to ~1. The business reached $7.5M ARR and $25M in annual client savings across 5 Fortune 500 clients.
+I made the case for one product instead of custom builds and chose forecasting as the first AI use case. Deployment fell from 6 months to 4 and forecast accuracy (WAPE) improved 21%. I set modular subscription pricing: two clients upgraded to the agent module at +$500K a year each, and delivery fell from ~7 people per client to ~1. The business reached $7.5M ARR and $25M in annual client savings across 5 Fortune 500 clients.
 
 From forecasts to agentic workflows
 Planners still spent 4 hours a day reviewing forecasts. A Codex prototype hit 70%+ acceptance in shadow mode, and I moved the roadmap to agents.
 • Multi-agent system on LangGraph: orchestration, MCP tool calling, memory, RAG and human-in-the-loop approval.
-• Agent evaluation and observability: reference cases, LLM-as-judge, launch gates, regression tests, production traces.
-• Guardrails through risk-tiered autonomy and audit logs.
-• Change management: trained ~15 planners, scientists and engineers; ran monthly reviews with the client's CSCO and CTO.
+• Agent evaluation, observability and guardrails: reference cases, LLM-as-judge, launch gates, regression tests, risk-tiered autonomy.
+• Change management: trained ~15 planners and scientists; monthly reviews with the client's CSCO and CTO.
 Planner work fell to 4 hours a week, overrides from 50% to 20%, and overstock from $5M to $2M.
 
 Grounding agents and serving developers
@@ -29,10 +28,10 @@ Skills (top 3 first): Agentic AI · AI Platforms · AI Evaluation · AI Agents �
 
 ---
 
-## Amazon · Sr. Product Manager – Technical, ML Credit & Risk Products (1,945 chars)
+## Amazon · Sr. Product Manager – Technical, ML Credit & Risk Products (1,857 chars)
 Aug 2022 – Jun 2024 · Seattle, WA
 
-Small businesses drove ~60% of Amazon Business sales, but only 4% qualified for credit, and ~100K left each year, partly for lack of it. I owned the ML-powered credit, financing and fraud products for Amazon Business customers, from strategy and underwriting through launch and growth, and reported monthly to VP-level leadership on a program tied to an Amazon S-team lending goal.
+Small businesses drove ~60% of Amazon Business sales, but only 4% qualified for credit, and ~100K left each year, partly for lack of it. I owned the ML-powered credit, financing and fraud products for Amazon Business customers, from strategy and underwriting through launch and growth, and reported monthly to VP-level leadership.
 
 Building the underwriting
 I rebuilt SMB underwriting on Amazon behavioral data with data science, for small businesses with thin credit files. Approvals rose from 4% to 15%, with exposure capped by risk tier and high-loss categories restricted.
@@ -40,7 +39,7 @@ I rebuilt SMB underwriting on Amazon behavioral data with data science, for smal
 • Defined versioned REST APIs for credit eligibility at checkout and fraud checks at onboarding.
 
 Leading the fraud strategy
-Amazon Business relied on consumer fraud controls that ran after checkout, which missed fraud rings registering accounts in bulk. I led the strategy for the Business Fraud Score, which assesses every business at sign-up and before its first order; data science built the model. It avoided ~$18M in fraud losses, caught fraud ~10 days earlier, cut false positives 35%, and was adopted by 6 teams, from credit to sign-up verification.
+Amazon Business relied on consumer fraud controls that ran after checkout, which missed fraud rings registering accounts in bulk. I led the strategy for the Business Fraud Score, which assesses every business at sign-up and before its first order; data science built the model. It avoided ~$18M in fraud losses, caught fraud ~10 days earlier, cut false positives 35%, and was adopted by 6 teams.
 
 Learning before scaling
 A 5% A/B test showed checkout-only credit underperformed. Customer interviews revealed SMBs needed to see monthly eligibility to plan purchases, so I redesigned around monthly limits, transaction controls and delinquency pauses.
@@ -55,7 +54,7 @@ Skills (top 3 first): Fraud Prevention · Credit Risk · Machine Learning · Fin
 
 ---
 
-## Amazon · Sr. Product Manager – Technical, ML Ops Platform (1,970 chars)
+## Amazon · Sr. Product Manager – Technical, ML Ops Platform (1,825 chars)
 Jul 2020 – Jul 2022 · Seattle, WA
 
 Amazon Lending's risk models, behind $8B in credit, were growing 30% a year. Each one took 3–4 months of engineering to ship, with no central model governance. I owned vision, roadmap and adoption for MDLC, the model development lifecycle platform that fixed this: self-service MLOps on SageMaker for 30+ data scientists.
@@ -68,7 +67,6 @@ I interviewed scientists, engineers and risk and compliance partners, then set t
 Making governance automatic
 • Made monitoring and alerting a platform default to meet the Federal Reserve's model-risk guidance: coverage grew from 30 to 100 models and avoided ~400 science-weeks of setup.
 • The model portfolio became audit-ready.
-• When a senior technical manager doubted scientists would use governance features, we tested it with customers together; the features launched.
 
 Taking privacy beyond my org
 With Legal and privacy bar raisers, I wrote the ML privacy specification, presented it to the VP of Data Privacy and the Payments VP, and made privacy a default for ML across ~20 Amazon Payments teams: on-demand deletion, customer data-access requests and retention-based deletion. Shipping semi-automated in ~2 months instead of 1.5 years for full automation saved 5 science FTE a year.

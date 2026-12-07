@@ -69,3 +69,9 @@ No change.
 - LinkedIn employment months showed October for every role in the 10/22 profile; restore the real months.
 - Financial Services title appeared doubled on the 10/22 profile.
 - Pin Top Skills: Agentic AI, AI Platforms, MLOps.
+
+## Length fix (2026-12-07)
+LinkedIn counted the Financial Services entry at 2,015 characters (about 70 more than a plain count), so every long entry was trimmed to about 1,850:
+- Financial Services: dropped "on a program tied to an Amazon S-team lending goal" and "from credit to sign-up verification."
+- Keystone: dropped "and productized the pipelines and AI capabilities clients reuse"; merged the guardrails bullet into the evaluation bullet; shortened the change-management bullet.
+- ML Ops: dropped the "senior technical manager" governance bullet.
