@@ -128,7 +128,7 @@ When context is empty:
 
 ## Sharing Files for Review
 
-The user reviews files in the side panel. `.md` files download and `.html` renders as raw markup. When sharing anything for review, send a plain `.txt` copy with `SendUserFile` (`display: render`) or paste it in chat. Never send a bare `.md`, `.html`, `.docx` or `.pdf` as the only review copy.
+The user reviews in the side panel, where `.md` downloads, `.html` shows raw markup and `.txt` is unreadable. For anything to be reviewed, create a Claude Docs doc (the connector) or paste the text in chat. Never send a bare `.md`, `.html`, `.txt`, `.docx` or `.pdf` as the only review copy.
 
 ## Writing Style
 
