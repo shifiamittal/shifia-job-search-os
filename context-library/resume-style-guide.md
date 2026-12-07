@@ -13,7 +13,7 @@ Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `
 - **Justify** the summary and every bullet (user's choice, 2026-10-24, Stripe resume). Word and LibreOffice leave the last line of each paragraph ragged, so short last lines still matter.
 
 ## Header
-- `SHIFIA MITTAL`, centered. Add the portfolio link after GitHub: text `shifiamittal.com`, link `https://shifiamittal.com` (user decision, 2026-12-06).
+- `SHIFIA MITTAL`, centered. Add the portfolio link after GitHub: link text `portfolio` (changed 2026-12-07, user), hyperlinked to `https://shifiamittal.com` (user decision, 2026-12-06).
 - Contact line: `email | 206-356-6348 | Seattle, WA, USA | linkedin.com/in/shifiamittal | github.com/shifiamittal`
 - Show full URLs as the link text, not "LinkedIn" or "GitHub". Links must be live: LinkedIn → `https://www.linkedin.com/in/shifiamittal`, GitHub → `https://github.com/shifiamittal`, email → `mailto:` with no stray characters.
 
