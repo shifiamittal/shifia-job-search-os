@@ -1100,3 +1100,8 @@ Sources: user-provided docs, read in full 2026-10-25: "Business Fraud Score PRFA
 - Data Platform APIs were used by **4 engineers to build 5 client dashboards** (both facts are true). SPORT and MOQ: **3 partner teams** is correct.
 - The 30% drop in unclear tickets = the share of tickets where she observed follow-up questions on requirements (her own observation, not a tool metric).
 - Planning scope is 20 engineers and scientists (sprint planning); "30+" is the wider product-direction scope.
+
+## Added 2026-12-07 (user, planning and prioritisation practice) [NEEDS DETAIL]
+- At Amazon she led OP1 and OP2 (annual planning) for her projects: linked product initiatives to user-outcome and business-outcome metrics and led prioritisation. [NEEDS DETAIL: which teams and years, headcount or budget tradeoffs, what was funded or cut, outcome]
+- At Keystone she led Jira end to end. [NEEDS DETAIL: scope beyond sprint planning, e.g. workflows, reports, onboarding]
+- Not claimed: customer migrations from Jira (my earlier example, not her experience).
