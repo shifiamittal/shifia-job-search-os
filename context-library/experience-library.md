@@ -1092,3 +1092,7 @@ Sources: user-provided docs, read in full 2026-10-25: "Business Fraud Score PRFA
 
 
 **Confirmed 2026-12-06:** the scientists-extend-models-independently result applies to the flagship client (a CPG) and then to every other client. The client engineering session was mostly led by the client's MLOps engineering leader (not specified on the resume).
+
+---
+
+**Stated by user 2026-12-07 (Storable resume):** the Keystone data platform plus ML Ops tooling (K15, K22) improved forecast accuracy by an additional 2%. Basis and client not yet recorded [CONFIRM]. Also: Storable resume uses MDLC bullets "owned vision/roadmap" and "automated CI/CD"; Supply Chain shown as one combined SPORT/MOQ/TRACE bullet.
