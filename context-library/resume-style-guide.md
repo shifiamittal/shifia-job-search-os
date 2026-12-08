@@ -1,6 +1,6 @@
 # Resume Style Guide
 
-Last updated: 2026-10-22
+Last updated: 2026-12-08
 Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `/resume-tailor` applies every rule here to the first draft. Change a rule here, not in a single resume.
 
 ## Master file and layout
@@ -13,9 +13,10 @@ Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `
 - **Justify** the summary and every bullet (user's choice, 2026-10-24, Stripe resume). Word and LibreOffice leave the last line of each paragraph ragged, so short last lines still matter.
 
 ## Header
-- `SHIFIA MITTAL`, centered. Add the portfolio link after GitHub: text `shifiamittal.com`, link `https://shifiamittal.com` (user decision, 2026-12-06).
-- Contact line: `email | 206-356-6348 | Seattle, WA, USA | linkedin.com/in/shifiamittal | github.com/shifiamittal`
-- Show full URLs as the link text, not "LinkedIn" or "GitHub". Links must be live: LinkedIn → `https://www.linkedin.com/in/shifiamittal`, GitHub → `https://github.com/shifiamittal`, email → `mailto:` with no stray characters.
+- `SHIFIA MITTAL`, centered.
+- Contact line: `email | 206-356-6348 | Seattle, WA, USA | LinkedIn | GitHub | Portfolio`
+- **Link labels (user decision, 2026-12-08, replaces the earlier "show full URLs" rule):** LinkedIn, GitHub and Portfolio are short hyperlinked labels, not raw URLs. The label is the clickable text; don't print the URL. Keep the order LinkedIn, GitHub, Portfolio.
+- Links must be live hyperlinks in the .docx and survive PDF export: LinkedIn → `https://www.linkedin.com/in/shifiamittal`, GitHub → `https://github.com/shifiamittal`, Portfolio → `https://shifiamittal.com`, email → `mailto:` with no stray characters. After rendering to PDF, confirm each link is clickable and points to the right URL.
 
 ## Sections
 - **SUMMARY:** exactly 2 rendered lines. No customer counts and no "with the CEO, CTO and 30+ engineers" clause (user decision, 2026-12-06). For customer-facing or forward-deployed roles, say what the work looked like at Keystone (embedded with Fortune 500 clients) and add a short forward-looking phrase. Lead with level + years + "shipping AI/ML products at scale", then Keystone (startup) and Amazon (scale) with 2–3 numbers, then influence.

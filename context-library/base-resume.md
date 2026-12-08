@@ -17,7 +17,7 @@ Built from: `experience-library.md` (canonical metrics + story bank), `resume-st
 
 # SHIFIA MITTAL
 
-shifia.mittal09@gmail.com | 206-356-6348 | Seattle, WA, USA | linkedin.com/in/shifiamittal | github.com/shifiamittal
+shifia.mittal09@gmail.com | 206-356-6348 | Seattle, WA, USA | LinkedIn | GitHub | Portfolio
 
 ---
 
