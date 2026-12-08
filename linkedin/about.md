@@ -13,7 +13,7 @@ I build enterprise AI platforms, the agentic workflows that run on them, and the
 I'm Principal Product Manager – Technical at Keystone.ai. I own AI product strategy, roadmap, pricing and go-to-market for Deep Enterprise, an enterprise AI platform for supply chain planning at Fortune 500 clients. I led its move from consulting to a product platform: $7.5M ARR, $25M in annual client savings, 5 enterprise customers live. I set direction for 30+ engineers and data scientists with the CEO and CTO.
 
 At Keystone.ai:
-• Prioritized AI use cases: forecasting first, then agents once a Codex prototype hit 70%+ acceptance in shadow mode.
+• Prioritized AI use cases: forecasting first, then agents once a Claude Code prototype hit 70%+ acceptance in shadow mode.
 • Shipped a multi-agent system on LangGraph with orchestration, MCP tool calling, memory, RAG and human approval. Planner effort fell from 4 hours a day to 4 hours a week.
 • Built agent evaluation and observability (LLM-as-judge, launch gates, regression tests, production traces) and guardrails through risk-tiered autonomy. Agents launched at 70% acceptance.
 • Owned context engineering through a semantic layer and data catalog; model routing cut agent cost ~30%.

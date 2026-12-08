@@ -34,7 +34,7 @@ Recruiters screen against the minimum requirements. Have a one-line "yes, here's
 |---|---|---|
 | 8+ years PM | ~10 years in product and program roles at Amazon and Keystone.ai (2016–2026), 11+ total | ✅ |
 | Analytical, SQL | Investigate hands-on through queries and analysis; you wrote data-platform queries yourself at Keystone (your weakness answer uses this) | ✅ |
-| 0→1, scrappy | K1: Keystone's consulting → product pivot, $7.5M ARR. K11: prototyped an agent in Codex before asking for engineering time | ✅ |
+| 0→1, scrappy | K1: Keystone's consulting → product pivot, $7.5M ARR. K11: prototyped an agent in Claude Code before asking for engineering time | ✅ |
 | Commercial acumen | A1: segment-specific credit strategy, $71M incremental revenue. A3: optimized for economic profit, not approval rate | ✅ |
 | Partnering with B2B sales | K16: CEO's prospect demo shipped in 2–3 weeks, prospect became a paying customer. Cognizant pre-sales: 30+ deals, 45% win rate | ⚠️ thin (story grid #22) |
 | Dashboard and API products | A14: REST APIs exposing credit eligibility at checkout and the fraud block/continue decision at onboarding, with backward-compatible versioning. A11: TRACE recommendations through Seller Central APIs. Amazon Pricing self-service insight tools for 40+ pricing leaders | ✅ |

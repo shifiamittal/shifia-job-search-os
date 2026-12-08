@@ -13,7 +13,7 @@ From consulting to a platform
 I made the case for one product instead of custom builds, chose forecasting as the first AI use case, and productized the pipelines and AI capabilities clients reuse. Deployment fell from 6 months to 4 and forecast accuracy (WAPE) improved 21%. I set modular subscription pricing: two clients upgraded to the agent module at +$500K a year each, and delivery fell from ~7 people per client to ~1. The business reached $7.5M ARR and $25M in annual client savings across 5 Fortune 500 clients.
 
 From forecasts to agentic workflows
-Planners still spent 4 hours a day reviewing forecasts. A Codex prototype hit 70%+ acceptance in shadow mode, and I moved the roadmap to agents.
+Planners still spent 4 hours a day reviewing forecasts. A Claude Code prototype hit 70%+ acceptance in shadow mode, and I moved the roadmap to agents.
 • Multi-agent system on LangGraph: orchestration, MCP tool calling, memory, RAG and human-in-the-loop approval.
 • Agent evaluation and observability: reference cases, LLM-as-judge, launch gates, regression tests, production traces.
 • Guardrails through risk-tiered autonomy and audit logs.

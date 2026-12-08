@@ -1,6 +1,6 @@
 # Application Tracker
 
-Last updated: 2026-10-24
+Last updated: 2026-12-08
 Scope: current search (2026) only.
 Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applications made on company sites or through referrals aren't captured yet. Add them with `/app-tracker add`.
 
@@ -57,6 +57,29 @@ Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applicat
 - **Next action:** Look for a Qualcomm connection or referral (AI Platforms / Windows on Snapdragon) before submitting; submit by 2026-10-24; then follow up by 2026-10-31.
 - **History:**
   - 2026-10-22 Evaluated JD; resume tailored
+
+## Applied (awaiting response)
+
+### Storable - Technical Product Manager, AI Agents [title as given by user; the pasted JD text has no title line]
+- **Status:** applied (stated by user 2026-12-08)
+- **Date applied:** 2026-12-07
+- **Referral:** Yes. Reached out through a warm contact [name: NEEDS DETAIL]. Not yet confirmed whether a formal referral was submitted or the hiring manager was pinged.
+- **Resume version:** `resumes/Shifia_Mittal_Resume_Storable.docx` / `.pdf`
+- **Cover letter:** No
+- **Connection at company:** Warm contact (name not yet in connection-tracker.md)
+- **Work product sent:** No
+- **Company tier:** Unranked (not in target-companies.md)
+- **Location:** Seattle, WA, hybrid. Washington is on Storable's eligible-state list.
+- **Comp:** Not in the JD. Ask for base + bonus + equity value at the recruiter screen (LawnStarter rule).
+- **Fit notes:** est. ~75/100 (4 of 5 dimensions; comp not stated). Keyword coverage 19 of 22 at the 2026-12-07 draft. Gaps: voice, telephony, collections and liens. Strongest matches: agent evals and launch gates, action rules, regulated money workflows, prototyping.
+- **Last action:** 2026-12-07 Applied; reached out through a warm contact [contact date: NEEDS DETAIL]
+- **Next action:** Ask the warm contact whether the referral is submitted and whether they can ping the hiring manager. Follow up if no response 7 days after applying. Optional: work product (agent action matrix plus launch gates) to send to the hiring manager. Prep: K5 trace story, K3 action rules, and honest answers on the voice and collections gaps.
+- **History:**
+  - 2026-12-07 Resume tailored and finalized
+  - 2026-12-07 Applied
+  - Warm-contact outreach [date: NEEDS DETAIL]; logged 2026-12-08 (stated by user)
+
+---
 
 ## Recruiter Screen
 

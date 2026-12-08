@@ -17,7 +17,7 @@ No change.
 | $5M ARR | $7.5M ARR |
 | "Owned context engineering … generated metadata" | Shortened |
 | HAT-AI finance bullet | Replaced by modular pricing: two clients upgraded to agents at +$500K each |
-| "Prioritized AI use cases … moved 2 months of roadmap" | Codex prototype hit 70%+ acceptance in shadow mode (confirmed wording) |
+| "Prioritized AI use cases … moved 2 months of roadmap" | Claude Code prototype hit 70%+ acceptance in shadow mode (confirmed wording) |
 | "launch thresholds" | "launch gates" |
 | "Made privacy a default … outside my org" | Shortened |
 | (new) | Led the fraud strategy for Amazon Business: ~$18M in fraud losses avoided, fraud caught ~10 days earlier, adopted by 6 teams |
@@ -28,7 +28,7 @@ No change.
 |---|---|
 | $5M ARR | $7.5M ARR |
 | (new) | Modular subscription pricing; 2 clients upgraded to agents at +$500K a year each; delivery from ~7 people per client to ~1 |
-| Traded 2 months of accuracy work after a prototype | Codex prototype hit 70%+ acceptance in shadow mode |
+| Traded 2 months of accuracy work after a prototype | Claude Code prototype hit 70%+ acceptance in shadow mode |
 | (new) | Change management: trained ~15 planners, scientists and engineers; monthly reviews with the client's CSCO and CTO |
 | Forecast adoption 50% → 70% | Overrides 50% → 20% (adoption figure kept in About) |
 | (new) | Rebuilt retrieval pipeline: precision 58% → 81% |

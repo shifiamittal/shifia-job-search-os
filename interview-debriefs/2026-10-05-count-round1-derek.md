@@ -45,7 +45,7 @@ You said "I am currently a principal technical product manager at Keystone." You
 **Law 3 — Skill Demonstration: 5/10.** Skill tested: shipping fast with incomplete data (Derek later said this is the #1 trait). You described the environment instead of a decision you made quickly.
 
 **Overall: 4.5/10**
-**Value left on the table:** K16 (event-stream demo shipped in 2–3 weeks instead of 3 months; the prospect became a paying customer) or K11 (prototyped the agent in Codex to prove >70% adoption before asking for resources).
+**Value left on the table:** K16 (event-stream demo shipped in 2–3 weeks instead of 3 months; the prospect became a paying customer) or K11 (prototyped the agent in Claude Code to prove >70% adoption before asking for resources).
 **Rewrite (~150 words):**
 > "Yes, and here's a concrete example. Our CEO needed an event-stream capability for a high-stakes prospect demo. The full build was three months, and the demo was in three weeks. I met him one-on-one to find the real need: event-based features and a credible innovation story, not live ingestion. So I split it. We built event-stream features from data we already had, and live ingestion went on the roadmap. I partnered with our VP of Engineering and ring-fenced a small team. We shipped in under three weeks, the demo landed, and the prospect became a paying customer. It also improved forecast accuracy 5% and became the foundation of our data platform. My rule for moving fast is to find the smallest customer outcome worth solving now, and make sure the work compounds."
 (K16)

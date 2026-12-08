@@ -345,7 +345,7 @@ Five different metrics. Every story names the one it moved. No data access since
 - **Results:** (1) "Planner effort reduced from 4 hrs/day to 4 hrs/week." (2) ">80% recommendations adopted after launch."
 - **Learning:** "For agentic AI, plausible answers aren't enough. You need to validate whether the reasoning is grounded, the recommendation is appropriate, and the system operates within safe decision boundaries."
 - **Metric caution (recommended change):** the library and the user's style guide use **70% of recommendations accepted at launch** (">80%" is on the style guide's "never say" list); 80% is *action acceptance after the tiered-autonomy redesign* (30% to 80%, K3). Overstock $5M to $2M is a further outcome not in the answer. "Improved forecast accuracy by 20%" is the platform's advantage over the incumbent, not the agent's; say "about 20% more accurate than the incumbent."
-- **Reserve detail:** an early pilot where the agent acted on mid-confidence reversible actions had 60% reversed (K3), which led to the three-tier policy; the warehouse-relocation adoption dip (70% to 50%, K5) is the real production-failure example. The Forecast Agent prototype in Codex belongs to C8, not C7.
+- **Reserve detail:** an early pilot where the agent acted on mid-confidence reversible actions had 60% reversed (K3), which led to the three-tier policy; the warehouse-relocation adoption dip (70% to 50%, K5) is the real production-failure example. The Forecast Agent prototype in Claude Code belongs to C8, not C7.
 - **Prepared follow-ups and examples:** `interview-prep/2026-11-14-c7-forecast-agent-follow-ups.md` (the worked examples there are illustrative; say "a case like...").
 
 ### K5: AI Product Quality Slip (Keystone.ai)
@@ -405,7 +405,7 @@ Five different metrics. Every story names the one it moved. No data access since
 - **Revised 2026-11-13 (user):** support started at about 1 person per client (science, engineering, product) during the free-support phase and fell to about 30% of that after the platform enhancements. The earlier "support settled at ~1 HC per customer" is the starting level, not the end state. [CONFIRM which figure to quote in K32's pricing story.]
 
 ### K11: Deprioritizing Accuracy Work for the Agent (Keystone.ai)
-- **Action:** With resources already constrained, prototyped an agent in Codex to prove value (>70% recommendations adopted), then used the data to align leadership on swapping 2 months of planned accuracy work for agentic capabilities.
+- **Action:** With resources already constrained, prototyped an agent in Claude Code to prove value (>70% recommendations adopted), then used the data to align leadership on swapping 2 months of planned accuracy work for agentic capabilities.
 - **Result:** The prototype showed >70% of recommendations adopted, which won leadership's agreement to swap 2 months of accuracy work for the agent. The launch results belong to K2/K10. ("+12–15%" and "+15%" dropped 2026-10-20: source unknown, and they conflicted with K10.)
 - **Tags:** prioritization, influence with data, hands-on prototyping
 
@@ -1016,9 +1016,9 @@ Second, rapid prototyping. I used AI to build an interactive prototype of our Fo
 Third, learning faster. At Keystone, I used AI to understand complex SAP order, shipment and customer data structures without waiting for an expert, which accelerated my platform work by months. I then validated that understanding against the client's real data. It shaped a standard data contract with client-specific mappings.
 
 My approach is to use AI to accelerate exploration, validate important conclusions against evidence, and turn repeatable tasks into reusable workflows."
-- **Evidence behind it:** S1 job-search agent recall tests (Adobe 41/41, NVIDIA 35/35, CrowdStrike 10/10; the coverage view showed 3 complete, 16 partial, 7 failed); the Forecast Agent prototype in Codex showed over 70% recommendation acceptance and won two months of roadmap (K11); the standard model-input contract (primary key, timestamp, time-variant and time-invariant features) with client-specific mappings (K15, K17, Data Platform doc).
+- **Evidence behind it:** S1 job-search agent recall tests (Adobe 41/41, NVIDIA 35/35, CrowdStrike 10/10; the coverage view showed 3 complete, 16 partial, 7 failed); the Forecast Agent prototype in Claude Code showed over 70% recommendation acceptance and won two months of roadmap (K11); the standard model-input contract (primary key, timestamp, time-variant and time-invariant features) with client-specific mappings (K15, K17, Data Platform doc).
 - **Be ready for:** "by months" (how you measured it; related facts: first data platform version in 6 weeks, client data discovery from 2 weeks per client, about 2 weeks per model of wrangling saved); one concrete SAP example (a table or field you worked out and what you checked it against); why the discovery agent missed roles (it couldn't tell whether its search was complete). Keep "standard data contract with client-specific mappings" consistent with C4 (native client fields, no single schema).
-- **Overlap rule:** the Codex prototype of the Forecast Agent belongs to C8; keep it out of C7.
+- **Overlap rule:** the Claude Code prototype of the Forecast Agent belongs to C8; keep it out of C7.
 - **Cut list (to about 180 words):** (1) "which accelerated my platform work by months"; (2) "with rules for exception detection and AI for investigation and recommendations"; (3) "It drafts, but I make the final decisions, and it never invents experience."
 - **Left out on purpose:** HAT-AI and REI-Agent (kept in the library as recorded; no detail yet), and a memory layer (an idea, not built).
 
@@ -1083,7 +1083,7 @@ Sources: user-provided docs, read in full 2026-10-25: "Business Fraud Score PRFA
 | Flagship CPG first-phase rollout | **85% of SKUs** | |
 | Agent recommendation acceptance | **70%** at launch | Use 70% everywhere. Drop ">80%" and the K6 50% → 80% figure (confirmed 2026-10-15). K7's 50% → 80% is description approval, a different metric. See the adoption metrics table at the top of the Story Bank |
 ### Confirmed 2026-11-23 (base resume review, user)
-- **K11 prototype:** the Codex prototype of the forecasting agent showed >70% of recommendations adopted **in shadow mode**, helped secure engineering investment and accelerated engineering development by 2 months (user-confirmed wording; supersedes "swap 2 months of accuracy work" as the only framing).
+- **K11 prototype:** the Claude Code prototype of the forecasting agent showed >70% of recommendations adopted **in shadow mode**, helped secure engineering investment and accelerated engineering development by 2 months (user-confirmed wording; supersedes "swap 2 months of accuracy work" as the only framing).
 - **HAT-AI:** served **30 partners** (not "30 PMs"); saved 120 hours a week.
 - **A21 / BFS:** **false positives reduced by 35%**. Basis not recorded yet [NEEDS DETAIL: how it was measured].
 - **A8 CI/CD:** automated CI/CD removed about a week of engineering work per model and saved ~2 engineering HC over 2 years (previously only in the Coinbase resume).
@@ -1096,3 +1096,7 @@ Sources: user-provided docs, read in full 2026-10-25: "Business Fraud Score PRFA
 ---
 
 **Stated by user 2026-12-07 (Storable resume):** the Keystone data platform plus ML Ops tooling (K15, K22) improved forecast accuracy by an additional 2%. Basis and client not yet recorded [CONFIRM]. Also: Storable resume uses MDLC bullets "owned vision/roadmap" and "automated CI/CD"; Supply Chain shown as one combined SPORT/MOQ/TRACE bullet.
+
+---
+
+**Correction, stated by user 2026-12-08:** the Forecast Agent prototype (K11) was built in **Claude Code**, not Codex. Every earlier "Codex" mention in this file (K11, the C7/C8 notes and the 2026-12-06 K11 line) was changed to "Claude Code" on 2026-12-08, along with the same mentions in qa-master.md, the LinkedIn drafts and two prep briefings. Left as written: the LawnStarter recruiter-call debrief, which quotes what you said on the call.

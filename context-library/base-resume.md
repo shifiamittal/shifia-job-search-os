@@ -45,7 +45,7 @@ Principal product manager with 11+ years shipping AI/ML products at scale, inclu
 - Productized Deep Enterprise platform deployment with 30+ engineers and data scientists, **reducing deployment time from 6 months to 4 months**. <!-- LEADERSHIP,EXECUTION | K1 -->
 - Wrote the strategy document for Deep Enterprise that aligned the CEO and President on the move from consulting to product. <!-- STRATEGY,LEADERSHIP | Writing notes -->
 - Set modular, value-based subscription pricing for Deep Enterprise, aligning the CEO, Sales and Finance; two clients upgraded from forecasting to the agent module (**+$500K ACV each**). <!-- STRATEGY,GROWTH | K32 -->
-- Built the go-to-market for Deep Enterprise, aligned a Fortune 500 CPG client as the reference customer, designed a repeatable sales narrative, improved demos, and automated deployment to fast-track onboarding, **resulting in 2 additional clients**. <!-- STRATEGY,CUSTOMER | K22, K34, K1 -->
+- Built the go-to-market for Deep Enterprise, aligned a Fortune 500 CPG client as the reference customer, designed a repeatable sales narrative, improved demos, and automated deployment to fast-track onboarding. <!-- STRATEGY,CUSTOMER | K22, K34, K1 -->
 - Persuaded leadership and investors to deploy in each client's cloud instead of pure SaaS, **winning 2 additional clients** with strict data-residency and cloud-environment requirements. <!-- STRATEGY,TECHNICAL | K12 -->
 - Designed Deep Enterprise as modular services instead of a monolith so clients could deploy selectively, spending 6 extra development weeks up front against a 10× rewrite later. <!-- TECHNICAL | K13 -->
 - Designed the Deep Enterprise product strategy around hierarchical forecasting as the MVP, replacing a univariate incumbent tool and **improving WAPE by up to 26%**. [NOTE: 26% is the item level; the range by level is 21-26%] <!-- STRATEGY,AI | K22 -->
@@ -65,8 +65,7 @@ Principal product manager with 11+ years shipping AI/ML products at scale, inclu
 
 **Project 2. Forecast Agent (multi-agent system)**
 
-- Launched a multi-agent system (LLMs, RAG, LangGraph, MCP) that identifies erroneous forecasts, finds the root cause, and recommends a retrain or override; **70% recommendation acceptance, planner effort 4 hrs/day to 4 hrs/week, overstock $5M to $2M**. <!-- AI,EXECUTION | K2 -->
-- Built a prototype in Codex to prove the case for the forecasting agent, showing >70% of recommendations adopted in shadow mode; helped secure engineering investment and accelerate engineering development by 2 months. <!-- AI,STRATEGY | K11; confirmed 2026-11-23 -->
+- Prototyped the forecast agent in Claude Code, then launched it as a multi-agent system (LLMs, RAG, memory, MCP): **70% recommendation acceptance, planner effort 4 hrs/day to 4 hrs/week, overstock $5M to $2M**. [Merged 2026-12-08 (user): prototype and production agent are one bullet. Dropped from the bullet to fit 2 lines: >70% adopted in shadow mode, helped secure engineering investment and accelerate engineering development by 2 months; see K11. Prototype tool is Claude Code, per user 2026-12-08.] <!-- AI,EXECUTION,STRATEGY | K2, K11 -->
 - Balanced AI autonomy with human oversight: the agent investigated potential root causes and generated recommendations, while consequential decisions were routed to human-in-the-loop approval. <!-- AI | K3 -->
 - Designed the evaluation system for agent releases: expert-baselined reference cases, a harness to compare versions, automated checks, LLM-as-judge for grounding, and expert scoring. Agents had to clear launch gates (>70% acceptance, expert quality above 8/10, no direct forecast changes) before production. <!-- AI,EXECUTION | K4 -->
 - Replaced a static RAG prototype with a pipeline of multi-source ingestion, quality gates, domain-adapted embeddings and a feedback loop, **improving retrieval from 58% to 81%**. <!-- AI,TECHNICAL | K8 -->
@@ -149,7 +148,7 @@ Principal product manager with 11+ years shipping AI/ML products at scale, inclu
 
 ## OPEN ITEMS
 
-1. **"2 additional clients" is credited twice:** the go-to-market bullet and the client-cloud deployment bullet both claim it. The library ties the 2 clients to the client-cloud decision (K12).
+1. **RESOLVED 2026-12-08 (user): "2 additional clients" is credited once, on the client-cloud bullet.** The go-to-market bullet now ends at "fast-track onboarding". Original issue: **"2 additional clients" was credited twice:** the go-to-market bullet and the client-cloud deployment bullet both claim it. The library ties the 2 clients to the client-cloud decision (K12).
 2. **Adoption 50% to 70%:** library credits explainability with 50% to 60% and the agent with 60% to 70%.
 3. **MDLC self-serve provisioning bullet (~1.5 months of setup per model):** held out until you decide; it appears only in the Coinbase resume.
 4. **Credit-analyst tools and Central Rules Engine MVP:** what shipped, when, impact.

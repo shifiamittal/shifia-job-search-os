@@ -13,9 +13,9 @@ Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `
 - **Justify** the summary and every bullet (user's choice, 2026-10-24, Stripe resume). Word and LibreOffice leave the last line of each paragraph ragged, so short last lines still matter.
 
 ## Header
-- `SHIFIA MITTAL`, centered. Add the portfolio link after GitHub: link text `portfolio` (changed 2026-12-07, user), hyperlinked to `https://shifiamittal.com` (user decision, 2026-12-06).
-- Contact line: `email | 206-356-6348 | Seattle, WA, USA | linkedin.com/in/shifiamittal | github.com/shifiamittal`
-- Show full URLs as the link text, not "LinkedIn" or "GitHub". Links must be live: LinkedIn → `https://www.linkedin.com/in/shifiamittal`, GitHub → `https://github.com/shifiamittal`, email → `mailto:` with no stray characters.
+- `SHIFIA MITTAL`, centered. Add the portfolio link after GitHub: link text `Portfolio` (capital P), hyperlinked to `https://shifiamittal.com` (user decisions, 2026-12-06 and 2026-12-08).
+- Contact line: `email | 206-356-6348 | Seattle, WA, USA | Linkedin | Github | Portfolio` (updated 2026-12-08, user: words, not URLs, as the link text for the last three; a space on each side of every pipe)
+- Link text is the word (Linkedin, Github, Portfolio), not the URL (user, 2026-12-08; supersedes the earlier full-URL rule). Links must be live and use `https://`: Linkedin → `https://www.linkedin.com/in/shifiamittal`, Github → `https://github.com/shifiamittal`, Portfolio → `https://shifiamittal.com`, email → `mailto:` with no stray characters.
 
 ## Sections
 - **SUMMARY:** exactly 2 rendered lines. No customer counts and no "with the CEO, CTO and 30+ engineers" clause (user decision, 2026-12-06). For customer-facing or forward-deployed roles, say what the work looked like at Keystone (embedded with Fortune 500 clients) and add a short forward-looking phrase. Lead with level + years + "shipping AI/ML products at scale", then Keystone (startup) and Amazon (scale) with 2–3 numbers, then influence.
@@ -38,6 +38,7 @@ Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `
 ## Bullets
 - **SAD order:** Surface (what product or scope) → Action (what she did) → Data (result). Allowed deviations: a trailing mentoring clause, or a qualitative result when no metric is on record. Note any deviation.
 - **One message per bullet.** Don't mix two products or two unrelated wins. Keep each result on the bullet for the product that produced it (e.g., overstock $5M → $2M belongs to the agent; WAPE belongs to the platform; shadow mode belongs to the agent).
+- **Every bullet needs an outcome (reviewer feedback, 2026-11-24).** A bullet that only states a design approach (e.g., "balanced AI autonomy with human oversight") is a philosophy, not an achievement. Add the result it produced, or cut it.
 - No bullet headers or bold labels at the start of bullets.
 - **Max 2 lines per bullet** (user decision, 2026-12-06). Trim words or split into two bullets; never 3 lines. No last line of 1–3 words; trim words until it pulls up.
 - **Bold the metric with its result** (the D in SAD), so a hiring manager scanning bold text sees what moved and by how much: "**planner effort 4 hrs/day to 4 hrs/week**", "**agent run cost ~30%**", "**$71M incremental revenue**", not just "**~30%**". Don't bold inputs such as team size, launch percentage, or thresholds. (Updated 2026-10-22, Qualcomm resume.)
