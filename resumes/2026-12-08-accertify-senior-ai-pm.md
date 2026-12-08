@@ -1,7 +1,7 @@
 # Accertify: Senior AI Product Manager
 Date: 2026-12-08 | Resume: `Shifia_Mittal_Resume_Accertify.docx` / `.pdf` (built from the base resume, one page)
 
-> **Update 2026-12-08:** `Shifia_Mittal_Resume_Accertify.docx` / `.pdf` is now the Stripe Radar Fraud v12 content (hyperlinked LinkedIn | GitHub | Portfolio header; fraud bullets first in the Amazon credit role). The bullet analysis, traceability and reviews below describe the earlier Accertify draft and are stale for that content. v12 has no evaluation and launch-criteria bullet and no ML privacy bullet; both are in the earlier draft and map to the JD's responsible-AI requirements.
+> **Update 2026-12-08:** `Shifia_Mittal_Resume_Accertify.docx` / `.pdf` is now built on the Stripe Radar Fraud v12 content, with the agent release evaluation (launch criteria) and ML privacy bullets swapped in and the SPORT and Codex prototype bullets dropped. Header uses the hyperlinked LinkedIn | GitHub | Portfolio labels. The traceability and review sections below describe the earlier draft; bullets not in that draft (fraud threshold, bot investigation, $2.7M, ~15% detection lift, product discovery with planners, tiered autonomy audit logs and canary, SQL data platform) come from library entries A21, A22, K3, K9, K33.
 
 Level, location and pay are not in the JD. Ask the recruiter. No Accertify intel on file: [VERIFY] anything beyond the JD.
 
