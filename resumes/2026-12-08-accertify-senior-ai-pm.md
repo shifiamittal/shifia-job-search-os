@@ -26,7 +26,7 @@ JD lists 19 requirements (above average). Requirement classification partly infe
 5. Explainability bullet: base claims 50%→70% for the enhancements; library (K9, K10) credits explainability with 50%→60%. Resume uses 60%. Resolves open item 2 in the bank for this bullet.
 6. Privacy bullet: dropped "Amazon's" and "Payments VP"; result bolded. 
 7. Fed monitoring bullet: "model monitoring" named explicitly.
-8. Header: portfolio link added (style guide); contact line breaks onto two lines to fit.
+8. Header: hyperlinked LinkedIn | GitHub | Portfolio labels (style guide of 2026-12-08), one line.
 Not edited: pricing, client-cloud, prototype (only "helped secure" kept), cost, data platform, API catalog, fraud, $71M, SMB, TRACE, pricing tools.
 Dropped from the bank this round: HAT-AI (ambiguous "30 partners"), mentoring, REI-Agent, RAG retrieval, data catalog, CI/CD, onboarding, SPORT, MOQ, consumer credit, credit-risk redesign.
 Swap options if the recruiter stresses fraud depth: the 99%-precision threshold and shadow-run decision (library A18/A21; removed from the bank on 2026-11-23, so only restore if you want it back).
@@ -69,4 +69,4 @@ Swap options if the recruiter stresses fraud depth: the 99%-precision threshold 
 No INFERRED bullets. 0 removed.
 
 ## Regression checks
-One page (LibreOffice render), 0 tables, no header/footer/text boxes. Bullets are 2 lines max with no 1-3 word last lines. Results bolded. Dates on one tab stop. Amazon sub-roles carry no years (style guide). Calibri 10pt; the contact line wraps to two lines to fit the portfolio link.
+One page (LibreOffice render), 0 tables, no header/footer/text boxes. Bullets are 2 lines max with no 1-3 word last lines. Results bolded. Dates on one tab stop. Amazon sub-roles carry no years (style guide). Calibri 10pt; header uses the hyperlinked labels from the 2026-12-08 style guide.
