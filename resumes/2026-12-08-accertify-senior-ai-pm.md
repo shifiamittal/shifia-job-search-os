@@ -1,5 +1,8 @@
 # Accertify: Senior AI Product Manager
 Date: 2026-12-08 | Resume: `Shifia_Mittal_Resume_Accertify.docx` / `.pdf` (built from the base resume, one page)
+
+> **Update 2026-12-08:** `Shifia_Mittal_Resume_Accertify.docx` / `.pdf` is now the Stripe Radar Fraud v12 content (hyperlinked LinkedIn | GitHub | Portfolio header; fraud bullets first in the Amazon credit role). The bullet analysis, traceability and reviews below describe the earlier Accertify draft and are stale for that content. v12 has no evaluation and launch-criteria bullet and no ML privacy bullet; both are in the earlier draft and map to the JD's responsible-AI requirements.
+
 Level, location and pay are not in the JD. Ask the recruiter. No Accertify intel on file: [VERIFY] anything beyond the JD.
 
 ## Keyword coverage: 19/19 requirements at least partial, 15 strong, 4 partial (79% strong)
