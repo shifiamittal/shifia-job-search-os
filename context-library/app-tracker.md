@@ -1,6 +1,6 @@
 # Application Tracker
 
-Last updated: 2026-10-24
+Last updated: 2026-12-08
 Scope: current search (2026) only.
 Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applications made on company sites or through referrals aren't captured yet. Add them with `/app-tracker add`.
 
@@ -38,6 +38,25 @@ Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applicat
 - **Company tier:** Target rank 46 (Rovo agents)
 - **Fit notes:** ~85% keyword coverage (11 of 13). Gaps: Confluence not on resume, Rovo never used, no consumption scorecard or formal train-the-trainer.
 - **Next action:** Review resume, submit, then log date applied. Optional: cover letter, Rovo agent-readiness work product.
+
+### Accertify - Senior AI Product Manager
+- **Status:** applying (resume ready 2026-12-08; not yet submitted)
+- **Job ID:** not in the JD you shared
+- **Date applied:** [not yet]
+- **Referral:** No
+- **Resume version:** `resumes/Shifia_Mittal_Resume_Accertify.docx` / `.pdf` (analysis: `resumes/2026-12-08-accertify-senior-ai-pm.md`)
+- **Cover letter:** No
+- **Connection at company:** None in connection-tracker.md
+- **Work product sent:** No
+- **Visa/sponsorship:** Not required
+- **Background check stage:** unknown
+- **Company tier:** Unranked (not in target-companies.md)
+- **Location / level / comp:** not stated in the JD. Title is Senior (you target Principal and above). Confirm level, location (Seattle or remote only) and full package at the recruiter screen; floor is $380-400K total comp.
+- **Fit:** est. fit ~57/80 on the four dimensions readable from the JD (skill 18, seniority 12, culture 14, growth 13); comp not stated. Not a Voyage score.
+- **Coverage:** 19/19 JD requirements at least partial, 15 strong. Gaps: consortium/network data, payments and chargebacks, formal business cases, Product Marketing partnership.
+- **Next action:** Find a referral first (run `/build-referral-graph`); ask the recruiter about level, location and comp; then submit and log the date.
+- **History:**
+  - 2026-12-08 JD assessed; resume tailored (one page, Astra review done)
 
 ### Qualcomm - Staff Product Data Manager (PDM), AI Platforms & Systems Solutions
 - **Status:** applying (resume ready 2026-10-22; not yet submitted)
