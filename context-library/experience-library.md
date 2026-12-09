@@ -405,7 +405,7 @@ Five different metrics. Every story names the one it moved. No data access since
 - **Revised 2026-11-13 (user):** support started at about 1 person per client (science, engineering, product) during the free-support phase and fell to about 30% of that after the platform enhancements. The earlier "support settled at ~1 HC per customer" is the starting level, not the end state. [CONFIRM which figure to quote in K32's pricing story.]
 
 ### K11: Deprioritizing Accuracy Work for the Agent (Keystone.ai)
-- **Action:** With resources already constrained, prototyped an agent in Codex to prove value (>70% recommendations adopted), then used the data to align leadership on swapping 2 months of planned accuracy work for agentic capabilities.
+- **Action:** With resources already constrained, prototyped an agent in Claude Code (corrected from Codex by user 2026-12-09) to prove value (>70% recommendations adopted), then used the data to align leadership on swapping 2 months of planned accuracy work for agentic capabilities.
 - **Result:** The prototype showed >70% of recommendations adopted, which won leadership's agreement to swap 2 months of accuracy work for the agent. The launch results belong to K2/K10. ("+12–15%" and "+15%" dropped 2026-10-20: source unknown, and they conflicted with K10.)
 - **Tags:** prioritization, influence with data, hands-on prototyping
 
