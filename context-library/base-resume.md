@@ -65,7 +65,7 @@ Principal product manager with 11+ years shipping AI/ML products at scale, inclu
 **Project 2. Forecast Agent (multi-agent system)**
 
 - Launched a multi-agent system (LLMs, RAG, LangGraph, MCP) that identifies erroneous forecasts, finds the root cause, and recommends a retrain or override; **70% recommendation acceptance, planner effort 4 hrs/day to 4 hrs/week, overstock $5M to $2M**. <!-- AI,EXECUTION | K2 -->
-- Built a prototype in Codex to prove the case for the forecasting agent, showing >70% of recommendations adopted in shadow mode; helped secure engineering investment and accelerate engineering development by 2 months. <!-- AI,STRATEGY | K11; confirmed 2026-11-23 -->
+- Built a prototype in Claude Code to prove the case for the forecasting agent, showing >70% of recommendations adopted in shadow mode; helped secure engineering investment and accelerate engineering development by 2 months. <!-- AI,STRATEGY | K11; confirmed 2026-11-23 -->
 - Balanced AI autonomy with human oversight: the agent investigated potential root causes and generated recommendations, while consequential decisions were routed to human-in-the-loop approval. <!-- AI | K3 -->
 - Designed the evaluation system for agent releases: expert-baselined reference cases, a harness to compare versions, automated checks, LLM-as-judge for grounding, and expert scoring. Agents had to clear launch gates (>70% acceptance, expert quality above 8/10, no direct forecast changes) before production. <!-- AI,EXECUTION | K4 -->
 - Replaced a static RAG prototype with a pipeline of multi-source ingestion, quality gates, domain-adapted embeddings and a feedback loop, **improving retrieval from 58% to 81%**. <!-- AI,TECHNICAL | K8 -->
