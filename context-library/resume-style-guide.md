@@ -57,3 +57,17 @@ Source: Shifia's edits and feedback during the R37 AI Lab resume (2026-10-22). `
 - "50K+ customers" (never "millions"); "$7.5M ARR" (never "$7.5MM"); "30+ engineers and data scientists" at Keystone; "mentored 3 dotted-line PMs".
 - Don't write "HIPAA-like". Name the controls instead: access controls, encryption, anonymization, data residency.
 - Bias work: thin-file SMB underwriting (business-level features only; owner attributes and ZIP excluded). Don't claim fair-lending review.
+
+## Learned 2026-12-09 (CD&R Principal Forward Deployed PM resume)
+Where these differ from the rules above, they are the user's later decisions.
+- **Workflow before wording:** (1) confirm the closest existing resume (check Drive; the GitLab v7 resume was the right source for the CD&R role), (2) confirm which facts, numbers, client names and tool names are allowed, (3) agree a bullet outline and order, (4) only then write. Start from the user's existing resume text for the target role family, not from the bullet bank alone.
+- **Keep the user's wording.** Don't swap terms ("agentic" stays "agentic"), add qualifiers or trim results to save lines. When asked to "suggest wording before changing", show options and wait. Show before and after for any edit.
+- **Story first for forward-deployed roles:** find the problem, rank it (RICE), map the workflow, prototype and evaluate, land the change with users and executives. Each bullet says which initiative and how many clients it covers. Use "users" rather than "planners" where the user asks, and say what the product helps users do rather than how it works internally.
+- **Combine related bullets** into end-to-end arcs: prototype plus evals plus release gates in one bullet; discovery plus change management plus executive reviews plus adoption in one bullet; one bullet for a product family (SPORT, MOQ, TRACE).
+- **No sub-headers inside an employer** (they cost page space). Name the platform or initiative in the bullet text instead.
+- **Amazon sub-roles carry no years** (only the Amazon span has years). This settles the conflict in the Employers and titles section above.
+- **Summary:** exactly 2 rendered lines. The user chose to name clients (e.g., Hershey's, Corning) for CD&R only.
+- **The first bullet states the headline result** and may run 3 lines when the user's wording needs it; every other bullet stays at 2 lines. Bold the result.
+- **Keep the connection between a platform and its agents** to one mention in the lead bullet; don't repeat a linking phrase across bullets.
+- **File names:** the submission PDF is named `ShifiaMittal_Resume.pdf` (no company in the name). Keep the tailored `.docx` and `.pdf` under `resumes/` as before.
+- **Unverified facts:** if the user states a number not in `experience-library.md`, log it there as "stated by user" with a [CONFIRM] before it appears on a second resume.

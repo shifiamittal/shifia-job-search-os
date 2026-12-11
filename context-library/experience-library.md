@@ -1100,3 +1100,15 @@ Sources: user-provided docs, read in full 2026-10-25: "Business Fraud Score PRFA
 
 
 **Confirmed 2026-12-06:** the scientists-extend-models-independently result applies to the flagship client (a CPG) and then to every other client. The client engineering session was mostly led by the client's MLOps engineering leader (not specified on the resume).
+
+
+#### Stated by user 2026-12-09 (CD&R Principal AI PM resume). UNVERIFIED: no source document on record. Conflicts are flagged; resolve before reusing on another resume.
+- **Forecast agent scope:** user states the multi-agent forecast system launched at **5 Fortune 500 clients** (K2/K22 tie it to the flagship client; Deep Enterprise reached 5 clients, K1). [CONFIRM which clients ran the agent.]
+- **FinOps AI assistant (the REI-Agent, renamed on the CD&R resume):** live at **2 Fortune 500 clients (Michelin, Corning)**; users are **financial analysts** asking why costs changed, with answers they can trust and audit; **saved 20K analyst hours in 3 months**. [CONFIRM the 20K figure and how it was measured.]
+- **Planning agent (Keystone engineering team):** turns PRDs into Jira tickets and recommends handoffs to engineers or coding agents; **20-person engineering team; ticket prep time cut 70%; over 80% of handed-off tickets merged without follow-up**. Differs from the GitLab v7 resume wording (30% of tickets delegated to coding agents, readiness scoring). [CONFIRM which metrics are current.]
+- **Status-update agent (Keystone product teams):** meeting notes, email, Slack and project context into status updates, human review before weekly C-suite updates; saves PMs 1 day a week (already in base-resume.md as HAT-AI, verified 2026-11-23).
+- **Prototyping tool:** user says she prototypes in **Claude Code** (paid subscriber, Codex too, prototypes on GitHub, portfolio site built in Claude Code). K11 says the forecast-agent prototype was built in **Codex**. CD&R resume says "Claude Code". [CONFIRM before an interviewer asks which tool built the forecast-agent prototype.]
+- **$100M cost savings (Keystone clients):** said on the recruiter call and used in the CD&R resume summary ("$100M in cost savings" at Fortune 500 clients). K1 records **$25M client savings across 5 clients**; the library's $100M+ is Amazon seller savings. Used only on the CD&R resume; no source. [CONFIRM or replace with $25M.]
+- **Executive reviews and 15 users trained:** CD&R resume says these happened at the 5 clients, including reviews with clients' chief supply chain officer and CTO. The library (K31 additions) ties them to the flagship client. [CONFIRM scope.]
+- **Client-name override (CD&R only):** the user approved naming Hershey's, Corning and Michelin on the CD&R resume and in the reply to the recruiter. Standing item 12 above (do not name clients) still applies everywhere else.
+- **Recruiter-call facts (Saragossa, CD&R role):** see `context-library/app-tracker.md` entry and `resumes/2026-12-09-cdr-principal-ai-pm.md`.

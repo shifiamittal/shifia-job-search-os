@@ -8,6 +8,18 @@ Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applicat
 
 ## Inbound / Evaluating
 
+### Saragossa / CD&R - Senior (Principal) AI Product Manager (forward deployed in portfolio companies)
+- **Status:** recruiter-outreach (screened by recruiter 2026-12-09; reply and resume pending)
+- **Source:** Inbound outreach from Sara Haley, Saragossa (recruiting partner of CD&R, a private equity firm: ~$86B AUM, 11th on the PEI 300). Call 2026-12-09; JD and follow-up email received 2026-12-09 11:52 PM.
+- **Role:** Remote, mostly; 20 to 25% travel to portfolio companies. Advise on AI roadmap and commercial outcomes; hands-on AI building; "not an operating partner role".
+- **Comp (recruiter, verbal):** $550K to $600K total, all cash, 80/20 or 75/25 base to bonus, no equity. Recruiter says the bonus nearly always pays in full.
+- **Interview chain:** Alan (hiring manager, 30-minute intro), recruiter scorecard, Alan technical (45 to 60 minutes), CTO Chris Satchell (technical), Andrea Peiro (fit).
+- **Resume version:** `resumes/Shifia_Mittal_Resume_CDR.docx` / `.pdf`; submission copy `resumes/ShifiaMittal_Resume.pdf` (analysis: `resumes/2026-12-09-cdr-principal-ai-pm.md`)
+- **Fit notes:** Strong on multi-agent in production, executive access, range. Gaps: per-agent user counts, legacy modernization, "Ivy League or comparable".
+- **Next action:** (1) Send the reply email (draft saved on Sara's thread, not sent; confirms interest, no application in past 12 months, resume attached). (2) Confirm the 12-month statement yourself. (3) Discard the duplicate draft that carries the old attachment name `Shifia_Mittal_Resume.pdf`. (4) Verify the unsourced numbers listed in `experience-library.md` (stated by user 2026-12-09). (5) Prep for Alan with `/interview-prep`. (6) Ask Alan how CD&R's operating team works with portfolio-company AI; the recruiter couldn't answer.
+- **History:**
+  - 2026-12-09 Recruiter call (about 31 minutes); JD and follow-up email received; resume built and reply drafted
+
 ### Undisclosed client (via Rose International) - Principal Product Manager - Technical (contract)
 - **Status:** recruiter-outreach (evaluating; replied 2026-10-21 asking to learn more)
 - **Source:** Inbound LinkedIn message from Anmol Tripathi, Resource Delivery Manager at Rose International (staffing agency), 2026-10-21
