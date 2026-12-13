@@ -1,12 +1,30 @@
 # Application Tracker
 
-Last updated: 2026-10-24
+Last updated: 2026-12-13
 Scope: current search (2026) only.
 Sources: LinkedIn Easy Apply export (2026-10-14) and Otter transcripts. Applications made on company sites or through referrals aren't captured yet. Add them with `/app-tracker add`.
 
 ---
 
 ## Inbound / Evaluating
+
+### Vanilla - Senior Product Manager, VAI (recruiter called it "AI Senior/Lead PM")
+- **Status:** recruiter-outreach (evaluating; 20-min intro call offered)
+- **Source:** Inbound LinkedIn message from Candice (recruiter, Vanilla), received by 2026-12-13
+- **Job posting:** https://jobs.ashbyhq.com/vanilla/de3f0434-840e-4671-a1f4-15d4848c6567 (posted 2026-12-11). JD saved: `interview-prep/2026-12-13-vanilla-senior-pm-jd.md`
+- **Company:** Series B wealthtech (Series B $30M 2022, led by Insight Partners; Series B-1 $35M Oct 2024). AI estate-planning platform for financial advisors. CEO Gene Farrell; co-founder Steve Lockshin. 2026 press releases datelined Bellevue, WA.
+- **Referral:** No
+- **Connection at company:** None in connection-tracker.md
+- **Company tier:** Unranked (not in target-companies.md)
+- **Location:** Remote; Washington is an eligible state. Fits "Seattle, no relocation."
+- **Comp (posted):** $170–180K base + bonus + equity. **Below the $250K minimum startup base and the $380–400K TC floor** in career-plan.md / qa-master.md, unless the "Lead" level has a separate band.
+- **Level:** Senior IC. The JD says "partner with product leadership on priorities, then own the execution," which is one or two levels below the Principal / Head of Product target.
+- **Fit notes:** Strong match on the problem: agentic VAI with advisor approval and deterministic calculations underneath, evals, trust and accuracy, regulated fintech (K2, K3, K4, K5, K7, Amazon lending). Gaps: no wealth or estate-planning domain experience, no legal-document extraction product.
+- **Prep:** `interview-prep/2026-12-13-vanilla-recruiter-screen.md`
+- **Last action:** 2026-12-13 Researched company and role; pulled the JD; started recruiter-screen prep.
+- **Next action:** Reply to Candice and book the 20-min call. On the call, ask for the Lead level and full package before going deeper.
+- **History:**
+  - 2026-12-13 Inbound from Candice; researched; added to tracker
 
 ### Undisclosed client (via Rose International) - Principal Product Manager - Technical (contract)
 - **Status:** recruiter-outreach (evaluating; replied 2026-10-21 asking to learn more)
