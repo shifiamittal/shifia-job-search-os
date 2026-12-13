@@ -619,7 +619,8 @@ Client is presumably the flagship Fortune 500 CPG client (K22); never name it ex
 Source: stated by user in chat, 2026-12-13. Recorded in substance, not yet used on a resume. The client is private (Source Decision 12): say "a global manufacturer." Open questions are in "K35 open items" at the end of this entry. Don't use the hours-saved figure externally until item 1 is resolved.
 
 - **Name (user, 2026-12-13):** **FinOps Agent** in all materials, internal and external. Same product as the resume's former "FinOps Agent" bullet.
-- **Engagement (user, 2026-12-13):** a **separate engagement from the forecasting contract**: an additional pilot, started because the client complained repeatedly about its monthly cost-consolidation process. Shifia chose to pursue it as a chance to build a **generic capability on top of Keystone's existing agentic suite**. Not part of the $7.5M ARR in K32 as recorded [CONFIRM: was the pilot paid, and did it convert to a contract?].
+- **Engagement (user, 2026-12-13):** a **separate engagement from the forecasting contract**: an additional pilot, started because the client complained repeatedly about its monthly cost-consolidation process. Shifia chose to pursue it as a chance to build a **generic capability on top of Keystone's existing agentic suite**. Paid pilot, about **$1M** (user, 2026-12-13); not part of the $7.5M ARR in K32.
+- **Reusability (user, 2026-12-13):** the next client could use the same architecture. Onboarding a new client meant adding their finance skills to the skills registry and connecting their datasets to the semantic layer; the planner, executor, retrieval, sandbox, evals and observability carried over unchanged.
 - **Role (user, 2026-12-13):** owned it **end to end**: problem discovery, workflow understanding, initial workflow redesign and prototyping. Engineering built and deployed it.
 - **Situation:** at the client (Michelin, private), **80 financial analysts across 10 teams** consolidated costs every month and spent **about 3,200 analyst hours a month**. Each team found its own datasets and computed metrics in Excel, SQL and ETL pipelines, then exchanged reports by email. The result was inconsistent numbers, reconciliation overhead and slower leadership decisions.
 - **Task:** automate recurring financial workflows and speed up ad hoc analysis without losing data accuracy or reliability.
@@ -628,14 +629,15 @@ Source: stated by user in chat, 2026-12-13. Recorded in substance, not yet used 
   2. **Separated standardized computation from AI reasoning.** Financial metrics and business relationships are defined in a governed semantic layer. The agent picks measures and dimensions but never defines a financial calculation itself. Graph traversal resolves exact organizational hierarchies, so the right cost centers are included.
   3. **Made financial expertise reusable.** Expertise is captured as skills that load on demand, so new analytical workflows don't keep growing the core prompt.
   4. **Prioritized production reliability.** An automated evaluation framework measures correctness, consistency, latency and report quality. Execution tracing finds failure patterns and guides improvements.
-- **Organizing principle: trust.** The agent never writes its own SQL; it picks from metrics that are already defined and checked. It resolves business terms like "North America FCs" into an exact list through a graph of the cost hierarchy. Every release has to pass accuracy and consistency tests before rollout.
+- **Organizing principle: trust.** The agent never writes its own SQL; it picks from metrics that are already defined and checked. It resolves business terms like "North America DCs" (distribution centers) into an exact list through a graph of the cost hierarchy. Every release has to pass accuracy and consistency tests before rollout.
 - **Results (as stated; see open items before use):**
   - **70 weekly active analysts** (of the 80 in scope).
   - **70% of investigations completed without material analyst correction** (the North Star).
   - **Recurring reports reduced by 50%** (the number of reports, confirmed 2026-12-13).
   - Available in **7 applications** that analysts use it from, **including Slack** (confirmed 2026-12-13).
-  - **20,000 analyst hours saved in the first 3 months** (the user's original notes) [CONFIRM: 3,200 hrs/month × 3 months = 9,600 hours of baseline effort, so 20,000 hours saved in 3 months is more than the whole baseline. Don't use until resolved].
-- **Example questions it answers:** "What was inbound cost per unit in the US last month?"; "What drove the fixed cost variance for North America fulfillment centers in April? Identify the biggest drivers."; "Which fulfillment center had the highest utilization, and what was its utilization?"
+  - **~4,800 analyst hours saved in the first 3 months.** Derived, approved by user 2026-12-13: 50% fewer recurring reports × 3,200 hrs/month baseline × 3 months (9,600 hrs). Replaces the "20,000 hours" in the original notes, which exceeded the baseline. It is an estimate that assumes hours fell in line with report count; if asked, say "about 4,800 hours, estimated from the 50% cut in recurring reports."
+  - **Paid pilot of about $1M** (user, 2026-12-13). Separate from the $7.5M ARR in K32; don't add it to ARR unless it became recurring.
+- **Example questions it answers:** "What was inbound cost per unit in the US last month?"; "What drove the fixed cost variance for North America distribution centers in April? Identify the biggest drivers."; "Which distribution center had the highest utilization, and what was its utilization?"
 - **Core product decision:** give the AI room to decide *what* to investigate, and use governed systems to control *how* data is retrieved, defined and calculated.
 
 #### K35 decisions and trade-offs (interview depth)
@@ -678,7 +680,7 @@ Optimizations were judged against end-to-end task success, latency and **cost pe
 - **Consistency (pass@k):** one right answer may be luck. Each question runs several times: **at least 3 of 5 runs must pass**. A separate grader model judges the outputs.
 - **Latency:** **p95** is reported, not gated, because legitimate multi-tool runs would trigger false alarms.
 - **Email report format check:** pulls the HTML sent to the email tool from Langfuse traces and compares it with a reference template (section presence and order, column count, table width and formatting, no placeholders). Uses LLM-as-judge, because exact section matching failed on semantically equivalent headings.
-- **Models [CONFIRM]:** as stated, the agent under test ran **Claude Opus 5** and the grader ran **Claude 3.5 Sonnet** ("reading a number out of a sentence is easy"), set by `DEFAULT_EVALUATOR_MODEL` in `fact_check.py`. Confirm the agent model that ran during Jun 2024 – Mar 2026 before naming it in an interview.
+- **Models (confirmed by user 2026-12-13):** built on **LangGraph**; ran on Claude in production, **Claude Opus for complex reasoning** and **Claude Sonnet for simpler tasks**. The original notes name **Claude Opus 5** for the agent under test and **Claude 3.5 Sonnet** for the grader ("reading a number out of a sentence is easy"), set by `DEFAULT_EVALUATOR_MODEL` in `fact_check.py`. In interviews, "Claude Opus and Sonnet" is enough; don't volunteer version numbers.
 - **Orchestration:** a scheduler starts a run; a planner sizes the work and puts it on a queue; ten workers process the queue in parallel, each grading its own answer; the last worker to finish triggers a single aggregator, which builds the report and posts it to Slack. Single-run evaluators run right away on the worker; multi-run evaluators (pass@k) wait until every response exists and run at the end, in the aggregator.
 
 #### K35 metrics framework
@@ -697,12 +699,10 @@ Optimizations were judged against end-to-end task success, latency and **cost pe
 - **Tags:** AI agents, multi-agent architecture, planner/executor, semantic layer, retrieval strategy, graph, evals, pass@k, LLM-as-judge, observability, agent unit economics, hallucination control, finance, FinOps
 
 #### K35 open items (updated 2026-12-13)
-Resolved 2026-12-13: name (FinOps Agent), separate pilot engagement, reports −50% (count), 7 applications (entry points incl. Slack), end-to-end ownership, 70 weekly active analysts, 70% North Star.
-1. **Hours saved:** the original notes say "Saved 20,000 analyst hours in first 3 months," which is more than the 9,600-hour baseline for 3 months. Correct figure and period?
-2. **Pilot terms:** paid or free? Did it convert to a contract, or reach a second client (the test of "generic capability")?
-3. **Example questions** say "fulfillment centers" (Amazon vocabulary). From this client, or illustrations?
-4. **Models and framework:** which model the agent ran on in production before Mar 2026 (notes say Claude Opus 5), and whether it was built on LangGraph + MCP like the other Keystone agents (Source Decision 18).
-5. **Dates and team:** pilot start and end; engineering team size.
+Resolved 2026-12-13: name (FinOps Agent); separate paid pilot (~$1M); reusable architecture (new client = skills + dataset connections); reports −50% (count); hours saved ~4,800 in 3 months (derived); 7 applications incl. Slack; end-to-end ownership; 70 weekly active analysts; 70% North Star; LangGraph with Claude Opus and Sonnet; distribution centers (not fulfillment centers).
+1. **Conversion:** did the pilot become a recurring contract, or reach a second client?
+2. **MCP:** did tools go through MCP, like the other Keystone agents (Source Decision 18)?
+3. **Dates and team:** pilot start and end; engineering team size.
 
 ### A1: PBI 2.0: Segment-Specific Credit Growth Strategy (Amazon)
 - **Situation:** Owned a multi-year credit growth strategy. SMBs drove ~60% of GMS but only 4% were approved for credit; ~100K SMBs abandoned Amazon yearly, partly for lack of credit. Only ~7–10% of approved enterprise customers were active users (7-page onboarding, generic email marketing). Competitors (Staples, Grainger) were partnering with fintechs.
