@@ -1,6 +1,6 @@
 # Experience Library
 
-Last updated: 2026-12-13 (added K35: REI-Agent / "FinOps Analyst" full story, architecture, evals and open items; stated by user 2026-12-13)
+Last updated: 2026-12-13 (added K35: FinOps Agent full story, architecture, evals, engagement and results; stated by user 2026-12-13. Renamed FinOps Agent to FinOps Agent everywhere)
 Sources: LinkedIn profile PDF export (Profile (5).pdf), LinkedIn profile page text, and `Resume variants/Shifia_Mittal_Resume.docx`.
 
 This is the single source of truth. Every skill draws from this file. Anything marked **[CONFIRM]** has a conflict or gap between sources. Resolve it before using it in an application.
@@ -29,7 +29,7 @@ This is the single source of truth. Every skill draws from this file. Anything m
 3. **Keystone tenure:** Jun 2024 – Mar 2026 (actual). User's choice is to show "Present" on the resume and LinkedIn. Claude advised against "Present" on the resume because employment verification will show Mar 2026. Lower-risk option: "2024 – 2026" (years only). Never say "I'm currently at Keystone" in interviews. Reconfirmed 2026-10-24: keep "Present" on the resume and LinkedIn.
 4. **Company name:** Keystone.ai.
 5. **Keystone metrics:** all can be used together ($7.5M ARR [canonical], $25M client savings, WAPE −21%, Deep Enterprise deployment 6 → 4 months, data platform deployment 3 months → 3 weeks, 5 enterprises, 4 hrs/day → 4 hrs/week, data discovery to 2 weeks, ~2 weeks/model).
-6. **HAT-AI, REI-Agent, AI Evaluation framework:** all Keystone.ai work.
+6. **HAT-AI, FinOps Agent, AI Evaluation framework:** all Keystone.ai work.
 7. **Supply chain products:** SPORT = inventory optimization, TRACE = causal attribution, MOQ = MOQ recommendations.
 8. **Causal attribution bullet:** ends at "drove $40M in savings."
 9. **People management:** **one solid-line direct report at Amazon**: Piyush Pangarkar, Program Manager, promoted L4 → L5 under you; managed within Amazon Pricing, Oct 2016 – Oct 2018 (confirmed 2026-10-15). Had **dotted-line PM reports** at Keystone (Story K20). Mentored 4–5 people (junior PMs, interns); onboarded new PMs; 50+ hiring interviews at Keystone and Amazon (not a bar raiser).
@@ -76,7 +76,7 @@ Resume bullets:
 - **Enterprise Data Platform:** Built the enterprise data platform across ingestion, transformation, validation, lineage, APIs, and model-ready contracts; reduced deployment from 3 months to 3 weeks, cut client data discovery to 2 weeks, and saved ~2 weeks/model in data wrangling.
 - **Forecasting Agent:** Launched a multi-agent enterprise forecasting system combining exception detection, tool-based root-cause diagnosis, grounded recommendations, and human approval; reduced planner effort from 4 hrs/day to 4 hrs/week.
 - **HAT-AI:** Launched and scaled an AI assistant automating roadmap reporting, leadership newsletters, and knowledge discovery across 15 finance products; served 30 PMs and saved 120 hours/week.
-- **REI-Agent:** Led a multi-agent financial analysis assistant enabling natural-language investigation of cost drivers through automated data retrieval, variance analysis, governed enterprise metrics, and auditable calculations. (Full story, architecture and evals: K35. Results not yet on the resume; see K35 open items.)
+- **FinOps Agent:** Led a multi-agent financial analysis assistant enabling natural-language investigation of cost drivers through automated data retrieval, variance analysis, governed enterprise metrics, and auditable calculations. (Full story, architecture and evals: K35. Results confirmed 2026-12-13 except the hours saved; see K35 open items.)
 - **AI Evaluation & Governance:** Established evaluation frameworks covering task correctness, groundedness, retrieval quality, tool compliance, action safety, and regression testing; combined automated checks and human review to support trusted AI rollouts.
 
 Additional facts from the story doc (usable, but check against the Metric Conflicts table in the Story Bank):
@@ -156,7 +156,7 @@ Jul 2012 – Dec 2012 · Gurugram, India
 - Multi-agent forecasting system (Keystone): exception detection, tool-based root-cause diagnosis, RAG-grounded retrain/override recommendations, human approval, risk-tiered autonomy; planner effort 4 hrs/day → 4 hrs/week.
 - Deep Enterprise agentic platform (Keystone): 0→1 strategy; forecast WAPE −21%; deployment 6 → 4 months; 5 enterprises.
 - HAT-AI assistant (Keystone.ai): 15 finance products, 30 PMs, 120 hrs/week saved.
-- REI-Agent / "FinOps Analyst" (Keystone.ai, K35): planner/executor agents for financial investigations; governed semantic layer (Cube.js), graph hierarchy resolution, Python sandbox, golden-dataset evals with pass@k; 80 analysts, 10 teams. Results pending confirmation.
+- FinOps Agent (Keystone.ai, K35): planner/executor agents for financial investigations; governed semantic layer (Cube.js), graph hierarchy resolution, Python sandbox, golden-dataset evals with pass@k; 70 of 80 analysts active weekly; 70% of investigations completed without correction; recurring reports −50%.
 - AI evaluation frameworks: task correctness, groundedness, retrieval quality, tool compliance, action safety, regression testing; automated + human review.
 - Hands-on builder: AI job-search system with 100% recall on 3 benchmark sets; patent-search retrieval experiments (lexical + semantic, citation expansion, reranking).
 
@@ -243,7 +243,7 @@ Entries below are ordered by ID: K = Keystone, A = Amazon, S = personal project.
 | **K32** | Deep Enterprise Pricing, Packaging and Unit Economics (Keystone.ai) |
 | **K33** | SQL and Data Analysis for the Data Platform (Keystone.ai), confirmed 2026-10-24 |
 | **K34** | Client onboarding: demo, proof of concept, land-and-expand pricing (Keystone.ai) |
-| **K35** | REI-Agent ("FinOps Analyst"): multi-agent financial investigation agent (Keystone.ai) |
+| **K35** | FinOps Agent: multi-agent financial investigation agent (Keystone.ai) |
 | **A1** | PBI 2.0: Segment-Specific Credit Growth Strategy (Amazon) |
 | **A2** | Credit Visibility vs. Risk: Pivot from Customer Feedback (Amazon) |
 | **A3** | SMB Approvals vs. Credit Losses (Amazon) |
@@ -615,10 +615,12 @@ Client is presumably the flagship Fortune 500 CPG client (K22); never name it ex
 #### Keystone launches with Marketing (Keystone.ai)
 - Every Keystone launch involved the **marketing VPs**. They were in client outreach early, so they had the relationships and an early read on customer requirements. OK to name Marketing alongside Sales, Finance and the CEO in go-to-market work.
 
-### K35: REI-Agent ("FinOps Analyst"): multi-agent financial investigation agent (Keystone.ai)
-Source: stated by user in chat, 2026-12-13. Recorded in substance, not yet used on a resume. The client is private (Source Decision 12): say "a global manufacturer." Open questions are in "K35 open items" at the end of this entry; resolve them before using any K35 result externally.
+### K35: FinOps Agent: multi-agent financial investigation agent (Keystone.ai)
+Source: stated by user in chat, 2026-12-13. Recorded in substance, not yet used on a resume. The client is private (Source Decision 12): say "a global manufacturer." Open questions are in "K35 open items" at the end of this entry. Don't use the hours-saved figure externally until item 1 is resolved.
 
-- **Naming [CONFIRM]:** the user calls it "FinOps Analyst." The evaluation notes call the system "REI," and the resume already has an **REI-Agent** bullet ("multi-agent financial analysis assistant ... governed enterprise metrics, and auditable calculations"). Recorded here as the same product.
+- **Name (user, 2026-12-13):** **FinOps Agent** in all materials, internal and external. Same product as the resume's former "FinOps Agent" bullet.
+- **Engagement (user, 2026-12-13):** a **separate engagement from the forecasting contract**: an additional pilot, started because the client complained repeatedly about its monthly cost-consolidation process. Shifia chose to pursue it as a chance to build a **generic capability on top of Keystone's existing agentic suite**. Not part of the $7.5M ARR in K32 as recorded [CONFIRM: was the pilot paid, and did it convert to a contract?].
+- **Role (user, 2026-12-13):** owned it **end to end**: problem discovery, workflow understanding, initial workflow redesign and prototyping. Engineering built and deployed it.
 - **Situation:** at the client (Michelin, private), **80 financial analysts across 10 teams** consolidated costs every month and spent **about 3,200 analyst hours a month**. Each team found its own datasets and computed metrics in Excel, SQL and ETL pipelines, then exchanged reports by email. The result was inconsistent numbers, reconciliation overhead and slower leadership decisions.
 - **Task:** automate recurring financial workflows and speed up ad hoc analysis without losing data accuracy or reliability.
 - **Actions (the user's four):**
@@ -628,9 +630,11 @@ Source: stated by user in chat, 2026-12-13. Recorded in substance, not yet used 
   4. **Prioritized production reliability.** An automated evaluation framework measures correctness, consistency, latency and report quality. Execution tracing finds failure patterns and guides improvements.
 - **Organizing principle: trust.** The agent never writes its own SQL; it picks from metrics that are already defined and checked. It resolves business terms like "North America FCs" into an exact list through a graph of the cost hierarchy. Every release has to pass accuracy and consistency tests before rollout.
 - **Results (as stated; see open items before use):**
-  - Available in **7 applications, including Slack** [CONFIRM: what the 7 are].
-  - **Recurring reporting reduced by 50%** [CONFIRM: 50% of what: hours, or the number of reports?].
-  - **20,000 analyst hours saved in the first 3 months** [CONFIRM: this conflicts with the baseline. 3,200 hrs/month × 3 months = 9,600 hours, so 20,000 hours saved in 3 months is more than the total baseline effort].
+  - **70 weekly active analysts** (of the 80 in scope).
+  - **70% of investigations completed without material analyst correction** (the North Star).
+  - **Recurring reports reduced by 50%** (the number of reports, confirmed 2026-12-13).
+  - Available in **7 applications** that analysts use it from, **including Slack** (confirmed 2026-12-13).
+  - **20,000 analyst hours saved in the first 3 months** (the user's original notes) [CONFIRM: 3,200 hrs/month × 3 months = 9,600 hours of baseline effort, so 20,000 hours saved in 3 months is more than the whole baseline. Don't use until resolved].
 - **Example questions it answers:** "What was inbound cost per unit in the US last month?"; "What drove the fixed cost variance for North America fulfillment centers in April? Identify the biggest drivers."; "Which fulfillment center had the highest utilization, and what was its utilization?"
 - **Core product decision:** give the AI room to decide *what* to investigate, and use governed systems to control *how* data is retrieved, defined and calculated.
 
@@ -638,7 +642,7 @@ Source: stated by user in chat, 2026-12-13. Recorded in substance, not yet used 
 - **Why AI:** financial investigations take several steps, and each next step depends on what the last one found. Traditional automation handled predefined reports. Open-ended investigations needed dynamic planning, tool selection and reasoning. The agent gave that flexibility while Keystone kept control of financial definitions, data access and calculations.
 - **Single agent vs. multi-agent:** choosing the right financial method needs deeper reasoning; many execution steps are mechanical. Splitting them let the system spend reasoning where it mattered, simplify prompts and restrict action permissions to the executor. **Trade-off:** more orchestration and handoff complexity.
 - **Retrieval strategy matched to correctness needs:** semantic (vector) search for documentation; hybrid keyword + semantic search to find financial data assets among thousands; graph traversal (Neptune) for exact hierarchies. Missing even one cost center can invalidate an otherwise correct calculation.
-- **Semantic layer (Cube.js, backed by Athena):** financial correctness depends on consistent definitions, joins and aggregation rules. The agent selects approved measures, dimensions and filters (through the `rei_cube` query tool), and the semantic layer generates the SQL. This cuts the risk of wrong joins, aggregations and double-counting. **Trade-off:** more upfront data modeling, and less flexibility for questions the model doesn't cover.
+- **Semantic layer (Cube.js, backed by Athena):** financial correctness depends on consistent definitions, joins and aggregation rules. The agent selects approved measures, dimensions and filters (through a cube query tool), and the semantic layer generates the SQL. This cuts the risk of wrong joins, aggregations and double-counting. **Trade-off:** more upfront data modeling, and less flexibility for questions the model doesn't cover.
 - **Expertise registry:** financial expertise lives outside the core agent in a governed skills registry. Finance experts publish approved procedures, including warnings such as "this metric is a rate, not a total," and the planner loads the relevant one. Domain experts maintain workflows independently, prompts stay small, and new finance domains are easier to add.
 - **Where AI reasoning was kept:** interpreting business intent, deciding investigation steps, choosing metrics, interpreting calculated results and writing business insights.
 
@@ -678,8 +682,8 @@ Optimizations were judged against end-to-end task success, latency and **cost pe
 - **Orchestration:** a scheduler starts a run; a planner sizes the work and puts it on a queue; ten workers process the queue in parallel, each grading its own answer; the last worker to finish triggers a single aggregator, which builds the report and posts it to Slack. Single-run evaluators run right away on the worker; multi-run evaluators (pass@k) wait until every response exists and run at the end, in the aggregator.
 
 #### K35 metrics framework
-- **North Star:** percentage of eligible financial investigations completed without material analyst correction. [NEEDS DETAIL: value]
-- **Business outcomes:** time saved per investigation; weekly active analysts; percentage of eligible investigations automated; analyst acceptance rate; cost per completed investigation. [NEEDS DETAIL: values, if any]
+- **North Star:** percentage of eligible financial investigations completed without material analyst correction: **70%** (user, 2026-12-13).
+- **Business outcomes:** weekly active analysts: **70** (user, 2026-12-13); time saved per investigation; percentage of eligible investigations automated; analyst acceptance rate; cost per completed investigation [no values on record for these four].
 - **Operational:** p95 latency; tool failure rate; task completion rate; token consumption; cost per successful task; trace completeness.
 
 #### K35 engineering challenges (each usable as a standalone story)
@@ -692,16 +696,13 @@ Optimizations were judged against end-to-end task success, latency and **cost pe
 - **Related entries:** K4 (forecasting-agent evaluation; separate product), K6 / K18 (semantic layer for the forecasting platform; separate), K14 (model routing; separate), HAT-AI (separate assistant).
 - **Tags:** AI agents, multi-agent architecture, planner/executor, semantic layer, retrieval strategy, graph, evals, pass@k, LLM-as-judge, observability, agent unit economics, hallucination control, finance, FinOps
 
-#### K35 open items (asked 2026-12-13)
-1. Is "FinOps Analyst" the same product as the resume's REI-Agent? Which name should external materials use?
-2. Client: K32 says Michelin bought **forecasting only**. Was this a separate engagement, a pilot, or inside the $1.5M contract? Does it change the $7.5M ARR?
-3. 20,000 hours saved in 3 months vs. a 3,200 hrs/month baseline (9,600 hours in 3 months). Which number is right, or over what period?
-4. "Reduced recurring reporting by 50%": hours or the number of reports?
-5. "7 applications, including Slack": integrations, entry points, or finance workflows?
-6. The example questions say "fulfillment centers," which is Amazon vocabulary. Were these questions from this client, or illustrations?
-7. Her role and team: what she personally owned (PRD, architecture calls, evals design), engineering team size, and dates.
-8. The agent model that ran in production (the notes say Claude Opus 5); the agent framework (LangGraph + MCP per Source Decision 18?).
-9. Any values for the North Star or business metrics (acceptance rate, weekly active analysts)?
+#### K35 open items (updated 2026-12-13)
+Resolved 2026-12-13: name (FinOps Agent), separate pilot engagement, reports −50% (count), 7 applications (entry points incl. Slack), end-to-end ownership, 70 weekly active analysts, 70% North Star.
+1. **Hours saved:** the original notes say "Saved 20,000 analyst hours in first 3 months," which is more than the 9,600-hour baseline for 3 months. Correct figure and period?
+2. **Pilot terms:** paid or free? Did it convert to a contract, or reach a second client (the test of "generic capability")?
+3. **Example questions** say "fulfillment centers" (Amazon vocabulary). From this client, or illustrations?
+4. **Models and framework:** which model the agent ran on in production before Mar 2026 (notes say Claude Opus 5), and whether it was built on LangGraph + MCP like the other Keystone agents (Source Decision 18).
+5. **Dates and team:** pilot start and end; engineering team size.
 
 ### A1: PBI 2.0: Segment-Specific Credit Growth Strategy (Amazon)
 - **Situation:** Owned a multi-year credit growth strategy. SMBs drove ~60% of GMS but only 4% were approved for credit; ~100K SMBs abandoned Amazon yearly, partly for lack of credit. Only ~7–10% of approved enterprise customers were active users (7-page onboarding, generic email marketing). Competitors (Staples, Grainger) were partnering with fintechs.
@@ -1113,7 +1114,7 @@ My approach is to use AI to accelerate exploration, validate important conclusio
 - **Be ready for:** "by months" (how you measured it; related facts: first data platform version in 6 weeks, client data discovery from 2 weeks per client, about 2 weeks per model of wrangling saved); one concrete SAP example (a table or field you worked out and what you checked it against); why the discovery agent missed roles (it couldn't tell whether its search was complete). Keep "standard data contract with client-specific mappings" consistent with C4 (native client fields, no single schema).
 - **Overlap rule:** the Codex prototype of the Forecast Agent belongs to C8; keep it out of C7.
 - **Cut list (to about 180 words):** (1) "which accelerated my platform work by months"; (2) "with rules for exception detection and AI for investigation and recommendations"; (3) "It drafts, but I make the final decisions, and it never invents experience."
-- **Left out on purpose:** HAT-AI and REI-Agent (kept in the library as recorded; no detail yet), and a memory layer (an idea, not built).
+- **Left out on purpose:** HAT-AI and FinOps Agent (kept in the library as recorded; FinOps Agent now has full detail in K35), and a memory layer (an idea, not built).
 
 **C8 "How do you use AI?" — user's final version (stated 2026-12-07; supersedes the 2026-11-13 version above for external use):**
 "I use AI across three core PM workflows: accelerating discovery, rapid prototyping, and automating operational work. My principle is to use AI to accelerate exploration but validate important conclusions before making decisions.

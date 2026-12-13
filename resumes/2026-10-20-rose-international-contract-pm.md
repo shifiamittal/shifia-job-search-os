@@ -112,7 +112,7 @@ MBA, Marketing & Operations, IIT Roorkee | B.E., Chemical Engineering, Thapar Un
 ## Revisions Made
 - **Recruiter review:** Kept reverse-chronological order. Keystone was rewritten to lead with its recommendation system, safety, and user research instead of "enterprise agentic platform."
 - **User update (2026-10-20):** Keystone shown as "Present." Named Amazon Business on the financing bullets and summary; consumer-launch requirement rescored from partial to strong.
-- **Recruiter review:** Dropped enterprise-only Keystone bullets (data platform, HAT-AI, REI-Agent) and the Amazon direct-report line. They're strong, but they pull toward enterprise or manager signals this JD doesn't ask for.
+- **Recruiter review:** Dropped enterprise-only Keystone bullets (data platform, HAT-AI, FinOps Agent) and the Amazon direct-report line. They're strong, but they pull toward enterprise or manager signals this JD doesn't ask for.
 - **ATS review:** Mirrored JD wording: "engineers, data scientists, and researchers," "strategic program planning," "executive reporting," "recommendation systems," "machine learning."
 - **ATS review:** Did not add "ranking" as a keyword; you haven't owned search or feed ranking.
 - **User update (2026-10-20):** Added a fraud-prevention bullet from the PBI 2.0 doc (Shifia owned fraud decisions for PBI; the fraud team owned the model). Renamed the skills line to "Trust, integrity & risk." Executive-reporting clause confirmed. Kept 50K+ customers (the doc's 250K figure is outdated).

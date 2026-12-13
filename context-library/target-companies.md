@@ -106,7 +106,7 @@ Intel = profile exists in `insider-data/company-intel/`.
 - **Recent news:** —
 - **Connections:** none yet
 - **Hiring status:** unknown
-- **Notes:** Finance-agent angle (REI-Agent, Amazon Finance). Intel: yes.
+- **Notes:** Finance-agent angle (FinOps Agent, Amazon Finance). Intel: yes.
 
 ## Rank 15: SAP
 - **Product focus:** Joule agents, Business AI, Integrated Business Planning (supply chain)

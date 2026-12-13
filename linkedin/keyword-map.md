@@ -21,7 +21,7 @@ The four roles (JD detail read through search results; the network blocks the jo
 | Observability, reliability, guardrails | Qualtrics | Production traces, risk-tiered autonomy, audit logs, canary rollouts | Keystone |
 | KPIs for adoption and AI quality | Qualtrics | Adoption 50%→70%, action acceptance 30%→80% | Keystone |
 | Enterprise customers and internal builders | Qualtrics | Fortune 500 clients; 30+ scientists on MDLC | Keystone; MLOps |
-| AI-redesigned workflows for non-engineering functions (Finance) | Intuit | HAT-AI and REI-Agent for finance | Keystone |
+| AI-redesigned workflows for non-engineering functions (Finance) | Intuit | HAT-AI and FinOps Agent for finance | Keystone |
 | Agentic workflows, enterprise workflow platforms, production AI/ML systems | Intuit | Deep Enterprise; 100+ production models | Keystone; MLOps; About |
 | Driving change in other people's orgs | Intuit | Privacy default across Amazon Payments (~20 teams); MDLC adopted by 5 teams outside Lending | MLOps |
 | Influencing VP-level stakeholders | Intuit | VP FBA approval; monthly VP-level reviews | Supply Chain; Financial Services |

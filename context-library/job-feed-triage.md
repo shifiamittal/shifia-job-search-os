@@ -23,7 +23,7 @@ Read but not shortlisted (est. fit under 55): Ellipsis Health FDPM (healthcare v
 ## Detail — top 3
 
 **1. Hyperproof — Principal Platform Product Manager** · est. fit 82 · https://www.linkedin.com/jobs/view/4481730382/
-- **Matches:** "eval-driven development benchmarks… grounding… auditability" → AI evaluation framework (groundedness, tool compliance, action safety), K4, K19. "Agentic workflows automating complex enterprise tasks" → forecasting agent (4 hrs/day → 4 hrs/week), REI-Agent with auditable calculations. "Trust and grounding frameworks" → K6 data catalog + semantic layer (acceptance 50% → 80%).
+- **Matches:** "eval-driven development benchmarks… grounding… auditability" → AI evaluation framework (groundedness, tool compliance, action safety), K4, K19. "Agentic workflows automating complex enterprise tasks" → forecasting agent (4 hrs/day → 4 hrs/week), FinOps Agent with auditable calculations. "Trust and grounding frameworks" → K6 data catalog + semantic layer (acceptance 50% → 80%).
 - **Gaps:** GRC/compliance domain (none in library; closest is Amazon privacy/model governance, A10, MLOps compliance monitoring). Series B, so TC vs. $380–400K floor is a real risk; ask for the full package at the screen.
 - **Referral path:** none yet.
 

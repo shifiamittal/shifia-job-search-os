@@ -33,7 +33,7 @@ No change.
 | Forecast adoption 50% → 70% | Overrides 50% → 20% (adoption figure kept in About) |
 | (new) | Rebuilt retrieval pipeline: precision 58% → 81% |
 | (new) | API catalog: 5 client dashboards onboarded; platform-team support 50% → 10% |
-| HAT-AI and REI-Agent paragraph | Removed for space |
+| HAT-AI and FinOps Agent paragraph | Removed for space |
 | Skills: AI Strategy | Pricing Strategy |
 
 ## Financial Services

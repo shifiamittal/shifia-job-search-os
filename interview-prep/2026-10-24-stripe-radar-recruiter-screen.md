@@ -171,7 +171,7 @@ Stripe doesn't publish its PM rubric; this comes from career-ladder guides, sala
 3. ~~Writing: one document → one decision~~ **Closed** (the BFS PRFAQ).
 4. **SPORT partner integrations (optional detail).** How did the 3 partner teams come to integrate: did you pitch them, negotiate it into their roadmaps, or did leadership mandate it?
 5. **Keystone agent guardrail (affects Q7 and the old investigation answer).** After the warehouse-move incident, did "escalate when data is missing" become a rule for every client and agent, or a fix for that one retailer? Your library records only the fix; an earlier draft said "every client," which isn't on record.
-6. **Evaluation framework reuse (optional upgrade for Q6).** Was the agent evaluation framework reused for HAT-AI, REI-Agent or other teams' agents?
+6. **Evaluation framework reuse (optional upgrade for Q6).** Was the agent evaluation framework reused for HAT-AI, FinOps Agent or other teams' agents?
 7. **Privacy policy pushback (optional).** What did the VPs or Directors push back on, and what did you change?
 
 ### Before you speak: the 2024 feedback

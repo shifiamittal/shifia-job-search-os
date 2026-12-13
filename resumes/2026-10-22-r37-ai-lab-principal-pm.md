@@ -285,4 +285,4 @@ Fixed in v8: summary trimmed from 269 to 251 characters (about 2 lines; check in
 
 **v3:** added regulated-credit and privacy/security controls (access controls, encryption, anonymization).
 **v2:** rebuilt against your 24 requirements; added business model, discovery, and influence bullets.
-**v1:** first version from the experience library. HAT-AI, REI-Agent, MOQ, and Amazon Pricing dropped for space; no client names.
+**v1:** first version from the experience library. HAT-AI, FinOps Agent, MOQ, and Amazon Pricing dropped for space; no client names.

@@ -19,7 +19,7 @@ Keystone.ai builds Deep Enterprise, an enterprise AI platform that runs agentic 
 • Drove adoption with planner interviews and 3 months of hands-on support; forecast adoption rose from 50% to 70%.
 • Led context engineering with a semantic layer, data catalog and AI-generated metadata; model routing cut agent cost ~30%.
 • Built a multi-tenant data platform (ingestion, validation, lineage, model-ready APIs) that cut deployment from 3 months to 3 weeks; a managed deployment model passed enterprise security review.
-• Redesigned finance workflows with AI: HAT-AI (30 PMs, 15 finance products, 120 hours saved a week) and REI-Agent for governed, auditable financial analysis.
+• Redesigned finance workflows with AI: HAT-AI (30 PMs, 15 finance products, 120 hours saved a week) and FinOps Agent for governed, auditable financial analysis.
 
 Skills (top 3 first): Agentic AI · AI Platforms · AI Evaluation · AI Agents · Generative AI · Large Language Models (LLM) · Retrieval-Augmented Generation (RAG) · Workflow Automation · AI Strategy · Go-to-Market Strategy
 

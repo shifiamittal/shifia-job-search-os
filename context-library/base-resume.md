@@ -51,7 +51,7 @@ Principal product manager with 11+ years shipping AI/ML products at scale, inclu
 - Designed the Deep Enterprise product strategy around hierarchical forecasting as the MVP, replacing a univariate incumbent tool and **improving WAPE by up to 26%**. [NOTE: 26% is the item level; the range by level is 21-26%] <!-- STRATEGY,AI | K22 -->
 - Launched Deep Enterprise platform enhancements, including SHAP explainability and quarterly and on-demand retraining, **improving forecast adoption from 50% to 70%**. [NOTE: library credits explainability with 50% to 60% and the agent with 60% to 70%] <!-- AI,CUSTOMER | K9, K10 -->
 - Launched and scaled HAT-AI, an AI assistant that automates roadmap reporting, leadership newsletters and knowledge discovery; served 30 partners and **saved 120 hours a week**. <!-- AI,EXECUTION | Work History; verified 2026-11-23 -->
-- Led REI-Agent, a multi-agent analysis assistant that lets users investigate cost drivers in natural language, with automated data retrieval, variance analysis, governed enterprise metrics and auditable calculations. <!-- AI,TECHNICAL | Work History -->
+- Led FinOps Agent, a multi-agent analysis assistant that lets users investigate cost drivers in natural language, with automated data retrieval, variance analysis, governed enterprise metrics and auditable calculations. <!-- AI,TECHNICAL | Work History -->
 - Mentored 3 dotted-line PMs, coaching one through a plan to weigh client requests against platform priorities so engineering met product goals with no delays. Also mentored 4-5 junior PMs and interns and ran 50+ hiring interviews across Keystone and Amazon. <!-- LEADERSHIP | K20 -->
 
 **Added 2026-12-06 (Atlassian resume; facts stated by user, see experience-library K31/K22/K10 additions)**
