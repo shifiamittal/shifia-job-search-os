@@ -1,6 +1,6 @@
 # Vanilla: Recruiter Screen Prep (Senior/Lead PM, VAI)
 
-Prepared: 2026-12-13, **v1 (Claude draft)**. Every answer still needs your wording, per the interview-answer style guide.
+Prepared: 2026-12-13, **v2** (adds a document extraction primer and an abstraction question for Candice) · was **v1** (Claude draft). Every answer still needs your wording, per the interview-answer style guide.
 Call: 20-min intro with **Candice** (recruiter). Date: [CONFIRM once booked]
 JD: `interview-prep/2026-12-13-vanilla-senior-pm-jd.md` (posted 2026-12-11, $170–180K base + bonus + equity, remote, WA eligible)
 Sources: experience-library.md, career-plan.md, qa-master.md, interview-history.md, interview-answer-style-guide.md, Vanilla's careers page, product page and Sep 10, 2026 announcement (fetched 2026-12-13). Vanilla has no file in `insider-data/company-intel/`, so everything about the company comes from its own marketing pages. [VERIFY on the call]
@@ -135,8 +135,67 @@ Planner time went from four hours a day to four hours a week, 70% of recommendat
 1. "Who does this role report to, and how many PMs are on the team?"
 2. "Did the agents from the September announcement reach general availability? How are advisors using them so far?"
 3. "What has to be true in 12 months for this hire to have been the right call?"
-4. "What's the interview loop and timeline?"
-5. Close with: "Is there anything about my background you'd like me to clarify?"
+4. "How much of abstraction is automatic today, and how much goes through your in-house team?" That ratio is likely the metric this role is measured on.
+5. "What's the interview loop and timeline?"
+6. Close with: "Is there anything about my background you'd like me to clarify?"
+
+---
+
+## Document extraction primer
+Background for W3 and for answers 4 and 5. A recruiter won't go deep on this; the hiring manager might.
+
+### What it is
+A document extraction product reads unstructured documents (PDFs, scans, contracts) and turns them into structured data a system can use. Vanilla calls this **"abstraction."** An advisor uploads a client's 60-page trust, and VAI fills in who the trustees and beneficiaries are, what goes to whom, under what conditions, and which tax provisions apply. That structured record feeds the family tree, the estate flowchart, the tax projections and the Health Check.
+
+### How it works (typical pipeline)
+This is the standard design for this kind of product. Vanilla hasn't published its own architecture beyond "deterministic calculations on top of an extraction engine."
+1. **Ingest:** upload the PDF or scan and run OCR. Old wills are often bad scans with handwritten amendments.
+2. **Classify:** identify the document type (revocable trust, will, pour-over will, power of attorney, ILIT, amendment). Each type has different fields.
+3. **Split into sections:** find the articles and clauses (e.g., Article IV: Distribution on Death).
+4. **Extract:** fill a schema of fields (grantor, trustees, successor trustees, beneficiaries and shares, conditions such as "at age 30," governing state, date signed). Usually an LLM with a schema, sometimes alongside rules or a fine-tuned model.
+5. **Normalize and link:** resolve that "my daughter," "Jane," and "Jane M. Smith" are one person, and connect people across documents.
+6. **Reconcile:** catch conflicts, such as a 2019 amendment overriding a 2015 trust, or a will naming a different executor than the trust. Vanilla's agents "catch discrepancies," which is this step.
+7. **Score confidence:** attach a confidence score to each field and the source text it came from (page and clause).
+8. **Human review:** low-confidence or high-risk fields go to a person: the advisor, or Vanilla's in-house Abstraction Services team.
+9. **Use downstream:** approved data drives the deterministic calculations and the visuals.
+
+### The product problems a PM owns
+- **Which errors matter.** A wrong document date is minor. A wrong beneficiary or a missed "per stirpes" clause means a wrong plan, possibly shown to a client. Confidence thresholds have to vary by field.
+- **Handling uncertainty.** For each field, decide: fill automatically, fill and flag, ask the advisor, or send to a human expert. The JD names this: "how the system handles uncertainty."
+- **Showing evidence.** Advisors need to click a field and see the exact clause it came from. Without that, they re-read the whole document and the time saving disappears.
+- **The long tail.** Thousands of attorney templates, 50 states with different laws, unusual old documents. Results that look good on common documents fail on unusual ones.
+- **Throughput against cost.** Human abstraction is accurate but slow and expensive. The goal is usually to move more documents from human review to automatic without accuracy falling.
+- **Privacy.** Estate documents are full of personal and financial data. Vanilla de-identifies data before it reaches the LLM, so that's a hard design constraint.
+
+### Metrics
+- **Field-level precision and recall**, weighted by how critical the field is, not one overall accuracy number
+- **Straight-through rate:** share of documents or fields needing no human edit
+- **Correction rate:** how often advisors change a field, and which fields
+- **Time to a finished plan:** upload to an approved estate summary, which is what the advisor actually feels
+- **Calibration:** does 90% confidence mean right about 90% of the time?
+- **Cost per document:** model cost plus human review time
+- **Evals:** an expert-labeled document set, re-run every time the prompt or model changes
+
+### How your experience maps
+| Extraction problem | What you've done |
+|---|---|
+| Confidence tiers and routing | **K7:** AI-generated field descriptions above 0.85 auto-published, 0.70–0.84 went to human review, below 0.70 were blocked; thresholds recalibrated from edit rates (approval 50% → 80%). Almost the same design. |
+| Labeled eval sets and a launch bar | **K4:** reference cases with an expert baseline, LLM-as-judge for grounding, expert rubric scoring |
+| Evidence and grounding | **K6/K8:** grounding, citations, retrieval precision 0.58 → 0.81 |
+| Catching failures after launch | **K5:** confident answers on a case the agent lacked data for; added an "act only with sufficient information" guardrail |
+| Sensitive data | **K6:** PII and sensitivity tiers in the data catalog |
+| Expert users who must trust the output | Demand planners at Keystone, credit decisions at Amazon |
+
+**What you haven't done:** extraction from long, unstructured legal documents (OCR, document classification, clause-level extraction, reconciling multiple documents).
+**How to say it:** "I haven't built extraction on legal documents, but I've built the parts around it that decide whether it's trusted: confidence tiers, evals, evidence and human review."
+
+### Terms to know before the hiring-manager round
+- **Per stirpes:** if a beneficiary dies first, their share passes down to their children.
+- **Successor trustee:** the person who takes over managing the trust when the first trustee dies or can't serve.
+- **Pour-over will:** a will that moves any assets left outside the trust into the trust at death.
+- **GRAT annuity term:** the number of years the grantor receives annuity payments back from the trust. The grantor must outlive the term for the strategy to work.
+- **Crummey powers:** a beneficiary's temporary right to withdraw gifts made to a trust. This lets the gifts qualify for the annual gift-tax exclusion, which is common in ILITs.
+[VERIFY these with a reliable source before using them in an interview.]
 
 ---
 
@@ -173,7 +232,7 @@ Uses the career plan's addressing-weaknesses approach: name the concern the inte
 
 ### W3: No document-extraction or legal-document product
 **Their worry:** VAI's core is reading wills and trusts. Your RAG and grounding work was on operational data and incident history.
-**How to address:** say plainly that the documents differ, then point to the same pattern. K7 is the bridge: confidence tiers that auto-publish, send to review, or block; thresholds recalibrated from edit rates; approval 50% → 80%. K6 adds PII and sensitivity tiers, which echoes Vanilla's de-identification. Don't say you've built document extraction.
+**How to address:** say plainly that the documents differ, then point to the same pattern. K7 is the bridge: confidence tiers that auto-publish, send to review, or block; thresholds recalibrated from edit rates; approval 50% → 80%. K6 adds PII and sensitivity tiers, which echoes Vanilla's de-identification. Don't say you've built document extraction. Full mapping and the line to use: see "Document extraction primer" above.
 
 ### W4: GenAI depth is ~2 years (career plan Weakness 3)
 **For Vanilla this is mostly a strength.** The JD's AI bar (prompting, evals, testing, RAG at a working level) is below what you've shipped. Lead with production evals and monitoring, where many GenAI PMs are weakest.
