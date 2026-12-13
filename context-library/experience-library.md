@@ -1,6 +1,6 @@
 # Experience Library
 
-Last updated: 2026-12-06 (added client change-management and team-structure details to K31; see "stated by user 2026-12-06")
+Last updated: 2026-12-13 (added K35: REI-Agent / "FinOps Analyst" full story, architecture, evals and open items; stated by user 2026-12-13)
 Sources: LinkedIn profile PDF export (Profile (5).pdf), LinkedIn profile page text, and `Resume variants/Shifia_Mittal_Resume.docx`.
 
 This is the single source of truth. Every skill draws from this file. Anything marked **[CONFIRM]** has a conflict or gap between sources. Resolve it before using it in an application.
@@ -76,7 +76,7 @@ Resume bullets:
 - **Enterprise Data Platform:** Built the enterprise data platform across ingestion, transformation, validation, lineage, APIs, and model-ready contracts; reduced deployment from 3 months to 3 weeks, cut client data discovery to 2 weeks, and saved ~2 weeks/model in data wrangling.
 - **Forecasting Agent:** Launched a multi-agent enterprise forecasting system combining exception detection, tool-based root-cause diagnosis, grounded recommendations, and human approval; reduced planner effort from 4 hrs/day to 4 hrs/week.
 - **HAT-AI:** Launched and scaled an AI assistant automating roadmap reporting, leadership newsletters, and knowledge discovery across 15 finance products; served 30 PMs and saved 120 hours/week.
-- **REI-Agent:** Led a multi-agent financial analysis assistant enabling natural-language investigation of cost drivers through automated data retrieval, variance analysis, governed enterprise metrics, and auditable calculations.
+- **REI-Agent:** Led a multi-agent financial analysis assistant enabling natural-language investigation of cost drivers through automated data retrieval, variance analysis, governed enterprise metrics, and auditable calculations. (Full story, architecture and evals: K35. Results not yet on the resume; see K35 open items.)
 - **AI Evaluation & Governance:** Established evaluation frameworks covering task correctness, groundedness, retrieval quality, tool compliance, action safety, and regression testing; combined automated checks and human review to support trusted AI rollouts.
 
 Additional facts from the story doc (usable, but check against the Metric Conflicts table in the Story Bank):
@@ -156,7 +156,7 @@ Jul 2012 – Dec 2012 · Gurugram, India
 - Multi-agent forecasting system (Keystone): exception detection, tool-based root-cause diagnosis, RAG-grounded retrain/override recommendations, human approval, risk-tiered autonomy; planner effort 4 hrs/day → 4 hrs/week.
 - Deep Enterprise agentic platform (Keystone): 0→1 strategy; forecast WAPE −21%; deployment 6 → 4 months; 5 enterprises.
 - HAT-AI assistant (Keystone.ai): 15 finance products, 30 PMs, 120 hrs/week saved.
-- REI-Agent (Keystone.ai): multi-agent NL financial analysis with governed metrics and auditable calculations.
+- REI-Agent / "FinOps Analyst" (Keystone.ai, K35): planner/executor agents for financial investigations; governed semantic layer (Cube.js), graph hierarchy resolution, Python sandbox, golden-dataset evals with pass@k; 80 analysts, 10 teams. Results pending confirmation.
 - AI evaluation frameworks: task correctness, groundedness, retrieval quality, tool compliance, action safety, regression testing; automated + human review.
 - Hands-on builder: AI job-search system with 100% recall on 3 benchmark sets; patent-search retrieval experiments (lexical + semantic, citation expansion, reranking).
 
@@ -243,6 +243,7 @@ Entries below are ordered by ID: K = Keystone, A = Amazon, S = personal project.
 | **K32** | Deep Enterprise Pricing, Packaging and Unit Economics (Keystone.ai) |
 | **K33** | SQL and Data Analysis for the Data Platform (Keystone.ai), confirmed 2026-10-24 |
 | **K34** | Client onboarding: demo, proof of concept, land-and-expand pricing (Keystone.ai) |
+| **K35** | REI-Agent ("FinOps Analyst"): multi-agent financial investigation agent (Keystone.ai) |
 | **A1** | PBI 2.0: Segment-Specific Credit Growth Strategy (Amazon) |
 | **A2** | Credit Visibility vs. Risk: Pivot from Customer Feedback (Amazon) |
 | **A3** | SMB Approvals vs. Credit Losses (Amazon) |
@@ -278,8 +279,8 @@ Entries below are ordered by ID: K = Keystone, A = Amazon, S = personal project.
 |---|---|
 | Tell me about a 0→1 / end-to-end product | K1 Deep Enterprise, K22 flagship CPG deployment, K2 Forecasting Agent, A8 MDLC |
 | Proudest accomplishment | K22 flagship CPG deployment, K2, K6 Data Catalog, A11 TRACE, A8 MDLC |
-| AI agent design / architecture | K2, K3, K8, K14 |
-| AI evals / quality | K4, K5, K22 evaluation layer, K27 |
+| AI agent design / architecture | K2, K3, K8, K14, K35 (planner/executor, retrieval, semantic layer) |
+| AI evals / quality | K4, K5, K22 evaluation layer, K27, K35 (golden dataset, tiered evaluators, pass@k) |
 | Hard trade-off | K3, K7, K8, K9, K12, K13, K14, K23, K26, A3, A4, A5 |
 | Conflict / disagree with senior leader | K25 (Keystone leadership on POS), K24 (client), K17 (CEO), K16 (CEO), K12 (leadership + investors), K18 (Head of DS), A9 (Sr. tech manager), A10 conflict angle (DS manager) |
 | Engineering pushback | K13, A9 |
@@ -290,6 +291,9 @@ Entries below are ordered by ID: K = Keystone, A = Amazon, S = personal project.
 | Speed / bias for action | K16, A4 |
 | Short-term vs long-term | K21, K15 |
 | When NOT to use an agent | S1 job-search system |
+| Why AI / where to keep AI out of the math | K35 (governed metrics, no agent-written SQL, sandboxed calculations) |
+| Agent cost / unit economics | K14, K35 |
+| Observability / production reliability | K35 (traces, fail-open vs. fail-closed), K5 |
 | Leadership / managing people | K20 (dotted-line PMs), A13 (direct report promoted L4 → L5), mentoring 4–5 people, 50+ interviews |
 | Org-wide ownership / Principal scope | A10 (privacy as a platform default across Payments), K1, A8 |
 | Fraud / abuse strategy, end to end | A22 (facts: A21) |
@@ -610,6 +614,94 @@ Client is presumably the flagship Fortune 500 CPG client (K22); never name it ex
 
 #### Keystone launches with Marketing (Keystone.ai)
 - Every Keystone launch involved the **marketing VPs**. They were in client outreach early, so they had the relationships and an early read on customer requirements. OK to name Marketing alongside Sales, Finance and the CEO in go-to-market work.
+
+### K35: REI-Agent ("FinOps Analyst"): multi-agent financial investigation agent (Keystone.ai)
+Source: stated by user in chat, 2026-12-13. Recorded in substance, not yet used on a resume. The client is private (Source Decision 12): say "a global manufacturer." Open questions are in "K35 open items" at the end of this entry; resolve them before using any K35 result externally.
+
+- **Naming [CONFIRM]:** the user calls it "FinOps Analyst." The evaluation notes call the system "REI," and the resume already has an **REI-Agent** bullet ("multi-agent financial analysis assistant ... governed enterprise metrics, and auditable calculations"). Recorded here as the same product.
+- **Situation:** at the client (Michelin, private), **80 financial analysts across 10 teams** consolidated costs every month and spent **about 3,200 analyst hours a month**. Each team found its own datasets and computed metrics in Excel, SQL and ETL pipelines, then exchanged reports by email. The result was inconsistent numbers, reconciliation overhead and slower leadership decisions.
+- **Task:** automate recurring financial workflows and speed up ad hoc analysis without losing data accuracy or reliability.
+- **Actions (the user's four):**
+  1. **Separated planning from execution.** A planner agent interprets intent, retrieves the relevant financial procedures and writes an investigation plan. An executor carries it out. This made it possible to restrict permissions and spend expensive reasoning only where it was needed.
+  2. **Separated standardized computation from AI reasoning.** Financial metrics and business relationships are defined in a governed semantic layer. The agent picks measures and dimensions but never defines a financial calculation itself. Graph traversal resolves exact organizational hierarchies, so the right cost centers are included.
+  3. **Made financial expertise reusable.** Expertise is captured as skills that load on demand, so new analytical workflows don't keep growing the core prompt.
+  4. **Prioritized production reliability.** An automated evaluation framework measures correctness, consistency, latency and report quality. Execution tracing finds failure patterns and guides improvements.
+- **Organizing principle: trust.** The agent never writes its own SQL; it picks from metrics that are already defined and checked. It resolves business terms like "North America FCs" into an exact list through a graph of the cost hierarchy. Every release has to pass accuracy and consistency tests before rollout.
+- **Results (as stated; see open items before use):**
+  - Available in **7 applications, including Slack** [CONFIRM: what the 7 are].
+  - **Recurring reporting reduced by 50%** [CONFIRM: 50% of what: hours, or the number of reports?].
+  - **20,000 analyst hours saved in the first 3 months** [CONFIRM: this conflicts with the baseline. 3,200 hrs/month × 3 months = 9,600 hours, so 20,000 hours saved in 3 months is more than the total baseline effort].
+- **Example questions it answers:** "What was inbound cost per unit in the US last month?"; "What drove the fixed cost variance for North America fulfillment centers in April? Identify the biggest drivers."; "Which fulfillment center had the highest utilization, and what was its utilization?"
+- **Core product decision:** give the AI room to decide *what* to investigate, and use governed systems to control *how* data is retrieved, defined and calculated.
+
+#### K35 decisions and trade-offs (interview depth)
+- **Why AI:** financial investigations take several steps, and each next step depends on what the last one found. Traditional automation handled predefined reports. Open-ended investigations needed dynamic planning, tool selection and reasoning. The agent gave that flexibility while Keystone kept control of financial definitions, data access and calculations.
+- **Single agent vs. multi-agent:** choosing the right financial method needs deeper reasoning; many execution steps are mechanical. Splitting them let the system spend reasoning where it mattered, simplify prompts and restrict action permissions to the executor. **Trade-off:** more orchestration and handoff complexity.
+- **Retrieval strategy matched to correctness needs:** semantic (vector) search for documentation; hybrid keyword + semantic search to find financial data assets among thousands; graph traversal (Neptune) for exact hierarchies. Missing even one cost center can invalidate an otherwise correct calculation.
+- **Semantic layer (Cube.js, backed by Athena):** financial correctness depends on consistent definitions, joins and aggregation rules. The agent selects approved measures, dimensions and filters (through the `rei_cube` query tool), and the semantic layer generates the SQL. This cuts the risk of wrong joins, aggregations and double-counting. **Trade-off:** more upfront data modeling, and less flexibility for questions the model doesn't cover.
+- **Expertise registry:** financial expertise lives outside the core agent in a governed skills registry. Finance experts publish approved procedures, including warnings such as "this metric is a rate, not a total," and the planner loads the relevant one. Domain experts maintain workflows independently, prompts stay small, and new finance domains are easier to add.
+- **Where AI reasoning was kept:** interpreting business intent, deciding investigation steps, choosing metrics, interpreting calculated results and writing business insights.
+
+#### K35 architecture
+- **Planner agent:** reads the question, identifies the finance area, finds the right dataset and metrics, and writes a step-by-step plan. Read-only: it has no tools to query data or send anything. Gets a **large reasoning budget**.
+- **Handoff:** the planner's output decides the route. Numbered steps go to the executor. If it can answer directly, or needs to ask the user a question, it stops there. It passes what it found forward so the executor doesn't search again.
+- **Executor agent:** takes the plan and does the work with the full toolset, on a **small reasoning budget**.
+- **Getting numbers safely:** the model never writes SQL. It queries named, governed metrics through the semantic layer. Large query results go to **S3** and only a file reference comes back, so raw data never fills the model's context (lower token cost and latency, no context-window limits). Calculations, variance decomposition and ranking run in a **Python sandbox** for numerical accuracy and reproducibility.
+- **Observability:** OpenTelemetry and Langfuse.
+- **Hallucination controls:** financial values must come from tools; business definitions are governed by the semantic layer; calculations run in a sandbox; agent capabilities are restricted by role; evaluations and tracing catch residual failures.
+- **Failure modes by design:** observability **fails open**, so a telemetry outage doesn't stop users finishing their work. Authorization **fails closed**, because exposing financial data is worse than being unavailable.
+
+#### K35 cost optimization
+| Lever | Effect |
+|---|---|
+| Higher reasoning effort for planning | Better handling of complex analytical decisions |
+| Lower effort for execution | Lower inference cost and latency |
+| Dynamic skill retrieval | Smaller context |
+| Passing planner discoveries to the executor | Fewer redundant searches |
+| S3 references instead of raw data | Lower token consumption |
+| Prompt caching | Lower cost for repeated input |
+| Deterministic evaluation before LLM evaluation | Lower evaluation cost |
+Optimizations were judged against end-to-end task success, latency and **cost per successfully completed investigation**. (Related but separate: K14 model routing on the forecasting agent, ~30% cost reduction. Don't merge the two.)
+
+#### K35 evaluation framework
+- **Golden dataset:** a test suite of real finance questions with known-correct answers. Runs automatically against every new version, scores the results and posts them to Slack. **Versioned**, so a model regression can be told apart from a change in the expected answer.
+- **Why manual checking doesn't scale:** no one can ask 20 questions 5 times each to check accuracy and consistency.
+- **Correctness is a property, not a string match.** The question is "does the output contain the right number, within tolerance?", which takes purpose-built evaluators. They run in tiers, cheap and certain first, expensive and fuzzy last:
+  1. **Literal match:** expected $2.74, response contains $2.74, pass.
+  2. **Numeric tolerance:** within e.g. 2% of the expected number.
+  3. **LLM normalizer:** reads the response, finds the final answer and converts it to the expected unit and format (the agent may say "0.3 cents/unit" when the expected answer is 0.003).
+  4. **LLM-as-judge:** semantic judgment of overall correctness.
+- **Consistency (pass@k):** one right answer may be luck. Each question runs several times: **at least 3 of 5 runs must pass**. A separate grader model judges the outputs.
+- **Latency:** **p95** is reported, not gated, because legitimate multi-tool runs would trigger false alarms.
+- **Email report format check:** pulls the HTML sent to the email tool from Langfuse traces and compares it with a reference template (section presence and order, column count, table width and formatting, no placeholders). Uses LLM-as-judge, because exact section matching failed on semantically equivalent headings.
+- **Models [CONFIRM]:** as stated, the agent under test ran **Claude Opus 5** and the grader ran **Claude 3.5 Sonnet** ("reading a number out of a sentence is easy"), set by `DEFAULT_EVALUATOR_MODEL` in `fact_check.py`. Confirm the agent model that ran during Jun 2024 – Mar 2026 before naming it in an interview.
+- **Orchestration:** a scheduler starts a run; a planner sizes the work and puts it on a queue; ten workers process the queue in parallel, each grading its own answer; the last worker to finish triggers a single aggregator, which builds the report and posts it to Slack. Single-run evaluators run right away on the worker; multi-run evaluators (pass@k) wait until every response exists and run at the end, in the aggregator.
+
+#### K35 metrics framework
+- **North Star:** percentage of eligible financial investigations completed without material analyst correction. [NEEDS DETAIL: value]
+- **Business outcomes:** time saved per investigation; weekly active analysts; percentage of eligible investigations automated; analyst acceptance rate; cost per completed investigation. [NEEDS DETAIL: values, if any]
+- **Operational:** p95 latency; tool failure rate; task completion rate; token consumption; cost per successful task; trace completeness.
+
+#### K35 engineering challenges (each usable as a standalone story)
+- **Evaluation storage:** each run produced detailed responses, scores and judge reasoning across 100 executions, beyond **DynamoDB's 400 KB per-record limit**. Split storage by access pattern: summary metrics in DynamoDB, full results in S3, with the S3 reference stored in DynamoDB. Evaluations scaled while monitoring stayed fast and storage stayed cheap.
+- **Trustworthy evaluation metrics:** each question ran 5 times, but first-attempt accuracy and latency measure something different from consistency and repeated correctness. Separated those metrics, computed results from completed executions only, tracked missing executions through a **dead-letter queue**, and versioned the golden dataset. **Learning:** evaluation quality depends as much on how results are aggregated and interpreted as on how single responses are graded.
+- **Late telemetry:** collecting only the latest interval under-reported usage and cost. Used **overlapping collection windows with deduplication**: more complete without double-counting.
+- **Agent economics:** one request can trigger many reasoning and execution steps, so cost per call isn't enough. Aggregated model-level token consumption and applied internal pricing adjustments to estimate real operating cost and find expensive workflows.
+- **Traces for root cause:** a wrong answer can come from planning, retrieval, tool execution or response generation. OpenTelemetry + Langfuse captured end-to-end traces, with spans for model calls, tool invocations and intermediate steps. Used for (1) root-cause analysis, (2) latency and cost optimization per step and (3) behavioral evaluation of what the agent actually did, such as the email it sent. Trace data also rolled up into product-level reporting on adoption, quality, latency and cost. **PM angle:** connecting individual failures to systematic product improvements and investment decisions.
+
+- **Related entries:** K4 (forecasting-agent evaluation; separate product), K6 / K18 (semantic layer for the forecasting platform; separate), K14 (model routing; separate), HAT-AI (separate assistant).
+- **Tags:** AI agents, multi-agent architecture, planner/executor, semantic layer, retrieval strategy, graph, evals, pass@k, LLM-as-judge, observability, agent unit economics, hallucination control, finance, FinOps
+
+#### K35 open items (asked 2026-12-13)
+1. Is "FinOps Analyst" the same product as the resume's REI-Agent? Which name should external materials use?
+2. Client: K32 says Michelin bought **forecasting only**. Was this a separate engagement, a pilot, or inside the $1.5M contract? Does it change the $7.5M ARR?
+3. 20,000 hours saved in 3 months vs. a 3,200 hrs/month baseline (9,600 hours in 3 months). Which number is right, or over what period?
+4. "Reduced recurring reporting by 50%": hours or the number of reports?
+5. "7 applications, including Slack": integrations, entry points, or finance workflows?
+6. The example questions say "fulfillment centers," which is Amazon vocabulary. Were these questions from this client, or illustrations?
+7. Her role and team: what she personally owned (PRD, architecture calls, evals design), engineering team size, and dates.
+8. The agent model that ran in production (the notes say Claude Opus 5); the agent framework (LangGraph + MCP per Source Decision 18?).
+9. Any values for the North Star or business metrics (acceptance rate, weekly active analysts)?
 
 ### A1: PBI 2.0: Segment-Specific Credit Growth Strategy (Amazon)
 - **Situation:** Owned a multi-year credit growth strategy. SMBs drove ~60% of GMS but only 4% were approved for credit; ~100K SMBs abandoned Amazon yearly, partly for lack of credit. Only ~7–10% of approved enterprise customers were active users (7-page onboarding, generic email marketing). Competitors (Staples, Grainger) were partnering with fintechs.
