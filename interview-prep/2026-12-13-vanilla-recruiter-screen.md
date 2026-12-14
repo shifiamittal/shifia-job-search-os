@@ -1,6 +1,6 @@
 # Vanilla: Recruiter Screen Prep (Senior/Lead PM, VAI)
 
-Prepared: 2026-12-14, **v3**: adds estate-planning basics, what VAI does, the abstraction workflow, the accuracy/uncertainty/trust problems, extraction vs. your retrieval work, positioning, "Why Vanilla," a 60-day plan built on customer-outcome hypotheses, and your edits to TMAY and "What are you looking for," corrected against the experience library. Also switches the end-to-end project to the FinOps Agent (K35). · was **v2** (document extraction primer) · was **v1** (Claude draft).
+Prepared: 2026-12-14, **v4**: your new TMAY, tightened to ~210 words; the planning agent and $100M brought in (both are recorded on side branches, not `main`); FinOps hours saved settled; new sections on uncertainty (AI in general, VAI filling a field, your FinOps Agent), OCR and clause-level reading, and a spoken data catalog and semantic layer story. · was **v3**: adds estate-planning basics, what VAI does, the abstraction workflow, the accuracy/uncertainty/trust problems, extraction vs. your retrieval work, positioning, "Why Vanilla," a 60-day plan built on customer-outcome hypotheses, and your edits to TMAY and "What are you looking for," corrected against the experience library. Also switches the end-to-end project to the FinOps Agent (K35). · was **v2** (document extraction primer) · was **v1** (Claude draft).
 Call: 20-min intro with **Candice** (recruiter). Date: [CONFIRM once booked]
 JD: `interview-prep/2026-12-13-vanilla-senior-pm-jd.md` (posted 2026-12-11, $170–180K base + bonus + equity, remote, WA eligible)
 Sources: experience-library.md (including K35, added 2026-12-13), career-plan.md, qa-master.md, interview-history.md, interview-answer-style-guide.md; Vanilla's careers, product and VAI pages and its Sep 10, 2026 announcement (fetched 2026-12-13/14); WealthManagement.com on the Hazel partnership (Nov 19, 2026). Vanilla has no file in `insider-data/company-intel/`. Everything about Vanilla is from its own marketing pages or press. [VERIFY on the call]
@@ -9,13 +9,15 @@ Sources: experience-library.md (including K35, added 2026-12-13), career-plan.md
 
 ## Confirm before the call
 
-### Claims in your draft answers that aren't in the experience library
-1. **[UNVERIFIED] Jira planning agent:** "planned software delivery in Jira for 20 engineers and coding agents, reducing planning time by 80%." The library records Jira as user-level use only ("not product-building"), and has no planning agent. Your two drafts also disagree (20 engineers vs. 30). If it's real, tell me what it did, for how many people, and how you measured 80%, and I'll add it to the library. Until then it's out of the answers.
-2. **Client names (Hershey's, Corning, Michelin):** Source Decision 12 says never name clients externally. Say "Fortune 500 clients" or "a global manufacturer."
-3. **"$100 million in cost savings" at Keystone:** the canonical Keystone figure is **$25M annualized client savings** and **$7.5M ARR**. The $100M+ is Amazon supply chain (SPORT, TRACE, MOQ).
-4. **"Eight years at Amazon … in highly regulated financial domain":** only 2020–2024 was lending (the ML platform for lending, then Financial Services). 2016–2020 was Pricing and Supply Chain. Say "the last four in its lending business."
-5. **"Amazon's millions of users":** the library says drop "millions." Use 50,000+ businesses (financing) or 20K merchants (MOQ).
-6. **"Agentic planning at GitLab"** in both drafts. They were copied from another prep. Replaced with Vanilla below.
+### Facts checked against the library (updated v4)
+**Where the facts live:** the planning agent and the $100M figure are recorded in `context-library/experience-library.md`, but only on side branches (`claude/adoring-ritchie-6dljbc`, 2026-12-11; `claude/sleepy-hopper-w9motj` and `claude/funny-hopper-2lf9rl`, 2026-12-09). They were never merged into `main`, so `main`'s library doesn't have them. [DECIDE: bring those entries into `main`]
+1. **Planning agent: confirmed, but the number is 70%, not 80%.** The library records "turns PRDs into Jira tickets and recommends handoffs to engineers or coding agents; 20-person engineering team; **ticket prep time cut 70%**; **over 80% of handed-off tickets merged without follow-up**" (stated 2026-12-09). Your TMAY says "planning time by 80%," which mixes the two metrics. Use "cut ticket prep time by 70%."
+2. **$100M cost savings: confirmed** (settled 2026-12-11): "$100M in cost savings delivered for Keystone's Fortune 500 clients." Don't put it in the same sentence as K1's $25M; they're different measures.
+3. **Client names (Hershey's, Corning, Michelin):** you approved naming them **for the CD&R resume and recruiter reply only**. Standing decision 12 (never name clients) still applies everywhere else, including Vanilla. [DECIDE: approve naming them for Vanilla too?] The TMAY below keeps them in brackets.
+4. **FinOps Agent hours saved: use ~4,800, not 20K.** See "FinOps hours saved" in Part 2.
+5. **"Eight years at Amazon … highly regulated financial domain":** only 2020–2024 was lending. Fixed in the TMAY.
+6. **"Amazon's millions of users":** the library says drop "millions." Use 50,000+ businesses.
+7. **"GitLab"** appeared in the v3 drafts. Fixed.
 
 ### Open decisions (defaults in brackets)
 1. **Strategy for the call:** [find out whether a Lead level with a different band exists before spending more time]
@@ -35,8 +37,10 @@ That's also Vanilla's design: deterministic planning calculations, VAI on top, e
 | Claim | Number | Say it as |
 |---|---|---|
 | Keystone ARR | $7.5M | "reached $7.5 million in ARR" |
-| Keystone client savings | $25M annualized | not $100M |
-| Keystone clients | 5 Fortune 500 enterprises | never name them |
+| Keystone client savings (headline) | $100M in cost savings for Fortune 500 clients | settled 2026-12-11; don't pair with K1's $25M |
+| Keystone clients | 5 Fortune 500 enterprises | names only if you approve for Vanilla |
+| Planning agent (Keystone engineering) | 20-person team; ticket prep time −70%; >80% of handed-off tickets merged without follow-up | not "planning time −80%" |
+| FinOps Agent: hours saved | ~4,800 analyst hours in the first 3 months (estimate) | "estimated from the 50% cut in recurring reports"; never 20K |
 | **FinOps Agent (K35):** scope | 80 financial analysts, 10 teams, ~3,200 analyst hours/month | "a global manufacturer" |
 | FinOps Agent: adoption | 70 of 80 analysts active weekly | |
 | FinOps Agent: North Star | 70% of investigations completed without material analyst correction | |
@@ -64,18 +68,26 @@ That's also Vanilla's design: deterministic planning calculations, VAI on top, e
 
 ## The answers
 
-### 1. Tell me about yourself (~185 words, ~80 seconds)
-Your structure (trust and uncertainty first, regulated domains, fit at the end), with the facts corrected. Addressing-weaknesses order: present → selective past → the domain gap handled by naming the shared problem → future.
+### 1. Tell me about yourself (~210 words, ~90 seconds). Your v4 draft, tightened
+Your draft was 245 words; the target is ~200. The structure is right and follows the addressing-weaknesses order exactly: present → past → the gap named head-on → future.
 
-"I'm a product manager with 11+ years building AI and ML products for professionals in finance and supply chain, where answers have to be accurate and people need to trust them before they act.
+"I'm a product manager with 11+ years building ML and AI products for professional users, where outputs have to be accurate and trusted even when the data is uncertain.
 
-Most recently at Keystone.ai, a fast-moving AI startup, I led agentic AI products for Fortune 500 supply chain and finance teams, which reached $7.5 million in ARR. For example, our forecasting agent investigated exceptions and recommended actions for planners to approve. It cut their review time from four hours a day to four hours a week.
+Most recently at Keystone.ai, a fast-paced AI startup, I built agentic products for supply chain and finance teams at Fortune 500 clients [like Hershey's, Corning and Michelin: only if you approve naming them], delivering $100 million in cost savings. I also used AI to change how we worked. I built a planning agent that turned PRDs into Jira tickets for our 20-person engineering team and handed work to engineers or coding agents. It cut ticket prep time by 70%.
 
-Before that, I spent eight years at Amazon, the last four in its lending business, a regulated domain. I launched an ML-based financing product that grew to 50,000 businesses and $71 million in incremental revenue. I led the fraud strategy for Pay by Invoice, and owned the ML platform for 100+ lending models, where I made governance and privacy compliance the default.
+Before that, I spent eight years at Amazon, the last four in its regulated lending business. I launched an ML-based financing product that grew to 50,000 businesses, led the fraud strategy for Amazon Business payments, and built an ML platform that made governance and privacy compliance the default for 100+ lending models.
 
-Across all of it, I've done the same thing: made AI accurate and transparent enough that experts rely on it. That's VAI's challenge with advisors, and it's why this role is a strong fit for me."
+Estate planning would be a new domain for me, but I've ramped quickly into several high-stakes ones: marketplaces, lending, forecasting and corporate finance. The constant is AI that professionals trust: governed calculations underneath, AI reasoning on top, evals for accuracy and consistency, and humans approving consequential decisions. That's how you're building VAI, with every recommendation sourced to the document and the advisor making the call. That's why I'm excited about this role."
 
-**Why this works:** finance and lending carry the "regulated" claim. Supply chain carries "high-stakes," since it isn't regulated, so don't call it that. The close names the fit without a list. The FinOps Agent is saved for the project answer, so the two don't repeat.
+**What changed from your draft, and why:**
+- "FinOps planning" → "finance teams." The FinOps Agent does financial investigation, not planning.
+- "planning time by 80%" → "ticket prep time by 70%." The 80% is a different metric: handed-off tickets merged without follow-up.
+- "eight years … in highly regulated financial domain" → "the last four in its regulated lending business." 2016–2020 was Pricing and Supply Chain.
+- "100+ financial models" → "100+ lending models." The platform was built for Amazon lending (A8).
+- "ramped up to … highly regulated domains like marketplace … forecasting" → "high-stakes ones." Marketplaces and forecasting aren't regulated, and an interviewer could catch that.
+- "I may not have direct estate planning experience. But…" → "Estate planning would be a new domain for me, but…" Same honesty, stated neutrally, per your style guide.
+- "excited" appeared twice; it's now once. The four "I have built…" clauses are merged into your positioning line.
+- **First cut if you run long:** the planning agent sentences. It's an internal-workflow example, and "What are you looking for" covers AI-in-your-workflow with HAT-AI.
 
 ### 2. Why Vanilla? (~120 words, ~50 seconds)
 OS "Why here" framework: mission, then a specific fact about how they build.
@@ -152,7 +164,8 @@ Result: 70 of the 80 analysts used it weekly, 70% of investigations finished wit
 - *"How do you know it's right?"* Tiered evaluators, cheap and certain first: literal match, numeric tolerance, an LLM normalizer for units, then LLM-as-judge. Consistency through pass@k. The golden set is versioned, so a regression can be told apart from a changed answer.
 - *"What about hallucinations?"* Financial values must come from tools, definitions come from the semantic layer, math runs in a sandbox, permissions are by role, and traces catch the rest.
 - *"How did you find failures?"* OpenTelemetry and Langfuse traces show whether a wrong answer came from planning, retrieval, a tool or the write-up.
-- **Don't use externally:** the client's name; the ~4,800 hours-saved estimate (derived, with an open item in the library); model version numbers. "Claude Opus and Sonnet" is enough.
+- *"How much time did it save?"* "About 4,800 analyst hours in the first three months, estimated from the 50% cut in recurring reports." Say "estimated." Never 20K (see Part 2).
+- **Don't use externally:** the client's name (unless you approve it for Vanilla) or model version numbers. "Claude Opus and Sonnet" is enough.
 **Backup project:** the forecasting agent (K2, K3, K4). The v2 script is in the git history (`git show f135964:interview-prep/2026-12-13-vanilla-recruiter-screen.md`).
 
 ### Comp and level (expect it in a 20-min screen)
@@ -247,6 +260,76 @@ Vanilla also models gifting, business sales, liquidity events and relocation.
 | **Trust** | Even right answers aren't used if advisors can't check them | The advisor is a fiduciary and accountable for what the client sees; a polished summary that's wrong once hurts trust for months; the system must not give legal advice; consistency (same document, same answer every time); privacy of client identities; the in-house team as the safety net, but at a cost |
 **The product job:** decide, field by field, when VAI fills in, when it flags, when it asks the advisor, and when a human expert checks it. Then prove with evals and correction data that those choices work.
 
+## Uncertainty: in AI generally, in this role, and in your FinOps Agent
+
+### Uncertainty in AI, in plain words
+An AI system is uncertain when it can't be sure its output is right. The dangerous part is that **a language model sounds equally confident whether it's right or wrong.** So the product has to find the uncertainty, decide what to do about it, and show it to the user. The model won't do that on its own.
+
+**Six kinds of uncertainty:**
+| Kind | What it means | Estate example | Finance example (your FinOps Agent) |
+|---|---|---|---|
+| **Input** | The source itself is unclear | Bad scan, missing page, handwritten change | Late or incomplete data feeds |
+| **Interpretation** | Words can mean more than one thing | "my children" (includes stepchildren? later-born?) | "fixed cost for North America DCs" (which costs? which DCs?) |
+| **Missing knowledge** | The answer isn't in the data at all | Asset values, account titling, whether someone has died | A metric no one has defined yet |
+| **Model error** | Inputs are clear, but the model still gets it wrong | Reads per capita as per stirpes | Wrong join, wrong aggregation, arithmetic slip |
+| **Inconsistency** | Same input, different output on different runs | Same trust, two different successor trustees | Same question, two different numbers |
+| **Staleness** | True when written, not true now | Law changed; a beneficiary divorced | A warehouse moved (your K5 story) |
+
+**The product toolkit** (what a PM designs):
+1. **Reduce it:** use governed data, fixed definitions and deterministic calculations wherever the answer doesn't need judgment. Only leave real judgment to the AI.
+2. **Detect it:** look for signals of doubt. Runs disagree; retrieval is weak; validation rules fail (beneficiary shares don't add to 100%); documents conflict; the model abstains.
+3. **Decide by confidence × consequence:** fill automatically, fill and flag, ask the user, escalate to an expert, or say "not found." The right choice depends on what an error costs, not just on confidence.
+4. **Show it:** source links, "here's what I'm unsure about" lists, and a clear difference between "not in the documents" and "couldn't tell."
+5. **Measure it:** calibration (is 90% confidence right 90% of the time?), correction rates, and consistency across runs.
+6. **Learn from it:** every correction becomes a new eval case.
+
+**The goal isn't zero uncertainty.** It's a system that knows when it's unsure, says so, and sends the case to the right person, at a cost the business can afford.
+
+### What uncertainty means when VAI fills a field
+Take one field: **successor trustee** of a client's revocable trust. Before VAI can fill it, five questions each carry their own uncertainty:
+1. **Is it there?** The trust may not name one. A blank must mean "not in the documents," not "the model missed it."
+2. **Which document controls?** The 2016 trust names the client's brother, and a 2021 amendment names the daughter. The amendment wins, if VAI found it and read it right.
+3. **Can it be read?** The amendment is a faxed scan with a handwritten initial. OCR may misread the name.
+4. **What does it mean?** "My eldest child" is the text. Turning it into a name requires the family data.
+5. **Is it still true?** The daughter may have died or declined. That isn't in any document; only the advisor knows.
+Then the model itself: if VAI reads the same documents three times, does it give the same name three times?
+
+**What VAI should do with each case:**
+| Situation | Action |
+|---|---|
+| High-stakes field, confident, consistent across runs, clear source | Fill it, with a link to the clause |
+| High-stakes field, low confidence or documents conflict | Don't guess. Show both candidates with sources and ask the advisor, or route to the in-house team |
+| Low-stakes field (e.g., document date), low confidence | Fill and flag |
+| Not in any document | Mark "not found in documents," distinct from "unsure" |
+| Needs facts outside the documents ("eldest child," still alive?) | Ask the advisor a specific question |
+
+**The trade-off you'd own:** thresholds too strict and everything goes to the in-house team, which is slow and expensive and defeats the AI. Too loose and errors reach the client's plan, which destroys advisor trust. The PM sets thresholds **per field, by consequence,** using correction data, and revisits them as the model improves. That's the same call you made in K7 (auto-publish above 0.85, review 0.70–0.84, block below 0.70, recalibrated from edit rates).
+
+### How you handled uncertainty in the FinOps Agent (K35)
+Your FinOps Agent handled uncertainty mostly **by design**: it removed the uncertainty where it could and asked when it couldn't. It didn't show the user confidence scores. Your library doesn't record per-answer confidence shown to analysts, so don't claim it. (K7 is your confidence-threshold story.)
+| Source of uncertainty | How it showed up in FinOps | What you built | VAI parallel |
+|---|---|---|---|
+| Ambiguous question | "What drove fixed cost variance for North America DCs?" | The planner interprets intent and loads the relevant finance procedure. **If it needs to ask the user a question, it stops and asks** | Ask the advisor when the documents don't settle it |
+| Which data | Thousands of data assets | Hybrid keyword + semantic search to find the right assets | Find every relevant document and clause |
+| What a term means | "Fixed cost," "utilization" | **Governed semantic layer:** the agent picks approved metrics and never defines a calculation; skills carry warnings like "this metric is a rate, not a total" | A governed extraction schema and estate-term definitions |
+| Completeness | Missing one cost center invalidates the answer | **Graph traversal** of the cost hierarchy to resolve exact lists | Missing one beneficiary or amendment invalidates the plan |
+| Arithmetic | LLMs make math mistakes | Numbers must come from tools; math runs in a **Python sandbox** | Vanilla's deterministic planning calculations |
+| Run-to-run inconsistency | Same question, different answers | **pass@k:** each question run 5 times, at least 3 must pass | Same documents, same profile |
+| Format ambiguity | "0.3 cents/unit" vs. "0.003" | An LLM normalizer before grading | Dates, percentages and names in many formats |
+| Not knowing where it failed | A wrong answer could come from planning, retrieval, a tool or the write-up | OpenTelemetry + Langfuse traces | Per-field error source: OCR, extraction or reconciliation |
+| Uncertainty in the measurement itself | First-try accuracy mixed with consistency; missing runs | Separated those metrics, tracked missing runs in a dead-letter queue, versioned the golden set | Trustworthy eval numbers |
+| Data access | Wrong person seeing financial data | Authorization **fails closed** | Client privacy and de-identification |
+**Your North Star measured what was left:** 70% of investigations completed *without material analyst correction*. That's uncertainty measured from the user's side.
+
+**A line to use:** "In the FinOps Agent, I removed uncertainty wherever the answer didn't need judgment: governed metrics, exact hierarchies, math in a sandbox. I made the agent ask when the question was ambiguous, and I measured what remained with accuracy and consistency evals. For VAI, I'd add one layer: field-level confidence, routed by consequence, like the confidence tiers I built for AI-generated metadata."
+
+### FinOps hours saved: the settled answer
+- **Use: "about 4,800 analyst hours in the first three months, estimated from the 50% cut in recurring reports."** Recorded in K35 on `main`, approved 2026-12-13. The math: 50% × 3,200 hours/month × 3 months.
+- **Don't use 20K.** The CD&R notes (side branch, 2026-12-09) say "saved 20K analyst hours in 3 months [CONFIRM]." That's impossible: analysts spent only ~9,600 hours on this work in three months (3,200 × 3). K35 replaced it on 2026-12-13.
+- **If the CD&R resume went out with 20K,** be ready to explain the corrected figure if that company asks.
+- **Lead with the North Star anyway** (70% of investigations without correction; 70 of 80 analysts weekly). It's measured, while the hours figure is an estimate.
+- **Also unresolved:** the CD&R notes say the agent ran at **2 clients** (adding Corning); K35 describes one client plus reusable architecture. [CONFIRM before saying "two clients."]
+
 ## The core of this role (re-emphasized from the JD)
 1. **Own VAI's accuracy and uncertainty handling.** This is the center: "how the system handles uncertainty," "an industry where accuracy truly matters," "trust and accuracy problems — where getting it wrong matters."
 2. **Execute with precision under someone else's priorities.** "Partner with product leadership on priorities, then own the execution." Turn vague direction into buildable scopes, with specs that cover "edge cases, failure states, and dependencies." Expect spec and shipping questions more than vision.
@@ -276,6 +359,20 @@ Vanilla also models gifting, business sales, liquidity events and relocation.
 - **Consistency evals:** K35's pass@k (same question 5 times, at least 3 pass) applies directly. The same trust document should give the same profile every run.
 - **Hybrid search:** K35's keyword + semantic search for finding data assets. Legal text needs exact terms ("per stirpes") as well as meaning.
 
+### OCR and clause-level reading, explained
+**OCR (optical character recognition)** turns a picture of text into text a computer can use. Many estate documents arrive as scans, faxes or phone photos: to software, these are images of letters, not letters. OCR reads them.
+- **Why it matters:** OCR errors flow into everything after them. "$100,000" read as "$10,000," "l" as "1," a smudged name, a handwritten initial missed, two columns read as one line, a stamp over a signature.
+- **No OCR needed:** PDFs that already contain text, such as a document exported from Word.
+- **Today:** vision-capable LLMs often read page images directly. They still miss and misread, so confidence per page or word matters.
+- **PM questions:** what share of documents are scans? Which errors does OCR cause most? Do we flag pages we couldn't read?
+
+**Clause-level reading** means understanding a legal document by its structure (articles, sections, clauses), not as loose chunks of text.
+- **Each clause has a job:** appoint a trustee, distribute assets, set a condition, allocate tax.
+- **Clauses depend on each other:** "subject to Section 4.2," "as defined in Article I," "unless," "provided that."
+- **Later documents edit earlier ones:** "Article V is deleted and replaced in its entirety."
+- **Why it differs from your RAG work:** RAG splits text into fixed-size chunks and retrieves the most similar ones. That can cut a clause in half, separate a definition from where it's used, or retrieve the original clause without the amendment that replaced it. Extraction has to follow the structure and the cross-references.
+- **One-line version:** "OCR gets the words right; clause-level reading gets the meaning right."
+
 **What's new for you:** OCR and layout, clause-level reading of long legal documents, and reconciling multiple documents. Say it plainly: "I haven't built extraction on legal documents. I've built the parts around it that decide whether it's trusted."
 
 ## Document extraction primer (from v2)
@@ -289,12 +386,39 @@ Vanilla also models gifting, business sales, liquidity events and relocation.
 
 ## How to position yourself
 **Lead with:** AI for professionals in high-stakes, regulated finance work, built so experts can trust it.
-**Your four proof points, in order of how close they are to VAI:**
+**Your five proof points, in order of how close they are to VAI:**
 1. **FinOps Agent (K35):** financial professionals, governed calculations under AI reasoning, accuracy and consistency evals, 70% of investigations done without correction. The closest match.
 2. **Forecasting agent with tiered autonomy (K2/K3):** recommend-and-approve, evidence-first, from 60% of early actions reversed to an 80% action acceptance rate. Same pattern as "for advisor approval."
 3. **Confidence tiers on AI-generated data (K7):** auto-publish, review or block. Same pattern as field-level routing in abstraction.
 4. **Amazon lending (A8, A10, A21, financing):** regulated finance, risk models, privacy by default, and a fraud score adopted by six teams.
+5. **Data catalog and semantic layer (K6, K7, K18):** grounding an agent in what the data means. See the story below.
 **Avoid:** "Principal" as your opening word, vision-heavy answers (this role executes against someone else's priorities), and claiming estate-planning knowledge.
+
+## Story: Data catalog and semantic layer for agent grounding (K6, with K7 and K18)
+Use for: "a time the AI gave wrong answers," "how you improved accuracy," "a technical decision," or the hiring-manager round. It's a Claude draft from the library; put it in your words. ~230 words, ~100 seconds. The bracketed sentences are the first cuts.
+
+"At Keystone, our forecasting platform had a chatbot that answered planners' questions about their data. At our flagship client, users kept re-asking questions, and it sometimes gave confident wrong answers. The same problem would repeat at every new client.
+
+Evals showed it wasn't the model or the prompt. Over 60% of failed diagnoses involved a data field with no description. The agent was guessing what the data meant.
+
+I made three decisions. First, treat metadata as part of the product: a runtime data catalog fed into the agent's context, with field descriptions, how to interpret each field, trust levels, and sensitivity tiers that blocked personal data. Second, fill the missing descriptions with AI, behind confidence gates. Above 0.85 they auto-published with an 'AI-generated' label, 0.70 to 0.84 went to human review, and below 0.70 they were blocked. Third, a semantic layer that maps how planners talk to the right fields. [Our head of data science pushed back on building it before we knew planners used natural language. We agreed on a decision rule; the data showed 70% of queries were natural language, so we started with a synonym index for the top 20 query patterns.]
+
+Users re-asking fell from 50% to 30%, failures from undescribed fields fell from 60% to 40%, and planners approved 80% of AI-generated descriptions, up from 50%. [To make it stick, our CI pipeline failed any new field without a description.]"
+
+**Learning:** "Catalog quality isn't a documentation problem; it's a product reliability problem."
+
+**Bridge to Vanilla:**
+- The extraction schema and what each estate term means are VAI's version of the catalog.
+- The confidence gates are the same idea as field-level fill, review or block.
+- The disambiguation layer ("North America DCs" → exact list; "my eldest child" → a named person) is the same problem.
+
+**Follow-up detail (K6, K7, K18):**
+- **Rejected alternatives:** fine-tuning embeddings, more chunks, and prompt-only fixes. They didn't address the missing meaning.
+- **Metadata generation:** used 7+ signals with confidence gates. 95% of auto-published descriptions were approved; coverage went 60% → 80%. Thresholds were recalibrated from edit rates.
+- **Semantic layer:** a synonym index → a concept layer → a disambiguation engine. The synonym index handled 90% of high-frequency queries.
+- **Lineage and provenance:** severity-tiered impact analysis when upstream data changes.
+- **Retrieval similarity:** 0.6 → 0.8.
+- **Don't confuse:** K7's 50% → 80% is *description approval*, not recommendation acceptance (which is 70%).
 
 ## Your weaknesses for this role, and how to bridge them
 Career-plan framework: name the interviewer's concern, then show the proof. In the pitch, handle a gap neutrally and never end on it.
