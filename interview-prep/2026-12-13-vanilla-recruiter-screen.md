@@ -1,6 +1,6 @@
 # Vanilla: Recruiter Screen Prep (Senior/Lead PM, VAI)
 
-Prepared: 2026-12-14, **v4**: your new TMAY, tightened to ~210 words; the planning agent and $100M brought in (both are recorded on side branches, not `main`); FinOps hours saved settled; new sections on uncertainty (AI in general, VAI filling a field, your FinOps Agent), OCR and clause-level reading, and a spoken data catalog and semantic layer story. · was **v3**: adds estate-planning basics, what VAI does, the abstraction workflow, the accuracy/uncertainty/trust problems, extraction vs. your retrieval work, positioning, "Why Vanilla," a 60-day plan built on customer-outcome hypotheses, and your edits to TMAY and "What are you looking for," corrected against the experience library. Also switches the end-to-end project to the FinOps Agent (K35). · was **v2** (document extraction primer) · was **v1** (Claude draft).
+Prepared: 2026-12-14, **v4**: your new TMAY, tightened to ~220 words; the planning agent and $100M brought in (both are recorded on side branches, not `main`); FinOps hours saved settled; new sections on uncertainty (AI in general, VAI filling a field, your FinOps Agent), OCR and clause-level reading, and a spoken data catalog and semantic layer story. · was **v3**: adds estate-planning basics, what VAI does, the abstraction workflow, the accuracy/uncertainty/trust problems, extraction vs. your retrieval work, positioning, "Why Vanilla," a 60-day plan built on customer-outcome hypotheses, and your edits to TMAY and "What are you looking for," corrected against the experience library. Also switches the end-to-end project to the FinOps Agent (K35). · was **v2** (document extraction primer) · was **v1** (Claude draft).
 Call: 20-min intro with **Candice** (recruiter). Date: [CONFIRM once booked]
 JD: `interview-prep/2026-12-13-vanilla-senior-pm-jd.md` (posted 2026-12-11, $170–180K base + bonus + equity, remote, WA eligible)
 Sources: experience-library.md (including K35, added 2026-12-13), career-plan.md, qa-master.md, interview-history.md, interview-answer-style-guide.md; Vanilla's careers, product and VAI pages and its Sep 10, 2026 announcement (fetched 2026-12-13/14); WealthManagement.com on the Hazel partnership (Nov 19, 2026). Vanilla has no file in `insider-data/company-intel/`. Everything about Vanilla is from its own marketing pages or press. [VERIFY on the call]
@@ -68,7 +68,7 @@ That's also Vanilla's design: deterministic planning calculations, VAI on top, e
 
 ## The answers
 
-### 1. Tell me about yourself (~210 words, ~90 seconds). Your v4 draft, tightened
+### 1. Tell me about yourself (~220 words spoken, ~95 seconds; ~185 without the planning agent). Your v4 draft, tightened
 Your draft was 245 words; the target is ~200. The structure is right and follows the addressing-weaknesses order exactly: present → past → the gap named head-on → future.
 
 "I'm a product manager with 11+ years building ML and AI products for professional users, where outputs have to be accurate and trusted even when the data is uncertain.
