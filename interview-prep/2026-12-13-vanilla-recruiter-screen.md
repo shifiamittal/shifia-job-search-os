@@ -1,246 +1,326 @@
 # Vanilla: Recruiter Screen Prep (Senior/Lead PM, VAI)
 
-Prepared: 2026-12-13, **v2** (adds a document extraction primer and an abstraction question for Candice) · was **v1** (Claude draft). Every answer still needs your wording, per the interview-answer style guide.
+Prepared: 2026-12-14, **v3**: adds estate-planning basics, what VAI does, the abstraction workflow, the accuracy/uncertainty/trust problems, extraction vs. your retrieval work, positioning, "Why Vanilla," a 60-day plan built on customer-outcome hypotheses, and your edits to TMAY and "What are you looking for," corrected against the experience library. Also switches the end-to-end project to the FinOps Agent (K35). · was **v2** (document extraction primer) · was **v1** (Claude draft).
 Call: 20-min intro with **Candice** (recruiter). Date: [CONFIRM once booked]
 JD: `interview-prep/2026-12-13-vanilla-senior-pm-jd.md` (posted 2026-12-11, $170–180K base + bonus + equity, remote, WA eligible)
-Sources: experience-library.md, career-plan.md, qa-master.md, interview-history.md, interview-answer-style-guide.md, Vanilla's careers page, product page and Sep 10, 2026 announcement (fetched 2026-12-13). Vanilla has no file in `insider-data/company-intel/`, so everything about the company comes from its own marketing pages. [VERIFY on the call]
+Sources: experience-library.md (including K35, added 2026-12-13), career-plan.md, qa-master.md, interview-history.md, interview-answer-style-guide.md; Vanilla's careers, product and VAI pages and its Sep 10, 2026 announcement (fetched 2026-12-13/14); WealthManagement.com on the Hazel partnership (Nov 19, 2026). Vanilla has no file in `insider-data/company-intel/`. Everything about Vanilla is from its own marketing pages or press. [VERIFY on the call]
 
 ---
 
-## Decisions for you before v2
-The style guide asks for these before a final draft. v1 uses the default shown in brackets.
-1. **Strategy for the call.** [Default: you're interested in the problem; find out whether a Lead level exists with a different band before spending more time.] Or do you want to pursue the Senior role as posted?
-2. **Comp line if pressed.** [Default: "base in the mid-$200s plus meaningful equity, depending on level."] That's just above your $250K startup minimum. Do you want to say it, or only ask?
-3. **Personal connection to estate planning or wealth.** Any real one (family, your own planning, an advisor you know)? The "Why Vanilla" answer is stronger with one. Leave it out if there isn't one.
-4. **End-to-end project.** [Default: the forecasting agent, K2.] The alternative is the data catalog and confidence-tiered metadata (K6/K7), which is closer to Vanilla's document abstraction but less complete as a story.
+## Confirm before the call
+
+### Claims in your draft answers that aren't in the experience library
+1. **[UNVERIFIED] Jira planning agent:** "planned software delivery in Jira for 20 engineers and coding agents, reducing planning time by 80%." The library records Jira as user-level use only ("not product-building"), and has no planning agent. Your two drafts also disagree (20 engineers vs. 30). If it's real, tell me what it did, for how many people, and how you measured 80%, and I'll add it to the library. Until then it's out of the answers.
+2. **Client names (Hershey's, Corning, Michelin):** Source Decision 12 says never name clients externally. Say "Fortune 500 clients" or "a global manufacturer."
+3. **"$100 million in cost savings" at Keystone:** the canonical Keystone figure is **$25M annualized client savings** and **$7.5M ARR**. The $100M+ is Amazon supply chain (SPORT, TRACE, MOQ).
+4. **"Eight years at Amazon … in highly regulated financial domain":** only 2020–2024 was lending (the ML platform for lending, then Financial Services). 2016–2020 was Pricing and Supply Chain. Say "the last four in its lending business."
+5. **"Amazon's millions of users":** the library says drop "millions." Use 50,000+ businesses (financing) or 20K merchants (MOQ).
+6. **"Agentic planning at GitLab"** in both drafts. They were copied from another prep. Replaced with Vanilla below.
+
+### Open decisions (defaults in brackets)
+1. **Strategy for the call:** [find out whether a Lead level with a different band exists before spending more time]
+2. **Comp line if pressed:** ["base in the mid-$200s plus meaningful equity, depending on level"]
+3. **Personal connection to estate planning or wealth:** add one line to "Why Vanilla" only if it's real.
+4. **End-to-end project:** [now the **FinOps Agent (K35)**: financial professionals, governed calculations under AI reasoning, consistency evals. The closest match to VAI.] Backup: the forecasting agent (K2).
 
 ---
 
-## TONIGHT'S PAGE
+# PART 1: TONIGHT'S PAGE
+
+### Your positioning in one line
+**"I build AI that professionals trust with high-stakes numbers: governed calculations underneath, AI reasoning on top, evals for accuracy and consistency, and a human approving anything consequential."**
+That's also Vanilla's design: deterministic planning calculations, VAI on top, every recommendation sourced back to the document, and "the advisor is always the decision-maker."
 
 ### Numbers card (canonical only)
 | Claim | Number | Say it as |
 |---|---|---|
 | Keystone ARR | $7.5M | "reached $7.5 million in ARR" |
-| Keystone clients | 5 Fortune 500 enterprises | |
+| Keystone client savings | $25M annualized | not $100M |
+| Keystone clients | 5 Fortune 500 enterprises | never name them |
+| **FinOps Agent (K35):** scope | 80 financial analysts, 10 teams, ~3,200 analyst hours/month | "a global manufacturer" |
+| FinOps Agent: adoption | 70 of 80 analysts active weekly | |
+| FinOps Agent: North Star | 70% of investigations completed without material analyst correction | |
+| FinOps Agent: reports | recurring reports cut by 50% | count of reports |
+| FinOps Agent: consistency bar | each question run 5×, at least 3 must pass | "pass@k" if they're technical |
 | Forecasting agent: planner time | 4 hrs/day → 4 hrs/week | |
-| Agent: recommendation acceptance at launch | 70% | never ">80%" |
-| Agent: action acceptance after tiered autonomy | 30% → 80% | name the metric if you use it |
-| Early pilot reversals | 60% of mid-confidence actions reversed | |
-| Overstock | $5M → $2M | |
-| Platform vs. incumbent | ~20% more accurate | "about 20% more accurate than the client's old tool" |
-| Quality slip | adoption 70% → 50% → 70% | |
-| Metadata trust tiers (K7) | >0.85 auto-publish, 0.70–0.84 human review, <0.70 blocked; approval 50% → 80% | "AI-generated field descriptions," not recommendations |
-| Amazon financing | 50K+ customers, $71M incremental revenue | |
-| SMB credit | approval rates 4% → 15% | |
-| HAT-AI | 30 PMs, 120 hrs/week saved | |
-| Job-search build | 100% recall on 3 benchmark sets (41/41, 35/35, 10/10) | |
+| Agent recommendation acceptance at launch | 70% | never ">80%" |
+| Action acceptance after tiered autonomy | 30% → 80% | name the metric |
+| Metadata confidence tiers (K7) | >0.85 auto-publish, 0.70–0.84 review, <0.70 blocked; approval 50% → 80% | "AI-generated field descriptions" |
+| Amazon financing | 50K+ businesses, $71M incremental revenue | not "millions" |
+| Pay by Invoice fraud score | adopted by 6 teams | |
+| Amazon lending ML platform | 100+ models, deployment −40%, privacy by default | "risk models" is fine |
+| HAT-AI | 30 PMs, 120 hrs/week saved | your AI-in-workflow proof |
 
-### Vanilla in 30 seconds
-- **What:** "the first AI-powered estate advisory platform." Advisors use it to read clients' estate documents, model strategies (GRATs, SLATs, ILITs, CRUTs), and show clients a visual plan. Also Estate Health Check, Document Builder, a 100+ attorney network, and an in-house trust and estate team (Concierge, Abstraction Services).
-- **Customers:** advisors at RIAs, wealth firms, family offices, trust companies and banks. Mariner, Vanguard, Avantax and Balentine appear on its site. It claims 4,000+ advisors.
+### Vanilla and VAI in 60 seconds
+- **What:** "the first AI-powered estate advisory platform." It helps financial advisors understand a client's existing estate plan, model improvements, and get documents drafted. Customers are RIAs, wealth firms, family offices, trust companies and banks; its site shows Mariner, Vanguard, Avantax and Balentine.
 - **Money and people:** Series B $30M (2022, Insight Partners, Vanguard participating); Series B-1 $35M (Oct 2024). CEO Gene Farrell; co-founder Steve Lockshin. Bellevue, WA dateline; team distributed across the US.
-- **The bet (Sep 10, 2026):** VAI moves from a copilot (launched Jan 2025) to **specialized agents across the platform.** Agents read documents to onboard clients, build the client profile with the advisor, catch discrepancies and flag planning opportunities "for advisor approval." Core planning calculations stay deterministic; VAI runs on top of an extraction engine that has read 60,000+ estate documents. Client identifying data is de-identified before it reaches an LLM. GA was promised "later this year," and a Hazel (Altruist) module is planned for early 2027.
-- **Their words to reuse:** "how the system handles uncertainty," "an industry where accuracy truly matters," and an AI "that waits for a question is of little use."
-- **Vision:** "help everyone create a meaningful legacy." [VERIFY: this is a page title on justvanilla.com]
+- **Vision:** "help everyone create a meaningful legacy."
+- **VAI today** (justvanilla.com/vai): "extract data from uploaded documents, generate plan summaries, and answer estate planning questions on demand."
+- **VAI coming soon:** "reads every uploaded document and builds the client profile with you": fiduciary roles, succession positions, jurisdiction, execution details. Proactive monitoring is "coming later this year." It flags trust funding gaps, beneficiary designations that don't match current data, state tax law changes, document inconsistencies and life-insurance gaps.
+- **How they describe trust:** every recommendation is "quality-checked before it reaches the advisor and sourced back to the original document"; complex cases escalate to the in-house planning team; "the advisor is always the decision-maker"; it "doesn't replace an attorney." Client identifying data is de-identified before reaching an LLM, and client data isn't used for training. **No accuracy numbers are published.** Their accuracy method is "prompt refinement, safeguard tuning, and internal feedback loops."
+- **Next:** "Hazel Estate Planning, powered by Vanilla," inside Altruist's Hazel, expected early 2027: VAI Estate Summaries, Estate Health Check, Document Builder, and "VAI Coach" (answers drawn from that client's documents).
 
-### The six answers
+---
 
-#### 1. Tell me about yourself (~165 words, ~75 seconds)
-Addressing-weaknesses order: present → selective past → the gap handled → future. The domain gap is handled by naming the shared problem (experts trusting AI where mistakes cost money), not by apologizing for it.
+## The answers
 
-"I'm a product manager with 11+ years building AI and ML products for professional users, where a wrong answer costs real money.
+### 1. Tell me about yourself (~185 words, ~80 seconds)
+Your structure (trust and uncertainty first, regulated domains, fit at the end), with the facts corrected. Addressing-weaknesses order: present → selective past → the domain gap handled by naming the shared problem → future.
 
-Most recently at Keystone.ai, I led an agentic AI platform and the company's move from consulting to product. It reached $7.5 million in ARR with five Fortune 500 clients. I also built a multi-agent system that investigates forecast exceptions and recommends actions for planners to approve. It cut their manual review from four hours a day to four hours a week.
+"I'm a product manager with 11+ years building AI and ML products for professionals in finance and supply chain, where answers have to be accurate and people need to trust them before they act.
 
-Before that, I spent eight years at Amazon. The most relevant work was in B2B payments: I launched an ML-based financing product and scaled it to 50,000 customers and $71 million in incremental revenue, in a lending business where risk models had to meet regulatory requirements.
+Most recently at Keystone.ai, a fast-moving AI startup, I led agentic AI products for Fortune 500 supply chain and finance teams, which reached $7.5 million in ARR. For example, our forecasting agent investigated exceptions and recommended actions for planners to approve. It cut their review time from four hours a day to four hours a week.
 
-In both, the hard part was the same: getting experts to trust AI. That meant evals before launch, confidence thresholds, and keeping consequential decisions with the human.
+Before that, I spent eight years at Amazon, the last four in its lending business, a regulated domain. I launched an ML-based financing product that grew to 50,000 businesses and $71 million in incremental revenue. I led the fraud strategy for Pay by Invoice, and owned the ML platform for 100+ lending models, where I made governance and privacy compliance the default.
 
-That's what VAI is doing for advisors, which is why your message caught my attention."
+Across all of it, I've done the same thing: made AI accurate and transparent enough that experts rely on it. That's VAI's challenge with advisors, and it's why this role is a strong fit for me."
 
-#### 2. Why are you interested in this role? (~120 words, ~50 seconds)
-Two points: the problem and mission, then the design match. Keep "what I want in a role" for Q3 so the answers don't repeat.
+**Why this works:** finance and lending carry the "regulated" claim. Supply chain carries "high-stakes," since it isn't regulated, so don't call it that. The close names the fit without a list. The FinOps Agent is saved for the project answer, so the two don't repeat.
 
-"Two reasons. First, the problem. Estate planning is high-stakes and document-heavy, and most advisors only have time to do it well for their largest clients. Agents that cover the whole client book fit your vision of helping everyone create a meaningful legacy. [Optional personal line, only if real: see Decision 3.]
+### 2. Why Vanilla? (~120 words, ~50 seconds)
+OS "Why here" framework: mission, then a specific fact about how they build.
 
-Second, the way you're building it. Your September announcement said the planning calculations stay deterministic, the agents run on top, and the advisor approves. That's how I built the forecasting agent at Keystone: rules where the logic is repeatable, an agent for the investigation, and human approval for anything consequential. I'd be starting with a design I believe in, not arguing for one."
+"Two things. First, the mission: helping everyone create a meaningful legacy. Good estate planning mostly reaches the wealthiest clients today because it's slow and expert-heavy. AI is what can take it across an advisor's whole client book, and Vanilla already has the advisor base to do that, with firms like Mariner and Vanguard. [Personal line, only if real: Decision 3.]
 
-#### 3. What are you looking for? (~110 words, ~45 seconds)
-Lead with where you're going, and tie it to the JD's responsibilities.
+Second, how you're building it. The planning calculations stay deterministic, VAI reads the documents and flags issues, every recommendation links back to the source, and the advisor decides. That's the design I used at Keystone for finance teams, and I believe it's the right way to build AI in a regulated domain. I'd be joining a team that already thinks about trust the way I do."
 
-"Three things. First, an AI product where trust is the core problem, not a feature on the side. That's where my experience counts most: evals, confidence thresholds and human-in-the-loop design.
+### 3. Why are you interested in this role? (~115 words, ~50 seconds)
+About the work itself, not the company.
 
-Second, real ownership: doing discovery with users myself, writing the specs, defining the launch bar, and watching the metrics after we ship. I'm hands-on. I prototyped our forecasting agent myself before asking for engineering time.
+"Because the core problem in this role is the one I've spent the last few years on. Your JD puts it directly: define how advisors interact with AI and how the system handles uncertainty.
 
-Third, scope to grow. I've set product direction with a CEO before, and I'd like a role that can grow into leading the AI product area as the agent roadmap expands.
+At Keystone I had to decide when an AI should act, when it should recommend and wait for approval, and when it should only flag something. And I measured trust through adoption and corrections, not just model accuracy.
 
-Logistically, I'm in Seattle, so remote or Bellevue-hybrid both work."
+The timing matters too. VAI is moving from answering questions to agents that build the client profile and monitor plans proactively. That's when those decisions get made, and I'd like to own them hands-on: discovery with advisors, specs, evals, and the metrics after launch."
 
-The third point sets up the level question honestly. Don't open with comp here.
+### 4. What are you looking for? (~130 words, ~55 seconds)
+Your structure, corrected: GitLab and the unverified Jira example are out, and scale uses the canonical numbers.
 
-#### 4. What do you understand about this role? (~130 words, ~55 seconds, then ask)
-Play it back in their words, then check.
+"Two things. First, to keep leading AI products where accuracy and trust are the product, at real scale. I've improved accuracy with semantic layers, data catalogs, retrieval and evals. I've built trust with confidence thresholds, human-in-the-loop design, and evals that check both whether an answer is right and whether it stays right when you ask again. And I've built at scale: enterprise deployments at Keystone, and a financing product used by 50,000 businesses at Amazon.
 
-"Here's how I read it. VAI is the intelligence layer across the platform: document abstraction, the client profile, health checks and the AI inputs into planning. In September you moved from a copilot that answers questions to agents that work across the advisor's whole book. This role owns VAI end to end, with product leadership setting direction.
+Second, to own workflows end to end and keep reshaping them with AI, including my own. At Keystone I launched an AI assistant that took over roadmap reporting and newsletters for 30 PMs and saved 120 hours a week.
 
-I see three hard problems. First, accuracy on messy legal documents, where one wrong trustee or beneficiary matters. Second, how the system handles uncertainty: when it fills a field, when it asks the advisor, and when it routes to your trust and estate team. Third, getting advisors to trust it, since they're accountable for the advice.
+VAI brings both together, for advisors. And I'm in Seattle, so remote or Bellevue both work."
+
+If the Jira agent is confirmed and is the stronger example, swap it in for HAT-AI.
+
+### 5. What do you understand about this role? (~130 words, then ask)
+"Here's how I read it. VAI is the intelligence layer across the platform. Today it extracts data from documents, writes plan summaries and answers questions. Next it builds the client profile with the advisor and monitors plans proactively, flagging things like funding gaps or beneficiary designations that no longer match.
+
+This role owns VAI end to end, with product leadership setting direction. I see three hard problems. First, accuracy on messy legal documents, where one wrong trustee or beneficiary changes the plan. Second, uncertainty: when VAI fills a field, when it asks the advisor, and when it goes to your in-house team. Third, trust, because advisors are accountable for the advice.
 
 Is that right? And what matters most in the first six months?"
 
-**Listen for:** who the role reports to, whether GA has shipped, how many PMs there are, and whether "Lead" means a different level.
+**Listen for:** who the role reports to, whether the agents reached GA, how many PMs there are, and whether "Lead" is a different level. Then use her answer in Q6.
 
-#### 5. What would you do in this role? (~150 words, ~65 seconds)
-First 30 / 60 / 90 days in the JD's words. Count scored a generic plan 4.5/10, so replace the brackets with whatever Candice says in Q4.
+### 6. What would you do in this role? (~175 words, ~75 seconds)
+The 60 days are built around one customer outcome, tested with hypotheses. Count scored a generic plan 4.5/10, so tie it to what Candice says in Q5.
 
-"First month, learn. Sit with eight to ten advisors and your in-house abstraction team, and watch how they review what VAI extracts. Look at where advisors correct it, and at the current eval set and metrics.
+"In the first 30 days, I'd learn. I'd sit with advisors and your in-house trust and estate team, watch how they check VAI's work, and study where they correct it.
 
-By 60 days, define how VAI handles uncertainty. Set confidence thresholds by field and by risk: a beneficiary designation needs a higher bar than a document date. For each, decide whether VAI fills it, flags it for review, or routes it to a person. Then build the eval set and a dashboard on correction rate and time to a finished plan.
+By 60 days, I'd own one customer outcome. For example: the share of uploaded documents that become an advisor-approved client profile without corrections, and how long that takes. I'd go in with hypotheses to test. One: corrections cluster on a few high-stakes fields, like fiduciary roles and beneficiary shares, so field-specific confidence thresholds would cut corrections without slowing everything down. Two: advisors re-read documents when they can't see exactly where an answer came from, so field-level source links would cut review time. Three: errors hide in amendments and conflicting documents, so a conflicts view may matter more than extracting more fields.
 
-By 90 days, ship one improvement to the abstraction workflow that measurably cuts corrections, plus a launch bar every new agent has to clear. [Tie to the priority Candice named.]
+By 90 days, I'd ship the first of those, with a launch bar every new agent has to meet.
 
-At Keystone I started the same way. Planner interviews showed explainability was the adoption blocker, and fixing it took adoption from 50% to 60%."
+That's how I worked at Keystone: interviews and correction data first, then the fix. That approach took adoption from 50% to 60%."
 
-#### 6. An end-to-end AI project (~210 words, ~90 seconds)
-Forecasting agent (K2, K3, K4). Order: situation → stakes → decisions → the hard part → results. The bracketed sentence is the first cut if you run long.
+**More hypotheses, if the conversation goes deeper** (outcome → hypothesis → quick test):
+| Customer outcome | Hypothesis | How to test it quickly |
+|---|---|---|
+| Profile approved without correction | Corrections concentrate in 5–10 high-risk fields | Pull the advisor-edit log; rank fields by correction rate × consequence |
+| Time to a first client meeting | Advisors need a usable draft fast more than a complete one | Offer a partial profile with "VAI is unsure about these 4 items" vs. waiting for a full one; compare time to meeting and edit rate |
+| Advisor trust | A visible "what VAI is unsure about" list builds more trust than a polished summary | A/B the summary format with a few advisor firms; measure acceptance and re-reads of source documents |
+| Abstraction cost | More documents can go straight through without human abstraction if routing is by field risk, not document type | Replay past documents through field-level routing; compare to the in-house team's final answers |
+| Plan health across the whole book | Proactive flags only get acted on if each one names the action and the source | Track flag → action rate by flag type; cut low-action flags |
+Vanilla says recommendations are already "sourced back to the original document." If links are already field-level, swap hypothesis two for the "unsure list" one.
 
-"At Keystone, our forecasting platform was about 20% more accurate than the client's old tool. But demand planners still spent four hours a day reviewing thousands of forecasts and investigating exceptions. If they didn't trust it, we'd lose our flagship reference client.
+### 7. An end-to-end AI project (~215 words, ~90 seconds). Now the FinOps Agent (K35)
+Order: situation → stakes → decisions → the hard part → results. The bracketed sentence is the first cut.
 
-I made three decisions. First, where to use AI. Exception detection followed repeatable rules, so I kept it rules-based. Diagnosing why a forecast was off meant forming hypotheses across several datasets, so that's where I used an agent. Second, the human stays in control: the agent recommends, the planner approves, and it never changes a forecast on its own. Third, evals before launch: historical cases with expected diagnoses, automated checks, LLM-as-judge for grounding, and expert review. [We ran it in shadow mode and required about 70% acceptance before production.]
+"At Keystone, a global manufacturer had 80 financial analysts across 10 teams spending about 3,200 hours a month consolidating costs. Each team pulled its own data and computed metrics in Excel and SQL. The numbers didn't match, and leadership decisions slowed down. I owned the product end to end, from discovery and workflow redesign to the prototype.
 
-The hard part was trust. In an early pilot we let it act on mid-confidence actions, and planners reversed 60% because it couldn't show its evidence. I moved to three tiers: act alone only on low-risk, reversible cases; recommend with evidence; or just flag.
+I made three decisions. First, separate calculation from AI reasoning. Financial metrics lived in a governed semantic layer. The agent chose which metrics to use but never wrote its own SQL or defined a calculation, and the math ran in a sandbox. Second, separate planning from execution. A planner agent wrote the investigation plan, and an executor with restricted permissions carried it out. Third, evals as a release gate: a golden set of real finance questions with known answers, checked within a numeric tolerance. [Every question ran five times and at least three had to pass, because one right answer can be luck.]
 
-Planner time went from four hours a day to four hours a week, 70% of recommendations were accepted at launch, and overstock fell from $5 million to $2 million."
+The hard part was completeness. A cost question about 'North America distribution centers' is wrong if you miss even one cost center, so we resolved those terms through a graph of the cost hierarchy, not similarity search.
 
-**Bridge to Vanilla, if they ask "how does that apply here?":** "An estate abstraction has the same structure: extraction where the data is clean, judgment where it isn't, and the advisor approving anything that changes the plan."
+Result: 70 of the 80 analysts used it weekly, 70% of investigations finished without material correction, and recurring reports fell by half."
 
-**Likely follow-ups:**
-- *"How did you know it was good enough?"* → K4: reference cases with an expert baseline including unsafe actions; launch bar >70% acceptance, expert quality >8/10, no direct forecast changes.
-- *"What went wrong after launch?"* → K5: adoption at one retailer fell 70% → 50% because it had moved a warehouse and the agent lacked location data; added the data and an "act only with sufficient information" guardrail; back to 70%. (Your best-scoring answer, 8/10.)
-- *"How do you handle confidence?"* → K7: AI-generated field descriptions above 0.85 auto-published with a label, 0.70–0.84 went to human review with an SLA, below 0.70 were blocked; approval went 50% → 80%. This is the closest thing you've built to Vanilla's abstraction problem.
+**Bridge to Vanilla, if asked:** "VAI has the same shape: deterministic planning calculations, AI deciding what to read and flag, and evals for accuracy and consistency. An estate profile is wrong if one beneficiary is missing, just as a cost report is wrong if one cost center is."
+
+**Likely follow-ups (from K35):**
+- *"Why multi-agent?"* Planning needed deep reasoning and execution was mostly mechanical. Splitting them put the expensive reasoning only where it mattered and limited write permissions to the executor. The trade-off was more orchestration.
+- *"How do you know it's right?"* Tiered evaluators, cheap and certain first: literal match, numeric tolerance, an LLM normalizer for units, then LLM-as-judge. Consistency through pass@k. The golden set is versioned, so a regression can be told apart from a changed answer.
+- *"What about hallucinations?"* Financial values must come from tools, definitions come from the semantic layer, math runs in a sandbox, permissions are by role, and traces catch the rest.
+- *"How did you find failures?"* OpenTelemetry and Langfuse traces show whether a wrong answer came from planning, retrieval, a tool or the write-up.
+- **Don't use externally:** the client's name; the ~4,800 hours-saved estimate (derived, with an open item in the library); model version numbers. "Claude Opus and Sonnet" is enough.
+**Backup project:** the forecasting agent (K2, K3, K4). The v2 script is in the git history (`git show f135964:interview-prep/2026-12-13-vanilla-recruiter-screen.md`).
 
 ### Comp and level (expect it in a 20-min screen)
 1. **Ask first:** "The posting lists $170–180K for Senior. Candice, you mentioned Senior or Lead. Is there a Lead level with a different range, and what does the full package look like, including equity?"
 2. **If pressed for your number:** [Decision 2] "For a lead-level AI role I'd be looking for base in the mid-$200s plus meaningful equity. I'd evaluate the equity on ownership percentage and the last valuation."
-3. **If the answer is $170–180K with no Lead band:** don't commit on the call. "Thanks, that's helpful. Let me think about it and come back to you." Then decide offline against your $250K startup minimum.
+3. **If it's $170–180K with no Lead band:** don't commit on the call. "Thanks, that's helpful. Let me think about it and come back to you." Then decide offline against your $250K startup minimum.
 4. **Don't share current pay.** Use the Washington script in qa-master.md.
 
-### Other questions you'll likely get (short scripts in qa-master.md)
-- **"Why are you looking?"** Use the short version from the Stripe prep: two things you've done best, strategy that changes how organizations work and building at scale. Change the last line to "VAI is where I can do both."
+### Other likely questions (short scripts in qa-master.md)
+- **"Why are you looking?"** Stripe-prep short version, ending "VAI is where I can do both."
 - **"When did you leave Keystone?"** "I wrapped up at Keystone.ai in March." Then stop. If asked directly, use the restructuring script.
-- **"Experience in a fast startup?"** K16, the event-stream demo shipped in 2–3 weeks. (Count scored the generic answer 4.5/10.)
-- **"Do you know wealth management?"** See Weakness 2 below.
+- **"Experience in a fast startup?"** K16 (event-stream demo shipped in 2–3 weeks).
+- **"Do you know estate planning?"** "Not as a practitioner. I know how the core pieces fit (trusts, the estate tax exemption, the main strategies), and I've ramped on new domains before: supply chain in 2018, lending in 2020." Don't overclaim.
 
 ### Questions to ask Candice (pick 3)
 1. "Who does this role report to, and how many PMs are on the team?"
-2. "Did the agents from the September announcement reach general availability? How are advisors using them so far?"
-3. "What has to be true in 12 months for this hire to have been the right call?"
-4. "How much of abstraction is automatic today, and how much goes through your in-house team?" That ratio is likely the metric this role is measured on.
+2. "Did the agents from the September announcement reach general availability? How are advisors using them?"
+3. "How much of abstraction is automatic today, and how much goes through your in-house team?"
+4. "What has to be true in 12 months for this hire to have been the right call?"
 5. "What's the interview loop and timeline?"
 6. Close with: "Is there anything about my background you'd like me to clarify?"
 
 ---
 
-## Document extraction primer
-Background for W3 and for answers 4 and 5. A recruiter won't go deep on this; the hiring manager might.
+# PART 2: UNDERSTAND THE ROLE
 
-### What it is
-A document extraction product reads unstructured documents (PDFs, scans, contracts) and turns them into structured data a system can use. Vanilla calls this **"abstraction."** An advisor uploads a client's 60-page trust, and VAI fills in who the trustees and beneficiaries are, what goes to whom, under what conditions, and which tax provisions apply. That structured record feeds the family tree, the estate flowchart, the tax projections and the Health Check.
+## Estate planning basics you should be comfortable with
+Enough to follow a hiring manager's examples. Not enough to give advice, and you shouldn't try. Figures marked [VERIFY] change with law and inflation.
 
-### How it works (typical pipeline)
-This is the standard design for this kind of product. Vanilla hasn't published its own architecture beyond "deterministic calculations on top of an extraction engine."
-1. **Ingest:** upload the PDF or scan and run OCR. Old wills are often bad scans with handwritten amendments.
-2. **Classify:** identify the document type (revocable trust, will, pour-over will, power of attorney, ILIT, amendment). Each type has different fields.
-3. **Split into sections:** find the articles and clauses (e.g., Article IV: Distribution on Death).
-4. **Extract:** fill a schema of fields (grantor, trustees, successor trustees, beneficiaries and shares, conditions such as "at age 30," governing state, date signed). Usually an LLM with a schema, sometimes alongside rules or a fine-tuned model.
-5. **Normalize and link:** resolve that "my daughter," "Jane," and "Jane M. Smith" are one person, and connect people across documents.
-6. **Reconcile:** catch conflicts, such as a 2019 amendment overriding a 2015 trust, or a will naming a different executor than the trust. Vanilla's agents "catch discrepancies," which is this step.
-7. **Score confidence:** attach a confidence score to each field and the source text it came from (page and clause).
-8. **Human review:** low-confidence or high-risk fields go to a person: the advisor, or Vanilla's in-house Abstraction Services team.
-9. **Use downstream:** approved data drives the deterministic calculations and the visuals.
+### The goal
+Decide who gets what, when, and how, and who's in charge if you die or can't act. Then do it with the least tax, cost, delay and family conflict.
 
-### The product problems a PM owns
-- **Which errors matter.** A wrong document date is minor. A wrong beneficiary or a missed "per stirpes" clause means a wrong plan, possibly shown to a client. Confidence thresholds have to vary by field.
-- **Handling uncertainty.** For each field, decide: fill automatically, fill and flag, ask the advisor, or send to a human expert. The JD names this: "how the system handles uncertainty."
-- **Showing evidence.** Advisors need to click a field and see the exact clause it came from. Without that, they re-read the whole document and the time saving disappears.
-- **The long tail.** Thousands of attorney templates, 50 states with different laws, unusual old documents. Results that look good on common documents fail on unusual ones.
-- **Throughput against cost.** Human abstraction is accurate but slow and expensive. The goal is usually to move more documents from human review to automatic without accuracy falling.
-- **Privacy.** Estate documents are full of personal and financial data. Vanilla de-identifies data before it reaches the LLM, so that's a hard design constraint.
+### The core documents (what VAI reads)
+| Document | What it does | Fields that matter for extraction |
+|---|---|---|
+| **Will** | Says who gets assets that pass through probate; names an executor and guardians for minor children | executor and alternates, beneficiaries, specific gifts, guardians, residuary clause, governing state, signing date |
+| **Pour-over will** | Sends anything left outside the trust into the trust at death | which trust receives assets |
+| **Revocable living trust** | Holds assets during life, which avoids probate; the grantor can change it anytime | grantor, trustee, successor trustees, beneficiaries and shares, distribution conditions ("at age 30"), per stirpes or per capita |
+| **Irrevocable trust** | Can't easily be changed; assets usually leave the taxable estate | trust type, trustee, beneficiaries, tax provisions, Crummey powers |
+| **Amendments and restatements** | Change an existing trust or will | which provisions they override: the reconciliation problem |
+| **Power of attorney** | Someone acts for you financially if you can't | agent and alternates, when it takes effect |
+| **Healthcare directive** | Medical decisions and a healthcare proxy | agent |
+| **Beneficiary designations** | Retirement accounts and life insurance pass by these forms, **not** by the will | often conflict with the will; VAI flags mismatches |
 
-### Metrics
-- **Field-level precision and recall**, weighted by how critical the field is, not one overall accuracy number
-- **Straight-through rate:** share of documents or fields needing no human edit
-- **Correction rate:** how often advisors change a field, and which fields
-- **Time to a finished plan:** upload to an approved estate summary, which is what the advisor actually feels
-- **Calibration:** does 90% confidence mean right about 90% of the time?
-- **Cost per document:** model cost plus human review time
-- **Evals:** an expert-labeled document set, re-run every time the prompt or model changes
+### Roles
+**Grantor** (also called settlor or trustor) creates the trust. **Trustee** manages it; a **successor trustee** takes over when the trustee dies or can't serve. **Beneficiaries** receive. The **executor** carries out the will. **Fiduciary** is the general term for anyone legally bound to act in the beneficiaries' interest. VAI's "fiduciary roles, succession positions" are exactly these fields.
 
-### How your experience maps
-| Extraction problem | What you've done |
-|---|---|
-| Confidence tiers and routing | **K7:** AI-generated field descriptions above 0.85 auto-published, 0.70–0.84 went to human review, below 0.70 were blocked; thresholds recalibrated from edit rates (approval 50% → 80%). Almost the same design. |
-| Labeled eval sets and a launch bar | **K4:** reference cases with an expert baseline, LLM-as-judge for grounding, expert rubric scoring |
-| Evidence and grounding | **K6/K8:** grounding, citations, retrieval precision 0.58 → 0.81 |
-| Catching failures after launch | **K5:** confident answers on a case the agent lacked data for; added an "act only with sufficient information" guardrail |
-| Sensitive data | **K6:** PII and sensitivity tiers in the data catalog |
-| Expert users who must trust the output | Demand planners at Keystone, credit decisions at Amazon |
+### Key concepts
+- **Probate:** the court process for a will. It's public, slow and costly, which is why revocable trusts are popular.
+- **Funding a trust:** a trust only controls assets retitled into it. An unfunded trust is a common failure, and VAI flags "trust funding gaps."
+- **Federal estate tax:** 40% on estates above the exemption. The exemption is **$15M per person from 2026** under the 2025 tax law, indexed for inflation. [VERIFY] Most clients owe no federal estate tax, so planning is often about control, probate and state tax.
+- **Portability (DSUE):** a surviving spouse can use the deceased spouse's unused exemption if an election is filed.
+- **Annual gift exclusion:** about **$19,000** per recipient per year, tax-free. [VERIFY the 2026 figure]
+- **GST tax:** a separate tax on gifts that skip a generation (e.g., to grandchildren), with its own exemption.
+- **Step-up in basis:** inherited assets get a new cost basis at death, which wipes out capital gains. This is a reason not to give away highly appreciated assets during life.
+- **State taxes:** Vanilla models estate tax in 12 states plus D.C. and inheritance tax in 5 states.
+- **Per stirpes vs. per capita:** if a child dies first, per stirpes passes that child's share to their children. Per capita divides among the survivors. One word changes who inherits.
 
-**What you haven't done:** extraction from long, unstructured legal documents (OCR, document classification, clause-level extraction, reconciling multiple documents).
-**How to say it:** "I haven't built extraction on legal documents, but I've built the parts around it that decide whether it's trusted: confidence tiers, evals, evidence and human review."
+### The strategies Vanilla models ("Scenarios")
+Advisors toggle between scenarios to show a client, for example, "SLAT + GRAT projects $4.9M in estate tax savings" (a sample graphic on Vanilla's product page).
+| Strategy | In plain words | Why advisors use it |
+|---|---|---|
+| **GRAT** (Grantor Retained Annuity Trust) | Put assets in; get fixed annuity payments back for a set term; growth above an IRS interest rate passes to heirs with little or no gift tax | Pass on fast-growing assets (e.g., startup stock). The grantor must outlive the term |
+| **SLAT** (Spousal Lifetime Access Trust) | An irrevocable gift to a trust for your spouse | Uses your exemption and moves growth out of the estate, while the household keeps indirect access through the spouse. Risk: divorce or the spouse's death |
+| **ILIT** (Irrevocable Life Insurance Trust) | The trust owns your life insurance | The payout isn't taxed in your estate and provides cash to pay estate tax. Uses Crummey powers |
+| **IDGT** (Intentionally Defective Grantor Trust) | Out of your estate for estate tax, but you still pay its income tax | Paying the trust's tax is effectively an extra tax-free gift. Often you sell assets to it |
+| **CRUT** (Charitable Remainder Unitrust) | You (or family) get a % of the trust's value each year; the charity gets what's left | Income tax deduction; sell appreciated assets inside without immediate capital gains |
+| **CLAT** (Charitable Lead Annuity Trust) | The charity gets payments first; family gets what's left | Pass assets to heirs at a reduced gift-tax value |
+Vanilla also models gifting, business sales, liquidity events and relocation.
 
-### Terms to know before the hiring-manager round
-- **Per stirpes:** if a beneficiary dies first, their share passes down to their children.
-- **Successor trustee:** the person who takes over managing the trust when the first trustee dies or can't serve.
-- **Pour-over will:** a will that moves any assets left outside the trust into the trust at death.
-- **GRAT annuity term:** the number of years the grantor receives annuity payments back from the trust. The grantor must outlive the term for the strategy to work.
-- **Crummey powers:** a beneficiary's temporary right to withdraw gifts made to a trust. This lets the gifts qualify for the annual gift-tax exclusion, which is common in ILITs.
-[VERIFY these with a reliable source before using them in an interview.]
+### Other Vanilla terms
+- **Estate Health Check:** a branded, "mobile-first questionnaire clients can complete in minutes." Advisors use it to "start the conversation." It's a lead-in and discovery tool, not an AI audit. Vanilla doesn't publish what it outputs.
+- **Abstraction Services:** an in-house trust and estate team (15 people, "190+ years" of combined experience) who "input key information from even the most complex estate planning documents directly into the platform." This is the human version of what VAI extraction automates.
+- **Document Builder:** attorney-drafted templates for creating new documents. The 100+ attorney network handles the legal work.
+
+## The advisor workflow, and where abstraction sits
+1. **Start the conversation:** the client completes the Estate Health Check.
+2. **Collect documents:** the client uploads wills, trusts, amendments, POAs and beneficiary forms.
+3. **Abstraction:** turn the documents into a structured client profile (people, roles, assets, provisions). Done by VAI extraction, by Vanilla's in-house team, or by the advisor's own staff.
+4. **Visualize the current plan:** flowcharts, plan summaries, the family tree, and "where does each dollar go at death," with estate tax projected.
+5. **Model scenarios:** GRAT, SLAT, ILIT and others, with tax savings compared.
+6. **Recommend and implement:** Document Builder, the attorney network, notary.
+7. **Monitor:** proactive flags when life, data or law changes ("coming later this year").
+
+**Abstraction is step 3, and everything after it depends on it.** Vanilla's calculations are deterministic, so if the profile is right the math is right, and if the profile is wrong the math is precisely wrong. A missed successor trustee or a trust marked revocable when it's irrevocable flows straight into the flowchart and the tax projection the advisor shows the client. That's why the JD stresses "abstraction workflows" and "how the system handles uncertainty."
+
+## The accuracy, uncertainty and trust problems
+| | What goes wrong | Examples |
+|---|---|---|
+| **Accuracy** | Wrong or missing values in the profile | Wrong successor trustee; per stirpes misread as per capita; a trust marked revocable when it's irrevocable, which changes whether assets are in the taxable estate; a missed amendment that superseded a clause; wrong governing state, which changes state tax; a beneficiary share that doesn't add to 100% |
+| **Uncertainty** | The system can't be sure, and must say so | Bad scans and handwritten changes; missing pages; ambiguous language; documents that conflict; facts not in any document (asset values, account titling, whether someone has since died or divorced); law changed since signing |
+| **Trust** | Even right answers aren't used if advisors can't check them | The advisor is a fiduciary and accountable for what the client sees; a polished summary that's wrong once hurts trust for months; the system must not give legal advice; consistency (same document, same answer every time); privacy of client identities; the in-house team as the safety net, but at a cost |
+**The product job:** decide, field by field, when VAI fills in, when it flags, when it asks the advisor, and when a human expert checks it. Then prove with evals and correction data that those choices work.
+
+## The core of this role (re-emphasized from the JD)
+1. **Own VAI's accuracy and uncertainty handling.** This is the center: "how the system handles uncertainty," "an industry where accuracy truly matters," "trust and accuracy problems — where getting it wrong matters."
+2. **Execute with precision under someone else's priorities.** "Partner with product leadership on priorities, then own the execution." Turn vague direction into buildable scopes, with specs that cover "edge cases, failure states, and dependencies." Expect spec and shipping questions more than vision.
+3. **Hands-on AI quality.** "Prompting, evals, testing models"; trade-offs in "latency, accuracy, model behavior, retrieval constraints." You'll be close to the prompts and the eval sets.
+4. **Discovery and adoption with professional users.** "Lead discovery yourself — interviews, workflow mapping." Advisors adopt what they can check.
+5. **Measure it.** Define success metrics and "build lightweight dashboards or queries" yourself (SQL, Mixpanel, Looker).
+6. **Simplify.** "Identify opportunities for simplification across VAI workflows and contribute to architectural cleanup." VAI grew from a copilot into agents, so expect some mess.
+7. **Model AI-first work.** "Champion AI internally by using it in your workflow."
+
+## How document extraction differs from your retrieval work
+| | Your work: RAG, semantic search, keyword search (K6, K8, K35, patent search) | Document extraction (VAI abstraction) |
+|---|---|---|
+| **Goal** | Find the relevant passages or data to answer a question | Fill every field of a fixed schema, completely and exactly |
+| **Unit of success** | A good answer; top results relevant (precision@k, recall) | Every field right; nothing missing; nothing invented |
+| **Missing information** | Partial retrieval can still give a useful answer | A blank must be a true "not in the document," not a miss. Unknown and absent are different |
+| **Scope** | Search across many documents or a large corpus | Deep reading of a few long documents per client, end to end |
+| **Structure** | Mostly text chunks | Layout matters: articles, cross-references ("as defined in Article II"), tables, signatures, scans |
+| **Cross-document logic** | Usually independent results | Must reconcile: the amendment overrides the trust; the beneficiary form overrides the will |
+| **Entity work** | Light | Heavy: "my daughter" = "Jane" = "Jane M. Smith"; roles linked to people across documents |
+| **Evaluation** | Relevance, groundedness, answer quality | Field-level precision and recall weighted by risk, calibration, straight-through rate, correction rate |
+
+**What carries over directly:**
+- **VAI's Q&A side is RAG.** "Answer estate planning questions on demand" and "VAI Coach … drawn from that client's documents" are retrieval over a client's documents, which is your K8 and K6 work.
+- **Exact completeness:** K35's graph traversal for cost hierarchies (miss one cost center and the answer is wrong) is the same thinking as "miss one beneficiary and the plan is wrong."
+- **Governed schema:** K35's semantic layer (the AI picks approved metrics, never defines them) maps to a governed extraction schema with fixed field definitions.
+- **Confidence routing:** K7's three tiers map to field-level fill, review or block.
+- **Consistency evals:** K35's pass@k (same question 5 times, at least 3 pass) applies directly. The same trust document should give the same profile every run.
+- **Hybrid search:** K35's keyword + semantic search for finding data assets. Legal text needs exact terms ("per stirpes") as well as meaning.
+
+**What's new for you:** OCR and layout, clause-level reading of long legal documents, and reconciling multiple documents. Say it plainly: "I haven't built extraction on legal documents. I've built the parts around it that decide whether it's trusted."
+
+## Document extraction primer (from v2)
+**Typical pipeline** (standard design; Vanilla hasn't published its own): ingest and OCR → classify the document type → split into sections and clauses → extract fields into a schema (LLM with a schema, sometimes with rules) → normalize names and link people across documents → reconcile conflicts and amendments → score confidence per field with its source clause → route low-confidence or high-risk fields to human review → feed the approved profile into deterministic calculations.
+
+**Metrics a PM tracks:** field-level precision and recall weighted by risk; straight-through rate; correction rate by field; time to a finished plan; calibration (does 90% confidence mean right about 90% of the time); cost per document, including human review; a versioned eval set re-run on every prompt or model change.
 
 ---
 
-## Focus points of this role (from the JD)
-What the hiring team is screening for, ranked by how often the JD returns to it.
+# PART 3: YOUR FIT
 
-1. **Trust and accuracy under uncertainty.** The summary names "how the system handles uncertainty" and "an industry where accuracy truly matters," and the preferred list adds "trust and accuracy problems — where getting it wrong matters." This is the center of the role. *Your proof:* K3 tiered autonomy, K7 confidence tiers, K5 quality slip, K4 launch bar.
-2. **Hands-on AI fluency.** "Prompting, evals, testing models," "tradeoffs (latency, accuracy, model behavior, retrieval constraints)," and using AI in your own workflow, then teaching teammates. *Your proof:* K4 evals, K8 retrieval precision 0.58 → 0.81, K14 model routing (~30% lower cost), the Codex prototype (K11), HAT-AI (30 PMs, 120 hrs/week), the job-search build.
-3. **Execution owner, not strategist.** "Partner with product leadership on priorities, then own the execution," "crisp, detailed requirements … edge cases, failure states," "break work down, remove blockers." Expect questions about specs and shipping speed more than vision. *Your proof:* K16 (2–3 week demo), K11 (prototype before asking for engineers).
-4. **Discovery with professional users.** "Lead discovery yourself — interviews, workflow mapping." Advisors are expert, accountable users, like your demand planners. *Your proof:* K10 (interviews and observation found three blockers; adoption 50% → 70%).
-5. **Data comfort.** SQL and lightweight dashboards. *Your proof:* Amazon dashboards, Keystone adoption metrics, cost per accepted recommendation.
-6. **Simplification.** "Identify opportunities for simplification across VAI workflows and contribute to architectural cleanup." *Your proof:* K9 (chained a five-stage pipeline to run automatically), K13 (modular services).
-7. **Regulated domain and legal constraints.** "Balancing user needs, model behavior, legal constraints." *Your proof:* Amazon lending (risk models reviewed with Amazon's financial risk teams), the privacy policy for ML across Payments (A10), Keystone PII tiers in the data catalog (K6).
+## How to position yourself
+**Lead with:** AI for professionals in high-stakes, regulated finance work, built so experts can trust it.
+**Your four proof points, in order of how close they are to VAI:**
+1. **FinOps Agent (K35):** financial professionals, governed calculations under AI reasoning, accuracy and consistency evals, 70% of investigations done without correction. The closest match.
+2. **Forecasting agent with tiered autonomy (K2/K3):** recommend-and-approve, evidence-first, from 60% of early actions reversed to an 80% action acceptance rate. Same pattern as "for advisor approval."
+3. **Confidence tiers on AI-generated data (K7):** auto-publish, review or block. Same pattern as field-level routing in abstraction.
+4. **Amazon lending (A8, A10, A21, financing):** regulated finance, risk models, privacy by default, and a fraud score adopted by six teams.
+**Avoid:** "Principal" as your opening word, vision-heavy answers (this role executes against someone else's priorities), and claiming estate-planning knowledge.
 
-## Your weaknesses for this role, and how to address them
-Uses the career plan's addressing-weaknesses approach: name the concern the interviewer will have, then show the proof. In the pitch, handle a gap neutrally and never end on it.
+## Your weaknesses for this role, and how to bridge them
+Career-plan framework: name the interviewer's concern, then show the proof. In the pitch, handle a gap neutrally and never end on it.
 
 ### W1: Overqualified for "Senior" (level and comp mismatch). Biggest risk for this call.
-**Their worry:** "She's Principal, wants Head of Product, and the band is $180K. Will she accept, stay, and be happy executing someone else's priorities?"
-**How to address:**
-- Don't open with your title. The TMAY above says "product manager," not "Principal."
-- Show you like hands-on execution (K11 prototype, K16 fast demo), so the worry isn't that you only want strategy.
-- Ask about the Lead level early and plainly (Comp and level step 1). That's the point of this call.
-- **Be honest with yourself:** if there's no Lead band, the posted package sits below your startup minimum. Vanilla is a Series B, not the Series C–E your plan targets. A good outcome for this call is a clear answer either way.
+**Their worry:** "She wants Principal or Head of Product, and the band is $180K. Will she accept, stay, and execute someone else's priorities?"
+**Bridge:** open with "product manager," not your title. Show you like hands-on execution (K11: you prototyped the agent yourself; K16: shipped in 2–3 weeks). Ask about the Lead level early and plainly.
+**Be honest with yourself:** without a Lead band, the package is below your startup minimum, and Vanilla is Series B, not the Series C–E your plan targets. A clear answer either way is a good outcome for this call.
 
 ### W2: No wealth management or estate-planning experience
-**Their worry:** "Can she ramp on trusts, GRATs and advisor workflows fast enough?"
-**How to address:**
-- Use the shared problem: experts accountable for decisions, reviewing AI output where an error costs money. Demand planners at Keystone and credit decisions at Amazon fit that.
-- Name your regulated-finance background: Amazon B2B lending and financing, and fraud strategy for Pay by Invoice (A21).
-- Show you've ramped on a new domain before: supply chain (2018) and payments and lending (2022), each a new domain where you shipped.
-- **Before the call:** learn the basics so you can name them: revocable vs. irrevocable trust, GRAT, SLAT, ILIT, and what "abstraction" means at Vanilla (extracting key terms from estate documents into a structured summary).
-- Don't claim domain knowledge you don't have. "I'd ramp on the domain fast" is fine; "I understand estate planning" is not.
+**Their worry:** "Can she ramp on trusts and advisor workflows fast enough?"
+**Bridge:** name the shared problem (accountable professionals checking AI output where errors cost money). Point to regulated finance at Amazon and the FinOps Agent for financial analysts, and to past ramps (supply chain in 2018, lending in 2020). Learn Part 2 basics before the call. "I'd ramp fast" is fine; "I understand estate planning" is not.
 
 ### W3: No document-extraction or legal-document product
-**Their worry:** VAI's core is reading wills and trusts. Your RAG and grounding work was on operational data and incident history.
-**How to address:** say plainly that the documents differ, then point to the same pattern. K7 is the bridge: confidence tiers that auto-publish, send to review, or block; thresholds recalibrated from edit rates; approval 50% → 80%. K6 adds PII and sensitivity tiers, which echoes Vanilla's de-identification. Don't say you've built document extraction. Full mapping and the line to use: see "Document extraction primer" above.
+**Their worry:** VAI's core is reading wills and trusts; your retrieval work was on operational and financial data.
+**Bridge:** the table above. VAI's Q&A side is RAG, which you've built. The trust layer around extraction (confidence routing K7, completeness K35, consistency evals K35, source grounding K6/K8) is your strength. Say plainly that OCR and clause-level extraction are new to you.
 
-### W4: GenAI depth is ~2 years (career plan Weakness 3)
-**For Vanilla this is mostly a strength.** The JD's AI bar (prompting, evals, testing, RAG at a working level) is below what you've shipped. Lead with production evals and monitoring, where many GenAI PMs are weakest.
+### W4: Enterprise deployments vs. product-led SaaS at advisor scale
+**Their worry:** Keystone sold to five enterprises with hands-on deployment, while Vanilla sells per-seat licenses to thousands of advisors.
+**Bridge:** Amazon Business financing scaled like a consumer product (self-serve, personalized marketing, onboarding funnels; 50,000+ businesses). Keystone's move from consulting to a reusable product (K1) is the same muscle as making VAI work for every firm without custom work.
 
-### W5: Gap since March 2026
-Use the qa-master scripts: "I wrapped up at Keystone.ai in March," then what you've built since (job-search system, project-status agent, patent retrieval). The JD's "champion AI internally by using it in your workflow" makes those builds directly relevant. Never say "currently at Keystone."
+### W5: GenAI depth is ~2 years (career plan Weakness 3)
+Mostly a strength here. The JD's AI bar (prompting, evals, testing, RAG at a working level) is below what you've shipped in K35 and K2.
 
-### W6: Delivery (from interview-history.md)
-- Your TMAY averages 5.5–7. Keep it under 170 words and stop. Don't open with "let me make sure I got the question right."
-- Leadership and process answers average 4.8 when you describe mechanics. Tell a story instead (K16, K13).
-- A 20-minute call has room for about six answers. Use the short versions.
+### W6: Gap since March 2026
+"I wrapped up at Keystone.ai in March," then what you've built since (job-search system, project-status agent, patent retrieval). The JD's "champion AI internally by using it in your workflow" makes those builds relevant. Never say "currently at Keystone."
+
+### W7: Delivery (from interview-history.md)
+Your TMAY averages 5.5–7. Keep it to ~185 words and stop. Process answers score 4.8 when you describe mechanics, so tell a story instead. A 20-minute call fits about six answers; use the short versions.
